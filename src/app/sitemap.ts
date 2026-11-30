@@ -118,6 +118,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/obligation-moyens-resultat-devis-b2b": "2026-11-30",
   "/secteurs/funnel-devis-escalier-sur-mesure": "2026-11-30",
   "/outils/verificateur-obligation-moyens-resultat": "2026-11-30",
+  "/blog/livraison-non-conforme-reclamation-reception-marchandises-devis-b2b": "2026-11-30",
+  "/outils/verificateur-reclamation-livraison-non-conforme": "2026-11-30",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

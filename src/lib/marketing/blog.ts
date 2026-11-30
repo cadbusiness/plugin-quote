@@ -178,6 +178,7 @@ export const BLOG_TOOL_DEVOIR_CONSEIL = "/outils/verificateur-devoir-conseil-cli
 export const BLOG_TOOL_CESSION_CONTRAT = "/outils/verificateur-cession-contrat-changement-client";
 export const BLOG_TOOL_CONDITION_SUSPENSIVE = "/outils/verificateur-condition-suspensive-devis";
 export const BLOG_TOOL_OBLIGATION_MOYENS_RESULTAT = "/outils/verificateur-obligation-moyens-resultat";
+export const BLOG_TOOL_RECLAMATION_LIVRAISON = "/outils/verificateur-reclamation-livraison-non-conforme";
 
 export type BlogTool = {
   href: string;
@@ -266,6 +267,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     101: "Cent un",
     102: "Cent deux",
     103: "Cent trois",
+    104: "Cent quatre",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -890,9 +892,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Votre devis promet-il un résultat ou des moyens : qualification probable, qui doit prouver quoi, plafond et exposition, dix points, la clause et le courrier.",
     tags: ["catalogue","relances"],
   },
+  {
+    href: BLOG_TOOL_RECLAMATION_LIVRAISON,
+    title: "Vérificateur réclamation pour livraison non conforme",
+    text: "Un client conteste une livraison : la réception sans réserve couvre-t-elle le défaut, que reste-t-il contre le transporteur, exposition, dix points, clause et courrier.",
+    tags: ["catalogue","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "livraison-non-conforme-reclamation-reception-marchandises-devis-b2b",
+    path: "/blog/livraison-non-conforme-reclamation-reception-marchandises-devis-b2b",
+    title: "Livraison non conforme entre professionnels : réserves à la réception, délais, transporteur, et ce que votre devis doit écrire",
+    description: "Un client écrit que la marchandise livrée n'est pas conforme. Qu'a-t-il perdu en signant le bon de livraison sans réserve ? Délivrance conforme (article 1604), défauts apparents (arrêts du 8 janvier 2002 et du 17 février 2021), vices cachés (articles 1641 et 1648), trois jours contre le transporteur (L. 133-3), clause de réception, exemple chiffré et vérificateur gratuit.",
+    publishedAt: "2026-11-30",
+    readingMinutes: 30,
+    tags: ["catalogue","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisListe,
+    pinned: false,
+  },
   {
     slug: "obligation-moyens-resultat-devis-b2b",
     path: "/blog/obligation-moyens-resultat-devis-b2b",
