@@ -90,6 +90,7 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Funnel de devis vitrerie et miroiterie : https://www.quotebuilder.co/secteurs/funnel-devis-vitrerie-miroiterie
 - Funnel de devis élagage et abattage d'arbres : https://www.quotebuilder.co/secteurs/funnel-devis-elagage-abattage-arbres
 - Funnel de devis arrosage automatique et irrigation : https://www.quotebuilder.co/secteurs/funnel-devis-arrosage-automatique-irrigation
+- Funnel de devis escalier sur mesure : https://www.quotebuilder.co/secteurs/funnel-devis-escalier-sur-mesure
 - Tarifs : https://www.quotebuilder.co/tarifs
 - À propos : https://www.quotebuilder.co/a-propos
 - Blog : https://www.quotebuilder.co/blog
@@ -308,6 +309,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Vérificateur de cession de contrat et de changement de client (article 1216) : https://www.quotebuilder.co/outils/verificateur-cession-contrat-changement-client
 - Condition suspensive dans un devis B2B : commande sous réserve de financement, de marché ou d'autorisation, ce qu'il faut écrire et ce qui se passe si elle échoue : https://www.quotebuilder.co/blog/condition-suspensive-commande-financement-devis-b2b
 - Vérificateur de condition suspensive dans un devis B2B : https://www.quotebuilder.co/outils/verificateur-condition-suspensive-devis
+- Obligation de moyens ou de résultat dans un devis B2B : ce que vous promettez vraiment, qui doit prouver quoi, et comment l'écrire : https://www.quotebuilder.co/blog/obligation-moyens-resultat-devis-b2b
+- Vérificateur obligation de moyens ou de résultat : https://www.quotebuilder.co/outils/verificateur-obligation-moyens-resultat
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 
