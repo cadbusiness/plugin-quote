@@ -177,6 +177,7 @@ export const BLOG_TOOL_REDUCTION_PRIX = "/outils/calculateur-reduction-prix-exec
 export const BLOG_TOOL_DEVOIR_CONSEIL = "/outils/verificateur-devoir-conseil-client-professionnel";
 export const BLOG_TOOL_CESSION_CONTRAT = "/outils/verificateur-cession-contrat-changement-client";
 export const BLOG_TOOL_CONDITION_SUSPENSIVE = "/outils/verificateur-condition-suspensive-devis";
+export const BLOG_TOOL_OBLIGATION_MOYENS_RESULTAT = "/outils/verificateur-obligation-moyens-resultat";
 
 export type BlogTool = {
   href: string;
@@ -264,6 +265,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     100: "Cent",
     101: "Cent un",
     102: "Cent deux",
+    103: "Cent trois",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -882,9 +884,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Commande sous réserve de financement, de marché ou d'autorisation : dix points, où en est la commande, le sort de l'acompte et du matériel engagé, la clause et le courrier.",
     tags: ["catalogue","relances"],
   },
+  {
+    href: BLOG_TOOL_OBLIGATION_MOYENS_RESULTAT,
+    title: "Vérificateur obligation de moyens ou de résultat",
+    text: "Votre devis promet-il un résultat ou des moyens : qualification probable, qui doit prouver quoi, plafond et exposition, dix points, la clause et le courrier.",
+    tags: ["catalogue","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "obligation-moyens-resultat-devis-b2b",
+    path: "/blog/obligation-moyens-resultat-devis-b2b",
+    title: "Obligation de moyens ou de résultat dans un devis B2B : ce que vous promettez vraiment, qui doit prouver quoi, et comment l'écrire",
+    description: "Un client vous reproche un débit, un rendement ou un délai non atteint. Avez-vous promis un résultat ou seulement des moyens ? Ce que disent les articles 1231-1, 1119, 1170 et 1231-3 du code civil, comment le juge qualifie (promesse écrite, aléa, rôle du client, maîtrise, sécurité), les arrêts Chronopost (1996), 5 novembre 2020, 12 mai 2021, 11 mai 2022 et 9 octobre 2025, un exemple chiffré, la clause à mettre dans le devis, la réponse à la réclamation et un vérificateur gratuit.",
+    publishedAt: "2026-11-30",
+    readingMinutes: 36,
+    tags: ["catalogue","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisListe,
+    pinned: false,
+  },
   {
     slug: "condition-suspensive-commande-financement-devis-b2b",
     path: "/blog/condition-suspensive-commande-financement-devis-b2b",

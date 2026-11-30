@@ -68,6 +68,7 @@ const ALL_TEMPLATES = [
   { href: "/secteurs/funnel-devis-vitrerie-miroiterie", label: "Vitrerie et miroiterie" },
   { href: "/secteurs/funnel-devis-elagage-abattage-arbres", label: "Élagage et abattage" },
   { href: "/secteurs/funnel-devis-arrosage-automatique-irrigation", label: "Arrosage et irrigation" },
+  { href: "/secteurs/funnel-devis-escalier-sur-mesure", label: "Escalier sur mesure" },
 ];
 
 export default function SecteursPage() {

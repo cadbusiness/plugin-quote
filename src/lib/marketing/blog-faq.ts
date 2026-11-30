@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "obligation-moyens-resultat-devis-b2b": [
+    {
+      q: "Quelle est la différence entre une obligation de moyens et une obligation de résultat ?",
+      a: "Avec une obligation de moyens, vous vous engagez à faire ce qu'un professionnel compétent et soigneux ferait, sans promettre le but. Le client qui se plaint doit prouver votre faute. Avec une obligation de résultat, vous vous engagez à atteindre un résultat précis. Le client n'a qu'à montrer que le résultat n'est pas atteint, et c'est à vous de prouver une force majeure ou une cause étrangère.",
+    },
+    {
+      q: "Le code civil parle-t-il d'obligation de moyens et de résultat ?",
+      a: "Non. Ni avant ni après la réforme de 2016, le code n'emploie ces mots. La distinction vient de la doctrine et de la jurisprudence. Elle s'appuie sur l'article 1231-1 (responsabilité pour inexécution sauf force majeure) et sur l'article 1353 (charge de la preuve).",
+    },
+    {
+      q: "Écrire « obligation de moyens » dans mes conditions générales suffit-il ?",
+      a: "Non, si le devis promet un chiffre précis. En cas de discordance, les conditions particulières, c'est-à-dire le devis, l'emportent sur les conditions générales (article 1119, alinéa 3). Une clause de moyens cohérente précise que seuls les résultats chiffrés écrits au devis sont garantis, et que le reste relève des moyens.",
+    },
+    {
+      q: "Mon devis dit « débit estimé » : suis-je tenu d'un résultat ?",
+      a: "Le mot « estimé », accompagné des hypothèses de calcul, montre que vous ne garantissez pas le chiffre. Le juge regardera l'ensemble : les échanges commerciaux, la plaquette, la façon dont le chiffre a été présenté. Un chiffre présenté comme une estimation, avec ses hypothèses, pèse beaucoup moins qu'un chiffre écrit comme un engagement.",
+    },
+    {
+      q: "Le client a modifié l'installation après la mise en service : suis-je responsable ?",
+      a: "Si vous êtes tenu d'un résultat, la faute du client peut vous exonérer en tout ou en partie. Il faut la prouver : un compte rendu de mise en service daté, avec les mesures et la configuration de départ, est la meilleure preuve. C'est ce qui permet, dans l'exemple de l'article, d'isoler l'effet de la septième machine ajoutée par le client.",
+    },
+    {
+      q: "Un sous-traitant est-il tenu d'une obligation de résultat ?",
+      a: "Envers l'entreprise principale, oui, selon une jurisprudence constante rappelée par la Cour de cassation le 9 octobre 2025 (n° 23-23.924) : obligation de résultat emportant présomption de faute et de causalité, dont il ne s'exonère qu'en démontrant une cause étrangère.",
+    },
+    {
+      q: "Un mainteneur est-il tenu d'un résultat ?",
+      a: "Pour l'entretien courant, il est souvent tenu de moyens, sauf si le contrat promet un résultat (taux de disponibilité, délai d'intervention garanti). Sur la sécurité de l'appareil, la Cour de cassation a retenu une obligation de résultat pour le mainteneur d'une porte automatique, même entre deux visites (5 novembre 2020, n° 19-10.857).",
+    },
+    {
+      q: "Mon plafond de responsabilité tient-il si je suis tenu d'un résultat ?",
+      a: "La qualification et le plafond sont deux questions différentes. Un plafond raisonnable reste en principe valable entre professionnels, même sur une obligation de résultat. Il tombe s'il prive de sa substance l'obligation essentielle (article 1170, arrêt Chronopost), en cas de faute lourde ou dolosive, ou s'il crée un déséquilibre significatif.",
+    },
+    {
+      q: "Que répondre à un client qui dit que le résultat n'est pas atteint ?",
+      a: "Accusez réception le jour même, sans reconnaître de responsabilité. Proposez une mesure contradictoire selon la méthode prévue au devis. Demandez le détail chiffré des sommes réclamées avec les justificatifs. Ne répondez sur le fond qu'après la mesure. Le vérificateur gratuit prépare un courrier de ce type.",
+    },
+    {
+      q: "QuoteBuilder garantit-il le résultat que j'annonce dans mes suggestions ?",
+      a: "Non. QuoteBuilder affiche les cartes de suggestion que vos règles Si/Alors choisissent, avec le titre, le texte et la fourchette de prix que vous avez définis. Ce que vous y écrivez reste votre responsabilité. Le PDF récapitulatif de la demande indique « Document indicatif, non contractuel. » et ne porte aucune clause : vos engagements figurent dans votre devis.",
+    },
+  ],
   "condition-suspensive-commande-financement-devis-b2b": [
     {
       q: "Qu'est-ce qu'une commande sous condition suspensive ?",
