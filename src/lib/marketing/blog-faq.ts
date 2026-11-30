@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "livraison-non-conforme-reclamation-reception-marchandises-devis-b2b": [
+    {
+      q: "Le client a signé le bon de livraison sans réserve : peut-il encore se plaindre ?",
+      a: "Pour un défaut apparent de conformité, la Cour de cassation juge que la réception sans réserve le couvre (arrêts du 8 janvier 2002, n° 99-12.101, et du 17 février 2021, n° 18-15.012). Pour un défaut qui ne se voyait pas à la livraison, il peut encore agir en conformité si la chose n'est pas celle commandée, ou en garantie des vices cachés si elle est impropre à l'usage (article 1641), dans les deux ans de la découverte (article 1648).",
+    },
+    {
+      q: "Qu'est-ce qu'un défaut apparent ?",
+      a: "C'est un défaut qu'un contrôle normal à la livraison aurait révélé. Le juge tient compte de la compétence de l'acheteur : dans l'arrêt du 17 février 2021, un professionnel de la réparation navale qui avait remarqué les deux turbines du moteur était « en mesure de connaître le défaut de conformité ». Un défaut qui demande de déballer, de mesurer ou de tester est discutable : le résultat dépend du dossier.",
+    },
+    {
+      q: "Une réserve « sous réserve de déballage » suffit-elle ?",
+      a: "Les arrêts relus pour cet article ne tranchent pas ce point pour une vente de marchandises. Le plus prudent est de considérer cette mention comme incertaine et de ne pas fonder sa défense sur l'absence de réserves quand le bon la porte. Dans une clause de vos conditions, vous pouvez prévoir que cette mention ne tient pas lieu de réserve : cela organise la preuve, sans garantir qu'un juge s'y tiendra.",
+    },
+    {
+      q: "Quel délai pour protester auprès du transporteur ?",
+      a: "Trois jours, non compris les jours fériés, qui suivent celui de la réception, selon l'article L. 133-3 du code de commerce. La protestation motivée est notifiée au transporteur par acte extrajudiciaire ou par lettre recommandée. Une demande d'expertise formée dans ce délai en application de l'article L. 133-4 vaut protestation. Passé le délai, l'action contre le transporteur pour avarie ou perte partielle est éteinte. Pour un transport international, ce texte ne s'applique pas tel quel : voir la convention applicable.",
+    },
+    {
+      q: "Puis-je écrire dans mes conditions un délai de réclamation plus court ?",
+      a: "Pour l'action contre le transporteur, non en France : l'article L. 133-3 déclare nulles les stipulations contraires, sauf pour les transports internationaux. Pour la vente, une clause qui organise le contrôle à réception (réclamation sous quelques jours) est courante, mais sa force n'est pas garantie : elle doit être acceptée, rester équilibrée et ne pas supprimer la garantie des vices cachés. Une clause qui abrégerait la prescription ne peut pas la réduire à moins d'un an (article 2254 du code civil).",
+    },
+    {
+      q: "Le client peut-il refuser la marchandise et ne pas payer ?",
+      a: "Il peut invoquer l'exception d'inexécution (article 1219) si l'inexécution est suffisamment grave, ou réduire le prix après mise en demeure (article 1223). Un e-mail de refus n'équivaut pas à une mise en demeure ni à une notification de résolution (article 1226). Si le client retient le paiement à tort, les intérêts de retard courent à compter de la mise en demeure (article 1231-6). Voir aussi l'article sur l'[exception d'inexécution](https://www.quotebuilder.co/blog/exception-inexecution-devis-b2b).",
+    },
+    {
+      q: "Mon client a déjà revendu ma marchandise : suis-je concerné ?",
+      a: "Oui, pour les vices cachés. La garantie accompagne la chose vendue, et dans l'arrêt du 16 octobre 2024 (n° 23-13.318), la Cour de cassation juge que, face au vendeur originaire, la connaissance du vice s'apprécie à la date de la première vente, dans la personne du premier acquéreur. Conservez les numéros de lots et vos contrôles qualité.",
+    },
+    {
+      q: "Dois-je reprendre toute la marchandise si un seul profilé est abîmé ?",
+      a: "Pas nécessairement. La résolution du contrat suppose une inexécution suffisamment grave (article 1224). Pour 78 profilés sur 480, le remplacement des pièces non conformes ou une réduction du prix est plus réaliste. Le vérificateur calcule l'exposition à partir de la valeur contestée, pas du prix du lot entier. Si le défaut rend tout le lot inutilisable, le client peut demander davantage, ce qui se prouve.",
+    },
+    {
+      q: "Les photos de départ de mon entrepôt servent-elles vraiment ?",
+      a: "Oui. Le bon signé prouve l'absence de mention, pas l'état de la marchandise. Des photos datées du chargement montrent ce qui est parti, et vous aident à répondre à un client qui dit que les rayures étaient là à la livraison. Elles ne remplacent pas un bon bien rempli.",
+    },
+    {
+      q: "QuoteBuilder peut-il garder le bon de livraison et la clause de réception ?",
+      a: "Non. Le dossier garde la demande du client, ses réponses, ses fichiers et vos notes internes. L'équipe ne peut pas joindre de fichier au dossier, le PDF récapitulatif ne porte aucune clause et il n'y a pas de signature de devis dans QuoteBuilder. Gardez le bon, les photos et la clause acceptée dans vos propres outils, et notez dans le dossier la date et le contenu de la réclamation.",
+    },
+  ],
   "obligation-moyens-resultat-devis-b2b": [
     {
       q: "Quelle est la différence entre une obligation de moyens et une obligation de résultat ?",

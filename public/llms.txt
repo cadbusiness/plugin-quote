@@ -311,6 +311,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Vérificateur de condition suspensive dans un devis B2B : https://www.quotebuilder.co/outils/verificateur-condition-suspensive-devis
 - Obligation de moyens ou de résultat dans un devis B2B : ce que vous promettez vraiment, qui doit prouver quoi, et comment l'écrire : https://www.quotebuilder.co/blog/obligation-moyens-resultat-devis-b2b
 - Vérificateur obligation de moyens ou de résultat : https://www.quotebuilder.co/outils/verificateur-obligation-moyens-resultat
+- Livraison non conforme entre professionnels : réserves à la réception, délais, transporteur, et ce que votre devis doit écrire : https://www.quotebuilder.co/blog/livraison-non-conforme-reclamation-reception-marchandises-devis-b2b
+- Vérificateur réclamation pour livraison non conforme : https://www.quotebuilder.co/outils/verificateur-reclamation-livraison-non-conforme
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 

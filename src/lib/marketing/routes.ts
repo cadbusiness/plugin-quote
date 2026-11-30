@@ -1391,6 +1391,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-11-30",
   },
+  {
+    path: "/blog/livraison-non-conforme-reclamation-reception-marchandises-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-11-30",
+  },
+  {
+    path: "/outils/verificateur-reclamation-livraison-non-conforme",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-11-30",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];
