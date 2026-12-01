@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "stock-consignation-depot-chez-client-propriete-inventaire-devis-b2b": [
+    {
+      q: "À qui appartient un stock en consignation chez le client ?",
+      a: "Au fournisseur, tant que le client ne l'a pas prélevé, si le contrat organise un dépôt avec vente au prélèvement : le client garde la chose d'autrui (article 1915 du code civil). Si le contrat prévoit au contraire une vente à la livraison avec réserve de propriété, le client a acheté tout le stock, mais la propriété ne lui passe qu'au paiement complet (article 2367). Sans écrit clair, le juge qualifiera le contrat d'après ce que les parties ont fait.",
+    },
+    {
+      q: "Quand le client devient-il propriétaire des pièces qu'il prend ?",
+      a: "Au prélèvement, si le contrat le dit. Le transfert de propriété peut être différé par la volonté des parties (article 1196), et pour des marchandises vendues au compte, la vente n'est parfaite qu'une fois les choses comptées (article 1585). Écrivez que chaque prélèvement vaut achat au prix applicable ce jour-là, et que la propriété et les risques passent au client à ce moment.",
+    },
+    {
+      q: "Qui paie les pièces qui manquent à l'inventaire ?",
+      a: "Le client, en principe, s'il ne prouve pas qu'il y est étranger. La Cour de cassation juge que le dépositaire, tenu d'une obligation de moyens, doit en cas de perte prouver qu'il a donné à la chose les mêmes soins qu'à ses propres biens, ou que la perte est due à la force majeure (1re civ., 14 octobre 2010, n° 09-16.967 ; com., 18 février 2026, n° 24-17.226). Le vol par un salarié du client n'est pas de la force majeure pour lui. Une clause qui le dit, et un inventaire signé, rendent la facture des manquants difficile à contester.",
+    },
+    {
+      q: "Faut-il un contrat écrit ?",
+      a: "C'est fortement conseillé. Pour le dépôt, l'article 1924 prévoit qu'au-delà du seuil de l'article 1359, sans écrit, le dépositaire est cru sur sa déclaration, y compris sur ce qui a été déposé et rendu ; entre commerçants, la preuve est libre (article L. 110-3 du code de commerce), mais un document signé par le client reste la meilleure preuve. Pour la réserve de propriété, l'écrit est exigé (article 2368) et, en procédure collective, il doit exister au plus tard à la livraison (article L. 624-16 du code de commerce). Un contrat-cadre ou des conditions générales acceptées avant la première livraison couvrent les livraisons suivantes.",
+    },
+    {
+      q: "Quand faut-il facturer et déclarer la TVA ?",
+      a: "Dans le dépôt, la vente a lieu au prélèvement : la facture se délivre dès cette livraison (article L. 441-9 du code de commerce) et la TVA est exigible au transfert du pouvoir de disposer du bien. Dans la vente avec réserve de propriété, le BOFiP indique que la TVA est exigible dès la remise matérielle, que le client ait payé ou non. Faites valider votre rythme de facturation par votre expert-comptable.",
+    },
+    {
+      q: "Mon client est en redressement judiciaire : combien de temps ai-je ?",
+      a: "Trois mois à compter de la publication du jugement d'ouverture (article L. 624-9), en pratique sa publication au BODACC. Vous adressez la demande en revendication par lettre recommandée avec avis de réception à l'administrateur, ou au débiteur s'il n'y en a pas, avec copie au mandataire judiciaire. Sans acquiescement dans le mois, vous devez saisir le juge-commissaire dans le mois suivant, sous peine de forclusion (article R. 624-13).",
+    },
+    {
+      q: "L'administrateur m'a dit qu'il reconnaissait mon stock : suis-je protégé ?",
+      a: "Non, pas sans procédure. La reconnaissance par le liquidateur ne dispense pas d'agir en revendication, sauf contrat publié (com., 29 novembre 2016, n° 15-10.608). Une réponse qui reconnaît la clause mais propose une valeur plus faible n'est pas un acquiescement : il faut alors saisir le juge-commissaire dans le délai (com., 3 mai 2016, n° 14-24.586). Gardez un écrit, et tenez vos délais.",
+    },
+    {
+      q: "Mes pièces sont mélangées avec celles d'autres fournisseurs : puis-je les reprendre ?",
+      a: "Pour des biens fongibles, la revendication peut porter sur des biens de même nature et de même qualité qui se trouvent chez le débiteur (article L. 624-16, alinéa 3). L'existence en nature s'apprécie au jour de l'ouverture de la procédure, et si plusieurs vendeurs revendiquent les mêmes biens dans le délai, ils sont servis au prorata de ce que chacun a livré et qui reste impayé (com., 29 novembre 2016, n° 15-12.350). Des bacs séparés et étiquetés à votre nom évitent ce partage.",
+    },
+    {
+      q: "Le client a revendu mes marchandises sans les prélever : que puis-je faire ?",
+      a: "Vous pouvez revendiquer le prix encore dû par le sous-acquéreur à la date du jugement (article L. 624-18). Contre le sous-acquéreur lui-même, la règle est que la possession vaut titre (article 2276) : vous ne reprenez la marchandise chez lui que s'il l'a acquise de mauvaise foi (com., 17 novembre 2021, n° 20-14.420). Interdisez dans le contrat la revente en l'état sans prélèvement préalable.",
+    },
+    {
+      q: "QuoteBuilder peut-il suivre mon stock en consignation ?",
+      a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis : réponses du funnel, quantités, fichiers déposés par le prospect, notes internes et messages. Il n'a pas de champ de stock déposé, de prélèvement ni d'inventaire, ne facture pas, ne permet pas à l'équipe de joindre le contrat signé au dossier et n'a pas de rappel daté pour l'inventaire mensuel ou la fin des trois mois. Gardez ces éléments dans vos outils de gestion, et notez dans le dossier ce qui a été convenu.",
+    },
+  ],
   "garantie-paiement-nouveau-client-cautionnement-garantie-autonome-devis-b2b": [
     {
       q: "Le dirigeant peut-il se porter caution dans le devis lui-même ?",

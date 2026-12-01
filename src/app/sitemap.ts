@@ -123,6 +123,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/garantie-paiement-nouveau-client-cautionnement-garantie-autonome-devis-b2b": "2026-12-01",
   "/secteurs/funnel-devis-agencement-magasin-boutique": "2026-12-01",
   "/outils/verificateur-garantie-paiement-nouveau-client": "2026-12-01",
+  "/blog/stock-consignation-depot-chez-client-propriete-inventaire-devis-b2b": "2026-12-01",
+  "/outils/verificateur-stock-consignation-client": "2026-12-01",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

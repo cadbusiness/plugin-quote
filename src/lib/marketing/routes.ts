@@ -1421,6 +1421,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-01",
   },
+  {
+    path: "/blog/stock-consignation-depot-chez-client-propriete-inventaire-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-01",
+  },
+  {
+    path: "/outils/verificateur-stock-consignation-client",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-01",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

@@ -106,10 +106,10 @@ assert.ok(outilsHub.includes("calculateur de matière fournie par le client"));
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 105);
-assert.equal(BLOG_POSTS.length, 115);
-assert.equal(outilsHubIntro(), "Cent cinq outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
-assert.equal(outilsHubIntro(105), outilsHubIntro());
+assert.equal(BLOG_TOOLS.length, 106);
+assert.equal(BLOG_POSTS.length, 116);
+assert.equal(outilsHubIntro(), "Cent six outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
+assert.equal(outilsHubIntro(106), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 
 function faqQuestionCount(body: string) {
