@@ -180,6 +180,7 @@ export const BLOG_TOOL_CONDITION_SUSPENSIVE = "/outils/verificateur-condition-su
 export const BLOG_TOOL_OBLIGATION_MOYENS_RESULTAT = "/outils/verificateur-obligation-moyens-resultat";
 export const BLOG_TOOL_RECLAMATION_LIVRAISON = "/outils/verificateur-reclamation-livraison-non-conforme";
 export const BLOG_TOOL_GARANTIE_PAIEMENT_NOUVEAU_CLIENT = "/outils/verificateur-garantie-paiement-nouveau-client";
+export const BLOG_TOOL_STOCK_CONSIGNATION = "/outils/verificateur-stock-consignation-client";
 
 export type BlogTool = {
   href: string;
@@ -270,6 +271,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     103: "Cent trois",
     104: "Cent quatre",
     105: "Cent cinq",
+    106: "Cent six",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -906,9 +908,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Un client sans historique commande : solde exposé, plafond à écrire, exposition avec et sans la sûreté, dix points, la clause et le courrier.",
     tags: ["catalogue","relances"],
   },
+  {
+    href: BLOG_TOOL_STOCK_CONSIGNATION,
+    title: "Vérificateur stock en consignation chez un client",
+    text: "Un stock à vous chez un client qui ne paie que ce qu'il prélève : revendication en cas de procédure, TVA, exposition, dix points, clause et courrier.",
+    tags: ["catalogue","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "stock-consignation-depot-chez-client-propriete-inventaire-devis-b2b",
+    path: "/blog/stock-consignation-depot-chez-client-propriete-inventaire-devis-b2b",
+    title: "Stock en consignation chez le client : dépôt, propriété, inventaire, facturation au prélèvement, et ce que votre devis doit écrire",
+    description: "Vous laissez un stock chez un client professionnel et ne facturez que ce qu'il prélève. À qui appartient la marchandise, qui répond d'une perte, que prouve l'inventaire, quand facturer et quoi faire si le client entre en procédure collective ? Dépôt (articles 1915 à 1948), réserve de propriété (2367 à 2372), revendication en trois mois (L. 624-9 et L. 624-16), arrêts relus, exemple chiffré, clause type et vérificateur gratuit.",
+    publishedAt: "2026-12-01",
+    readingMinutes: 45,
+    tags: ["catalogue","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisListe,
+    pinned: false,
+  },
   {
     slug: "garantie-paiement-nouveau-client-cautionnement-garantie-autonome-devis-b2b",
     path: "/blog/garantie-paiement-nouveau-client-cautionnement-garantie-autonome-devis-b2b",
