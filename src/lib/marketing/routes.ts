@@ -1403,6 +1403,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-11-30",
   },
+  {
+    path: "/blog/garantie-paiement-nouveau-client-cautionnement-garantie-autonome-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-01",
+  },
+  {
+    path: "/secteurs/funnel-devis-agencement-magasin-boutique",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-01",
+  },
+  {
+    path: "/outils/verificateur-garantie-paiement-nouveau-client",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-01",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

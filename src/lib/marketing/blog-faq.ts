@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "garantie-paiement-nouveau-client-cautionnement-garantie-autonome-devis-b2b": [
+    {
+      q: "Le dirigeant peut-il se porter caution dans le devis lui-même ?",
+      a: "Ce n'est pas conseillé. Le devis est signé par la société cliente. Le dirigeant s'engage à titre personnel, par un acte qui porte sa mention et sa signature. Les articles 2294 et 2297 demandent un engagement exprès, et la mention écrite par la caution elle-même, à peine de nullité. Un acte séparé, joint au devis, évite le doute sur qui a signé quoi.",
+    },
+    {
+      q: "La mention de la caution doit-elle être manuscrite ?",
+      a: "L'article 2297 dit que la caution personne physique « appose elle-même la mention ». Il ne dit plus qu'elle doit être écrite à la main, mais impose que ce soit la caution qui la rédige. Pour éviter toute discussion, faites-la écrire à la main sur un acte papier. Pour une signature électronique, validez le procédé avec votre juriste.",
+    },
+    {
+      q: "Que se passe-t-il si le montant en chiffres diffère du montant en lettres ?",
+      a: "Le texte répond : en cas de différence, le cautionnement vaut pour la somme écrite en toutes lettres. Faites relire les deux avant que la caution signe.",
+    },
+    {
+      q: "Une société peut-elle se porter caution ?",
+      a: "Oui. Une société qui se porte caution signe par son représentant, et la mention de l'article 2297 ne la concerne pas, car elle vise la caution personne physique. Il faut en revanche s'assurer que le signataire a le pouvoir d'engager la société. Les protections réservées à la personne physique (mise en garde, proportionnalité, information annuelle) ne s'appliquent pas à elle dans les textes lus ici.",
+    },
+    {
+      q: "Quelle différence entre un cautionnement et une garantie à première demande ?",
+      a: "La caution paie la dette du client et peut opposer les exceptions de ce dernier. Le garant autonome s'oblige à verser une somme, ne peut opposer aucune exception tenant à la dette, mais ne paie pas en cas d'abus ou de fraude manifestes (article 2321). L'arrêt du 13 mars 2024 rappelle qu'un engagement dont l'étendue dépend de la dette du client est un cautionnement, même s'il s'appelle garantie à première demande.",
+    },
+    {
+      q: "Que dois-je envoyer à la caution avant le 31 mars ?",
+      a: "Le montant du principal de la dette, des intérêts et autres accessoires restant dus au 31 décembre de l'année précédente, et le rappel du terme de son engagement ou, s'il est à durée indéterminée, de sa faculté de résiliation à tout moment et des conditions (article 2302). Le courrier est à vos frais. Gardez une preuve d'envoi.",
+    },
+    {
+      q: "Le client a payé avec dix jours de retard, dois-je prévenir la caution ?",
+      a: "L'article 2303 vise le premier incident de paiement non régularisé dans le mois de l'exigibilité. Un paiement qui arrive dans le mois est donc régularisé dans le délai. Si le paiement n'est pas arrivé à la fin du mois, il faut informer la caution. Le délai commence à l'exigibilité, notez-le dès l'échéance.",
+    },
+    {
+      q: "Le plafond doit-il être en TTC ?",
+      a: "La caution ne peut pas devoir plus que le client (article 2296). Ce que le client doit, c'est la facture TTC, plus les accessoires. Un plafond établi sur le HT laisserait la TVA sans couverture.",
+    },
+    {
+      q: "Une lettre d'intention de la société mère suffit-elle ?",
+      a: "Elle peut aider, mais elle est fragile. L'article 2322 parle d'un engagement de faire ou de ne pas faire. L'arrêt du 18 décembre 2019 montre qu'une formule comme « faire le nécessaire pour que la filiale respecte ses engagements » a été analysée comme une obligation de résultat, mais cette qualification dépend toujours des termes. Si le groupe accepte de s'engager, une caution de la société mère, avec un plafond, est plus claire.",
+    },
+    {
+      q: "QuoteBuilder peut-il enregistrer la garantie et rappeler la date du 31 mars ?",
+      a: "Non. Il n'y a pas de champ de garantie, pas de pièce jointe côté équipe, pas de rappel daté. Vous pouvez noter l'essentiel dans une note interne du dossier et gérer la date dans votre agenda. Le vérificateur gratuit prépare la clause et le courrier.",
+    },
+  ],
   "livraison-non-conforme-reclamation-reception-marchandises-devis-b2b": [
     {
       q: "Le client a signé le bon de livraison sans réserve : peut-il encore se plaindre ?",

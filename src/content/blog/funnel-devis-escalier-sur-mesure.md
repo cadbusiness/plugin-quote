@@ -239,7 +239,7 @@ Le vendredi 6 novembre au matin, le responsable technique fait un premier calcul
 
 **Les marches.** L'étage est ouvert au public : les marches doivent faire 16 cm au plus. 285 ÷ 16 = 17,81, donc il faut au moins 18 hauteurs de marche. 285 ÷ 18 = 15,83 cm par marche. Avec 18 hauteurs, il y a 17 girons.
 
-**Le giron et le confort.** Le giron doit faire au moins 28 cm. Avec 28 cm, la formule de Blondel donne 2 × 15,83 + 28 = 59,67 cm, un peu court. Avec 29 cm : 2 × 15,83 + 29 = 60,67 cm, dans la zone de confort. Il retient 29 cm.
+**Le giron et le confort.** Le giron doit faire au moins 28 cm. Avec 28 cm, la formule de Blondel donne 2 × 15,83 + 28 = 59,66 cm, un peu court. Avec 29 cm : 2 × 15,83 + 29 = 60,66 cm, dans la zone de confort. Il retient 29 cm.
 
 **L'encombrement.** 17 girons de 29 cm font 4,93 m de développement sur la ligne de foulée. Un escalier droit ne tient pas ; le quart tournant demandé est cohérent.
 

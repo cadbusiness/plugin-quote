@@ -91,6 +91,7 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Funnel de devis élagage et abattage d'arbres : https://www.quotebuilder.co/secteurs/funnel-devis-elagage-abattage-arbres
 - Funnel de devis arrosage automatique et irrigation : https://www.quotebuilder.co/secteurs/funnel-devis-arrosage-automatique-irrigation
 - Funnel de devis escalier sur mesure : https://www.quotebuilder.co/secteurs/funnel-devis-escalier-sur-mesure
+- Funnel de devis agencement de magasin et de boutique : https://www.quotebuilder.co/secteurs/funnel-devis-agencement-magasin-boutique
 - Tarifs : https://www.quotebuilder.co/tarifs
 - À propos : https://www.quotebuilder.co/a-propos
 - Blog : https://www.quotebuilder.co/blog
@@ -311,6 +312,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Vérificateur de condition suspensive dans un devis B2B : https://www.quotebuilder.co/outils/verificateur-condition-suspensive-devis
 - Obligation de moyens ou de résultat dans un devis B2B : ce que vous promettez vraiment, qui doit prouver quoi, et comment l'écrire : https://www.quotebuilder.co/blog/obligation-moyens-resultat-devis-b2b
 - Vérificateur obligation de moyens ou de résultat : https://www.quotebuilder.co/outils/verificateur-obligation-moyens-resultat
+- Garantir le paiement d'un nouveau client B2B avant de lancer la commande : acompte, cautionnement, garantie autonome, lettre d'intention, délégation : https://www.quotebuilder.co/blog/garantie-paiement-nouveau-client-cautionnement-garantie-autonome-devis-b2b
+- Vérificateur garantie de paiement d'un nouveau client : https://www.quotebuilder.co/outils/verificateur-garantie-paiement-nouveau-client
 - Livraison non conforme entre professionnels : réserves à la réception, délais, transporteur, et ce que votre devis doit écrire : https://www.quotebuilder.co/blog/livraison-non-conforme-reclamation-reception-marchandises-devis-b2b
 - Vérificateur réclamation pour livraison non conforme : https://www.quotebuilder.co/outils/verificateur-reclamation-livraison-non-conforme
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu

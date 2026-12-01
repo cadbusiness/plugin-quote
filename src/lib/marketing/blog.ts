@@ -179,6 +179,7 @@ export const BLOG_TOOL_CESSION_CONTRAT = "/outils/verificateur-cession-contrat-c
 export const BLOG_TOOL_CONDITION_SUSPENSIVE = "/outils/verificateur-condition-suspensive-devis";
 export const BLOG_TOOL_OBLIGATION_MOYENS_RESULTAT = "/outils/verificateur-obligation-moyens-resultat";
 export const BLOG_TOOL_RECLAMATION_LIVRAISON = "/outils/verificateur-reclamation-livraison-non-conforme";
+export const BLOG_TOOL_GARANTIE_PAIEMENT_NOUVEAU_CLIENT = "/outils/verificateur-garantie-paiement-nouveau-client";
 
 export type BlogTool = {
   href: string;
@@ -268,6 +269,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     102: "Cent deux",
     103: "Cent trois",
     104: "Cent quatre",
+    105: "Cent cinq",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -898,9 +900,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Un client conteste une livraison : la réception sans réserve couvre-t-elle le défaut, que reste-t-il contre le transporteur, exposition, dix points, clause et courrier.",
     tags: ["catalogue","relances"],
   },
+  {
+    href: BLOG_TOOL_GARANTIE_PAIEMENT_NOUVEAU_CLIENT,
+    title: "Vérificateur garantie de paiement d'un nouveau client",
+    text: "Un client sans historique commande : solde exposé, plafond à écrire, exposition avec et sans la sûreté, dix points, la clause et le courrier.",
+    tags: ["catalogue","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "garantie-paiement-nouveau-client-cautionnement-garantie-autonome-devis-b2b",
+    path: "/blog/garantie-paiement-nouveau-client-cautionnement-garantie-autonome-devis-b2b",
+    title: "Garantir le paiement d'un nouveau client B2B avant de lancer la commande : acompte, cautionnement, garantie autonome, lettre d'intention, délégation",
+    description: "Un client sans historique commande 48 000 € HT et vous fabriquez avant d'être payé. Quelle sûreté demander : caution du dirigeant (articles 2288 à 2320 du code civil, mention de l'article 2297, plafond, information annuelle avant le 31 mars), garantie autonome (article 2321, arrêts de 2024 et 2026), lettre d'intention (article 2322, arrêt de 2019) ou délégation (articles 1336 à 1340) ? Un exemple chiffré, la clause à écrire et un vérificateur gratuit.",
+    publishedAt: "2026-12-01",
+    readingMinutes: 40,
+    tags: ["catalogue","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisListe,
+    pinned: false,
+  },
   {
     slug: "livraison-non-conforme-reclamation-reception-marchandises-devis-b2b",
     path: "/blog/livraison-non-conforme-reclamation-reception-marchandises-devis-b2b",
