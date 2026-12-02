@@ -182,6 +182,7 @@ export const BLOG_TOOL_RECLAMATION_LIVRAISON = "/outils/verificateur-reclamation
 export const BLOG_TOOL_GARANTIE_PAIEMENT_NOUVEAU_CLIENT = "/outils/verificateur-garantie-paiement-nouveau-client";
 export const BLOG_TOOL_STOCK_CONSIGNATION = "/outils/verificateur-stock-consignation-client";
 export const BLOG_TOOL_LCR_LETTRE_CHANGE = "/outils/verificateur-lcr-lettre-de-change";
+export const BLOG_TOOL_DEVIS_DEVISE = "/outils/verificateur-devis-devise-etrangere";
 
 export type BlogTool = {
   href: string;
@@ -274,6 +275,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     105: "Cent cinq",
     106: "Cent six",
     107: "Cent sept",
+    108: "Cent huit",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -922,9 +924,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Un client qui paie par LCR ou lettre de change : échéance maximale, acceptation, aval, escompte, impayé, dix points, la clause et le courrier.",
     tags: ["catalogue","relances"],
   },
+  {
+    href: BLOG_TOOL_DEVIS_DEVISE,
+    title: "Vérificateur devis en devise étrangère",
+    text: "Un prix en dollars ou en francs suisses : paiement en devise permis ou non, marge si le cours bouge, cours de rupture, dix points, clause et courrier.",
+    tags: ["catalogue","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "devis-devise-etrangere-clause-change-paiement-b2b",
+    path: "/blog/devis-devise-etrangere-clause-change-paiement-b2b",
+    title: "Devis en devise étrangère : payer en dollars ou en francs suisses, clause de change, cours de conversion, et ce que votre devis doit écrire",
+    description: "Un client professionnel vous demande un prix en dollars, en francs suisses ou en livres. Pouvez-vous être payé en devise (article 1343-3 du code civil), qui porte le risque de change, à quel cours convertir, que devient la TVA sur une facture en devise, que se passe-t-il si le client ne paie pas ou entre en procédure collective ? Textes relus, deux arrêts, exemple chiffré, clause type et vérificateur gratuit.",
+    publishedAt: "2026-12-02",
+    readingMinutes: 45,
+    tags: ["catalogue","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisListe,
+    pinned: false,
+  },
   {
     slug: "lcr-lettre-de-change-billet-a-ordre-paiement-devis-b2b",
     path: "/blog/lcr-lettre-de-change-billet-a-ordre-paiement-devis-b2b",

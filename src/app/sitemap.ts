@@ -128,6 +128,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/lcr-lettre-de-change-billet-a-ordre-paiement-devis-b2b": "2026-12-02",
   "/secteurs/funnel-devis-chaudronnerie-tuyauterie-industrielle": "2026-12-02",
   "/outils/verificateur-lcr-lettre-de-change": "2026-12-02",
+  "/blog/devis-devise-etrangere-clause-change-paiement-b2b": "2026-12-02",
+  "/outils/verificateur-devis-devise-etrangere": "2026-12-02",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

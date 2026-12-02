@@ -1451,6 +1451,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-02",
   },
+  {
+    path: "/blog/devis-devise-etrangere-clause-change-paiement-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-02",
+  },
+  {
+    path: "/outils/verificateur-devis-devise-etrangere",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-02",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

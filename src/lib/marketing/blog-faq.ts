@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "devis-devise-etrangere-clause-change-paiement-b2b": [
+    {
+      q: "Puis-je me faire payer en dollars par un client professionnel ?",
+      a: "Oui si l'opération a un caractère international, par exemple un client établi à l'étranger et une marchandise qui passe la frontière (article 1343-3 du code civil). Entre deux professionnels pour une opération interne, le paiement en devise n'est permis que si l'usage de cette monnaie est communément admis pour ce type d'opération. Sinon, le paiement en France se fait en euros, et vous pouvez seulement tenir compte du cours dans votre prix en euros.",
+    },
+    {
+      q: "Mon client français veut un prix en dollars : que faire ?",
+      a: "Pour une opération purement interne, sans usage établi du dollar dans votre métier, proposez un prix en euros. Si une partie de vos achats se paie en dollars, le prix en euros peut suivre le cours sur cette part, avec une clause écrite et des justificatifs. Une telle clause se lit comme une indexation : l'article L. 112-2 du code monétaire et financier exige une relation directe avec l'objet du contrat ou l'activité d'une partie.",
+    },
+    {
+      q: "Qui porte le risque de change si le devis est en francs suisses ?",
+      a: "Vous, si rien n'est écrit. Le client se libère en payant le montant nominal, 184 000 CHF dans l'exemple (article 1343 du code civil), quel que soit le cours. C'est la valeur en euros de ces francs qui varie, donc votre marge. Une clause de partage, un paiement en euros à cours fixe ou une couverture déplacent ou réduisent ce risque.",
+    },
+    {
+      q: "Quel cours écrire dans le devis ?",
+      a: "Un cours public, daté, avec son sens de cotation : « 1 euro = 0,92 CHF, taux de référence de la BCE du [date] ». La BCE publie ses taux de référence chaque jour ouvré vers 16 h, heure d'Europe centrale, à titre d'information ; elle déconseille de les utiliser comme cours de transaction, mais ils servent bien à fixer un montant dû. Évitez « au cours du jour » sans date ni source.",
+    },
+    {
+      q: "Une facture en devise peut-elle porter de la TVA ?",
+      a: "Oui. Les montants peuvent être exprimés dans toute monnaie, à condition que la TVA à payer soit déterminée en euros (CGI, article 289, IV), au dernier taux publié par la BCE au jour de l'exigibilité de la taxe (article 266, 1 bis). Le BOFiP recommande d'indiquer ce taux sur la facture. Ces articles passent dans le code des impositions sur les biens et services en 2027, avec des dispositions maintenues jusqu'à leur reprise.",
+    },
+    {
+      q: "Le client paie avec trois mois de retard : à quel cours calculer ?",
+      a: "En principe au cours du jour du paiement, sauf si le retard est imputable à l'une des parties (Cass. 1re civ., 18 décembre 1990, n° 88-20.232). Si le franc a baissé pendant le retard, la perte est pour vous, sauf clause contraire. Écrivez dans le devis que la perte de change entre l'échéance et le paiement est à la charge du client, en plus des pénalités de retard.",
+    },
+    {
+      q: "Mon client étranger est en redressement judiciaire en France : à quel cours déclarer ?",
+      a: "Au cours du change à la date du jugement d'ouverture (code de commerce, article L. 622-25). La Cour de cassation a cassé un arrêt qui avait retenu le cours du jour de la liquidation prononcée plus tard, alors que les créances étaient échues à l'ouverture du redressement (Cass. com., 5 juin 2007, n° 05-21.767). Indiquez le montant en devise, le cours et sa source dans la déclaration.",
+    },
+    {
+      q: "Faut-il couvrir tout le montant du devis ?",
+      a: "Non, seulement ce qui est réellement exposé : le solde après l'acompte, moins ce que vous dépensez dans la même devise. Dans l'exemple, couvrir les 128 800 CHF du solde fige vos encaissements, mais le montage payé en francs reste exposé : si le franc monte de 10 %, la marge tombe à 33 333,33 € au lieu de 35 000 €. Demandez à votre banque de calculer le montant net à couvrir.",
+    },
+    {
+      q: "L'assurance change de Bpifrance est-elle faite pour une PME ?",
+      a: "Elle vise les entreprises françaises qui exportent, quelle que soit leur taille, hors négoce international, avec une part française minimale de 20 % ou un Pass Export. L'Assurance Change Négociation couvre la perte de change à 100 % par rapport au cours à terme garanti, de la remise de l'offre au dernier paiement, et le gain de change est reversé. La prime minimale est de 150 €. Elle ne sert pas à couvrir des achats en devise pour une vente en euros.",
+    },
+    {
+      q: "QuoteBuilder peut-il gérer un devis en devise ?",
+      a: "En partie. Chaque produit du catalogue a une devise (euro, dollar US, livre sterling, franc suisse, dollar canadien, dirham ou franc CFA), et la fourchette d'une demande s'affiche dans cette devise quand tous ses produits la partagent. QuoteBuilder ne stocke pas de cours de référence, ne rédige pas de clause de change, ne facture pas et ne suit pas l'encaissement. Si des produits de devises différentes sont mélangés, la fourchette s'affiche en euros sans conversion : gardez une seule devise par funnel.",
+    },
+  ],
   "lcr-lettre-de-change-billet-a-ordre-paiement-devis-b2b": [
     {
       q: "Une LCR est-elle une lettre de change ?",
