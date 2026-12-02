@@ -44,7 +44,7 @@ const TOOL_TITLE = "Vérificateur de condition suspensive dans un devis B2B";
 const TOOL_TEXT =
   "Commande sous réserve de financement, de marché ou d'autorisation : dix points, où en est la commande, le sort de l'acompte et du matériel engagé, la clause et le courrier.";
 const PRIOR_TOOL = "/outils/verificateur-cession-contrat-changement-client";
-const HUB_102 = "Cent six outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_102 = "Cent sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_101 = "Cent un outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { point: string; statut: string; texte: string };
@@ -95,7 +95,7 @@ const BON = {
 assert.equal(SLUG, "verificateur-condition-suspensive-devis");
 assert.equal(BLOG_TOOL_CONDITION_SUSPENSIVE, TOOL_PATH);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["catalogue", "relances"]);
-assert.equal(BLOG_POSTS[4]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[5]?.slug, BLOG_SLUG);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisListe);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.readingMinutes, 42);
@@ -149,10 +149,10 @@ assert.ok(outilsHub.includes("vérificateur de condition suspensive dans un devi
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 106);
-assert.equal(BLOG_POSTS.length, 116);
+assert.equal(BLOG_TOOLS.length, 107);
+assert.equal(BLOG_POSTS.length, 117);
 assert.equal(outilsHubIntro(), HUB_102);
-assert.equal(outilsHubIntro(106), outilsHubIntro());
+assert.equal(outilsHubIntro(107), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(101), HUB_101);
 

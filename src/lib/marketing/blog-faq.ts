@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "lcr-lettre-de-change-billet-a-ordre-paiement-devis-b2b": [
+    {
+      q: "Une LCR est-elle une lettre de change ?",
+      a: "Pas toujours. Une lettre de change papier transformée en LCR reste une lettre de change. Une LCR créée directement par fichier, sans titre papier, n'en est pas une : la Cour de cassation y voit un simple procédé de recouvrement, dont la preuve relève du droit commun (Cass. com., 2 juin 2015, n° 14-13.775). Vous gardez votre créance, pas les règles propres à la lettre de change.",
+    },
+    {
+      q: "Le client peut-il refuser une LCR ?",
+      a: "Il peut refuser un mode de paiement qui n'est pas prévu au devis, et il peut faire rejeter une LCR en la contestant (motifs 70 à 74). Entre commerçants, pour une fourniture de marchandises, il ne peut pas refuser d'accepter une lettre de change si vous avez rempli vos obligations et qu'il a eu le temps de vérifier la marchandise ; le refus rend la somme exigible (article L511-15).",
+    },
+    {
+      q: "Quelle est l'échéance maximale d'une LCR ?",
+      a: "Celle du délai de paiement : 60 jours après la date de facture, ou 45 jours fin de mois si c'est expressément écrit, ou 45 jours pour une facture périodique (article L441-10). Sans rien de convenu, 30 jours après la réception. L'effet ne permet pas d'aller au-delà.",
+    },
+    {
+      q: "Comment compter 45 jours fin de mois ?",
+      a: "Deux méthodes sont admises par la DGCCRF : ajouter 45 jours à la date de facture puis aller à la fin du mois, ou aller à la fin du mois de la facture puis ajouter 45 jours. Pour une facture du 20 novembre 2026, cela donne le 31 janvier ou le 14 janvier 2027. Écrivez la méthode dans le devis.",
+    },
+    {
+      q: "Qu'apporte l'acceptation ?",
+      a: "Le client qui accepte s'oblige à payer à l'échéance (article L511-19). Vous avez une action propre au titre contre lui pendant trois ans après l'échéance (article L511-78), l'injonction de payer est ouverte sur ce seul engagement (article 1405 du code de procédure civile), et s'il conteste ensuite votre prestation, il ne peut pas l'opposer à un porteur de bonne foi comme votre banque (article L511-12).",
+    },
+    {
+      q: "Une signature suffit-elle pour accepter ?",
+      a: "Oui. L'acceptation s'exprime par le mot « accepté » ou un mot équivalent, signé par le tiré, et la simple signature du tiré au recto de la lettre vaut acceptation (article L511-17). Une acceptation qui modifie la lettre, autrement qu'en réduisant la somme, vaut refus.",
+    },
+    {
+      q: "Que se passe-t-il si une LCR escomptée revient impayée ?",
+      a: "La banque vous débite le montant et vous rend l'effet. Vous restez créancier du client, avec les pénalités de retard de vos conditions et l'indemnité de 40 €. Si la lettre était acceptée, vous retrouvez aussi l'action propre au titre contre le client.",
+    },
+    {
+      q: "Le code 31 est-il grave ?",
+      a: "C'est le plus bénin des motifs d'incapacité : le client n'a pas répondu au relevé de sa banque. D'après les sources que nous avons lues, la Banque de France l'exclut des incapacités de payer qui pèsent sur la cotation. Appelez le client, faites-lui donner l'ordre de payer et représentez l'effet.",
+    },
+    {
+      q: "Combien de temps pour agir contre un client qui a accepté ?",
+      a: "Trois ans à compter de l'échéance (article L511-78). Pour une échéance au 14 janvier 2027, jusqu'au 14 janvier 2030. Contre l'avaliste du souscripteur d'un billet à ordre, également trois ans (Cass. com., 12 juin 2024, n° 22-21.573). Au-delà, il vous reste la créance de facture, avec la prescription de droit commun.",
+    },
+    {
+      q: "QuoteBuilder peut-il émettre la LCR ou suivre l'échéance ?",
+      a: "Non. QuoteBuilder n'émet ni facture ni effet, n'a pas de champ de paiement sur le dossier, pas de statut après Gagné et pas de rappel daté. Vous pouvez demander dans le funnel le mode de paiement attendu par le client, et noter l'échéance dans une note interne. Le vérificateur gratuit calcule l'échéance et prépare la clause.",
+    },
+  ],
   "stock-consignation-depot-chez-client-propriete-inventaire-devis-b2b": [
     {
       q: "À qui appartient un stock en consignation chez le client ?",

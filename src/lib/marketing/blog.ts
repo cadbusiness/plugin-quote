@@ -181,6 +181,7 @@ export const BLOG_TOOL_OBLIGATION_MOYENS_RESULTAT = "/outils/verificateur-obliga
 export const BLOG_TOOL_RECLAMATION_LIVRAISON = "/outils/verificateur-reclamation-livraison-non-conforme";
 export const BLOG_TOOL_GARANTIE_PAIEMENT_NOUVEAU_CLIENT = "/outils/verificateur-garantie-paiement-nouveau-client";
 export const BLOG_TOOL_STOCK_CONSIGNATION = "/outils/verificateur-stock-consignation-client";
+export const BLOG_TOOL_LCR_LETTRE_CHANGE = "/outils/verificateur-lcr-lettre-de-change";
 
 export type BlogTool = {
   href: string;
@@ -272,6 +273,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     104: "Cent quatre",
     105: "Cent cinq",
     106: "Cent six",
+    107: "Cent sept",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -914,9 +916,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Un stock à vous chez un client qui ne paie que ce qu'il prélève : revendication en cas de procédure, TVA, exposition, dix points, clause et courrier.",
     tags: ["catalogue","relances"],
   },
+  {
+    href: BLOG_TOOL_LCR_LETTRE_CHANGE,
+    title: "Vérificateur LCR et lettre de change",
+    text: "Un client qui paie par LCR ou lettre de change : échéance maximale, acceptation, aval, escompte, impayé, dix points, la clause et le courrier.",
+    tags: ["catalogue","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "lcr-lettre-de-change-billet-a-ordre-paiement-devis-b2b",
+    path: "/blog/lcr-lettre-de-change-billet-a-ordre-paiement-devis-b2b",
+    title: "LCR, lettre de change et billet à ordre : faire payer un devis B2B à l'échéance, sans perdre ses droits",
+    description: "Votre client industriel veut payer par LCR à 45 jours fin de mois. Ce que cela vous apporte vraiment : une LCR sans papier n'est pas une lettre de change (Cass. com., 2 juin 2015), les mentions de l'article L511-1, l'échéance face au plafond de l'article L441-10, l'acceptation, l'aval, l'escompte, les codes de rejet, le protêt, la prescription de trois ans et l'injonction de payer. Un exemple chiffré, la clause à écrire et un vérificateur gratuit.",
+    publishedAt: "2026-12-02",
+    readingMinutes: 45,
+    tags: ["catalogue","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisListe,
+    pinned: false,
+  },
   {
     slug: "stock-consignation-depot-chez-client-propriete-inventaire-devis-b2b",
     path: "/blog/stock-consignation-depot-chez-client-propriete-inventaire-devis-b2b",

@@ -92,6 +92,7 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Funnel de devis arrosage automatique et irrigation : https://www.quotebuilder.co/secteurs/funnel-devis-arrosage-automatique-irrigation
 - Funnel de devis escalier sur mesure : https://www.quotebuilder.co/secteurs/funnel-devis-escalier-sur-mesure
 - Funnel de devis agencement de magasin et de boutique : https://www.quotebuilder.co/secteurs/funnel-devis-agencement-magasin-boutique
+- Funnel de devis chaudronnerie et tuyauterie industrielle : https://www.quotebuilder.co/secteurs/funnel-devis-chaudronnerie-tuyauterie-industrielle
 - Tarifs : https://www.quotebuilder.co/tarifs
 - À propos : https://www.quotebuilder.co/a-propos
 - Blog : https://www.quotebuilder.co/blog
@@ -316,6 +317,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Vérificateur garantie de paiement d'un nouveau client : https://www.quotebuilder.co/outils/verificateur-garantie-paiement-nouveau-client
 - Stock en consignation chez le client : dépôt, propriété, inventaire, facturation au prélèvement, et ce que votre devis doit écrire : https://www.quotebuilder.co/blog/stock-consignation-depot-chez-client-propriete-inventaire-devis-b2b
 - Vérificateur stock en consignation chez un client : https://www.quotebuilder.co/outils/verificateur-stock-consignation-client
+- LCR, lettre de change et billet à ordre : faire payer un devis B2B à l'échéance, sans perdre ses droits : https://www.quotebuilder.co/blog/lcr-lettre-de-change-billet-a-ordre-paiement-devis-b2b
+- Vérificateur LCR et lettre de change : https://www.quotebuilder.co/outils/verificateur-lcr-lettre-de-change
 - Livraison non conforme entre professionnels : réserves à la réception, délais, transporteur, et ce que votre devis doit écrire : https://www.quotebuilder.co/blog/livraison-non-conforme-reclamation-reception-marchandises-devis-b2b
 - Vérificateur réclamation pour livraison non conforme : https://www.quotebuilder.co/outils/verificateur-reclamation-livraison-non-conforme
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu

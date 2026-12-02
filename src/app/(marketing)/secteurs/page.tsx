@@ -70,6 +70,7 @@ const ALL_TEMPLATES = [
   { href: "/secteurs/funnel-devis-arrosage-automatique-irrigation", label: "Arrosage et irrigation" },
   { href: "/secteurs/funnel-devis-escalier-sur-mesure", label: "Escalier sur mesure" },
   { href: "/secteurs/funnel-devis-agencement-magasin-boutique", label: "Agencement de magasin et boutique" },
+  { href: "/secteurs/funnel-devis-chaudronnerie-tuyauterie-industrielle", label: "Chaudronnerie et tuyauterie industrielle" },
 ];
 
 export default function SecteursPage() {

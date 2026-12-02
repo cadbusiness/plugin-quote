@@ -67,8 +67,8 @@ for (const item of BLOG_FAQ[BLOG_SLUG] ?? []) {
   assert.doesNotMatch(item.a, EN_DASH);
 }
 
-assert.equal(BLOG_POSTS.length, 116);
-assert.equal(BLOG_TOOLS.length, 106);
+assert.equal(BLOG_POSTS.length, 117);
+assert.equal(BLOG_TOOLS.length, 107);
 assert.ok(BLOG_TOOLS.some((tool) => tool.href === TOOL_PATH));
 assert.equal(
   BLOG_TOOLS.find((tool) => tool.href === TOOL_PATH)?.title,
@@ -82,9 +82,9 @@ assert.equal(
 for (const tool of BLOG_TOOLS) {
   assert.ok(tool.tags.every((tag) => BLOG_TAG_DEFS.some((def) => def.slug === tag)));
 }
-assert.ok(outilsHubIntro().startsWith("Cent six outils publics."));
-assert.equal(outilsHubIntro(), "Cent six outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
-assert.equal(outilsHubIntro(106), outilsHubIntro());
+assert.ok(outilsHubIntro().startsWith("Cent sept outils publics."));
+assert.equal(outilsHubIntro(), "Cent sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
+assert.equal(outilsHubIntro(107), outilsHubIntro());
 assert.equal(outilsHubIntro(44), "Quarante-quatre outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 

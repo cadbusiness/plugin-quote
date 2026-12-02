@@ -49,7 +49,7 @@ const TOOL_TEXT =
 const PRIOR_TOOL = "/outils/verificateur-reclamation-livraison-non-conforme";
 const HUB_AFTER = "/outils/verificateur-obligation-moyens-resultat";
 const PRIOR_SECTOR = "/secteurs/funnel-devis-escalier-sur-mesure";
-const HUB_105 = "Cent six outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_105 = "Cent sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_104 = "Cent quatre outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { id: string; point: string; statut: string; texte: string };
@@ -97,7 +97,7 @@ const C = (result: Resultat, id: string) => result.controles.find((item) => item
 assert.equal(SLUG, "verificateur-garantie-paiement-nouveau-client");
 assert.equal(BLOG_TOOL_GARANTIE_PAIEMENT_NOUVEAU_CLIENT, TOOL_PATH);
 assert.equal(BLOG_POSTS.some((post) => post.slug === SECTOR_SLUG), false);
-assert.equal(BLOG_POSTS[1]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[2]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["catalogue", "relances"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisListe);
@@ -162,10 +162,10 @@ assert.ok(secteursHub.includes(SECTOR_PATH));
 assert.ok(secteursHub.includes("Agencement de magasin et boutique"));
 assert.ok(secteursHub.indexOf(SECTOR_PATH) > secteursHub.indexOf(PRIOR_SECTOR));
 
-assert.equal(BLOG_TOOLS.length, 106);
-assert.equal(BLOG_POSTS.length, 116);
+assert.equal(BLOG_TOOLS.length, 107);
+assert.equal(BLOG_POSTS.length, 117);
 assert.equal(outilsHubIntro(), HUB_105);
-assert.equal(outilsHubIntro(106), outilsHubIntro());
+assert.equal(outilsHubIntro(107), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(104), HUB_104);
 
