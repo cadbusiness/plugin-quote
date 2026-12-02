@@ -1433,6 +1433,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-01",
   },
+  {
+    path: "/blog/lcr-lettre-de-change-billet-a-ordre-paiement-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-02",
+  },
+  {
+    path: "/secteurs/funnel-devis-chaudronnerie-tuyauterie-industrielle",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-02",
+  },
+  {
+    path: "/outils/verificateur-lcr-lettre-de-change",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-02",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];
