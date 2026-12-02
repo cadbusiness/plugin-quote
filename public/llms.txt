@@ -319,6 +319,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Vérificateur stock en consignation chez un client : https://www.quotebuilder.co/outils/verificateur-stock-consignation-client
 - LCR, lettre de change et billet à ordre : faire payer un devis B2B à l'échéance, sans perdre ses droits : https://www.quotebuilder.co/blog/lcr-lettre-de-change-billet-a-ordre-paiement-devis-b2b
 - Vérificateur LCR et lettre de change : https://www.quotebuilder.co/outils/verificateur-lcr-lettre-de-change
+- Devis en devise étrangère : payer en dollars ou en francs suisses, clause de change, cours de conversion, et ce que votre devis doit écrire : https://www.quotebuilder.co/blog/devis-devise-etrangere-clause-change-paiement-b2b
+- Vérificateur devis en devise étrangère : https://www.quotebuilder.co/outils/verificateur-devis-devise-etrangere
 - Livraison non conforme entre professionnels : réserves à la réception, délais, transporteur, et ce que votre devis doit écrire : https://www.quotebuilder.co/blog/livraison-non-conforme-reclamation-reception-marchandises-devis-b2b
 - Vérificateur réclamation pour livraison non conforme : https://www.quotebuilder.co/outils/verificateur-reclamation-livraison-non-conforme
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
