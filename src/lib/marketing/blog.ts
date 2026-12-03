@@ -183,6 +183,7 @@ export const BLOG_TOOL_GARANTIE_PAIEMENT_NOUVEAU_CLIENT = "/outils/verificateur-
 export const BLOG_TOOL_STOCK_CONSIGNATION = "/outils/verificateur-stock-consignation-client";
 export const BLOG_TOOL_LCR_LETTRE_CHANGE = "/outils/verificateur-lcr-lettre-de-change";
 export const BLOG_TOOL_DEVIS_DEVISE = "/outils/verificateur-devis-devise-etrangere";
+export const BLOG_TOOL_FABRICATION_PLAN_CLIENT = "/outils/verificateur-fabrication-plan-client-contrefacon";
 
 export type BlogTool = {
   href: string;
@@ -276,6 +277,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     106: "Cent six",
     107: "Cent sept",
     108: "Cent huit",
+    109: "Cent neuf",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -930,9 +932,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Un prix en dollars ou en francs suisses : paiement en devise permis ou non, marge si le cours bouge, cours de rupture, dix points, clause et courrier.",
     tags: ["catalogue","relances"],
   },
+  {
+    href: BLOG_TOOL_FABRICATION_PLAN_CLIENT,
+    title: "Vérificateur fabrication sur plan client",
+    text: "Une pièce à fabriquer sur le plan du client : origine de la forme, droit en jeu, durée du titre, délai d'action, dix points, la clause et le courrier.",
+    tags: ["catalogue","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "fabrication-plan-client-contrefacon-garantie-devis-b2b",
+    path: "/blog/fabrication-plan-client-contrefacon-garantie-devis-b2b",
+    title: "Fabriquer sur le plan du client : contrefaçon, garantie et clause du devis B2B",
+    description: "Vous fabriquez des pièces sur le plan, le fichier ou l'échantillon d'un client professionnel. Si la forme appartient à un tiers, c'est vous, le fabricant, qui êtes visé en premier : la bonne foi ne protège pas le fabricant d'un produit breveté (article L615-1). Brevet, modèle, marque, droit d'auteur, durée des titres, saisie-contrefaçon, prescription de cinq ans, garantie d'éviction, clause de garantie, exemple chiffré d'une fonderie, deux courriers et un vérificateur gratuit.",
+    publishedAt: "2026-12-03",
+    readingMinutes: 48,
+    tags: ["catalogue","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisListe,
+    pinned: false,
+  },
   {
     slug: "devis-devise-etrangere-clause-change-paiement-b2b",
     path: "/blog/devis-devise-etrangere-clause-change-paiement-b2b",
