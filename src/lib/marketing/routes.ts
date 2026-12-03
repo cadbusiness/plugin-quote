@@ -1481,6 +1481,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-03",
   },
+  {
+    path: "/blog/retour-marchandise-reprise-avoir-restockage-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-03",
+  },
+  {
+    path: "/outils/calculateur-avoir-reprise-retour-marchandise",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-03",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

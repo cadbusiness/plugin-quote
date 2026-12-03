@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "retour-marchandise-reprise-avoir-restockage-devis-b2b": [
+  {
+    q: "Un client professionnel peut-il me rendre de la marchandise conforme ?",
+    a: "Non, pas de plein droit. Entre professionnels, il n'existe pas de droit de retour de principe : le contrat ne peut être modifié ou révoqué que du consentement mutuel (article 1193 du code civil). Le client peut vous demander de reprendre, vous pouvez accepter ou refuser. Une clause de votre devis, de vos CGV ou d'un contrat-cadre qui prévoit le retour change la réponse : elle s'applique. Un défaut ou une non-conformité relève d'un autre régime.",
+  },
+  {
+    q: "Dois-je reprendre si le client me dit qu'il s'est trompé de commande ?",
+    a: "Non, l'erreur de commande du client n'est pas un défaut de votre marchandise. Vous pouvez néanmoins proposer une reprise, aux conditions que vous fixez : état neuf, délai, frais de remise en stock, transport à sa charge, avoir imputé. Répondez par écrit, en rappelant que votre contrat ne prévoit pas de retour, puis en détaillant vos conditions. Si le client estime que vous avez accepté sa commande avec une erreur que vous auriez dû voir, la discussion change : voir l'article sur le [devoir de conseil et d'information](https://www.quotebuilder.co/blog/devoir-conseil-information-client-professionnel-devis-b2b).",
+  },
+  {
+    q: "Quels frais de restockage puis-je retenir ?",
+    a: "Aucun taux n'est fixé par la loi, et je n'ai pas relu de décision qui en donne un. Partez de vos coûts réels : contrôle, remise en stock, transport, immobilisation. Dans l'exemple, ils font 374 € sur 6 250 € repris, soit 5,98 %, et un taux de 15 % les couvre largement. Écrivez le taux dans votre clause ou dans l'accord avant la reprise. Des frais manifestement excessifs par rapport à vos coûts peuvent être modérés par le juge si la clause est qualifiée de clause pénale (article 1231-5).",
+  },
+  {
+    q: "Puis-je refuser de reprendre des pièces sur mesure ?",
+    a: "Oui, et c'est le plus prudent. Une pièce fabriquée pour un client n'a pas d'autre acheteur, et la reprendre au prix de vente vous fait perdre le prix et la pièce. Écrivez dans le devis, sur la ligne concernée, « fabrication spécifique, non reprise, non échangeable ». Si vous voulez faire un geste, proposez une valeur matière ou un stockage payant plutôt qu'un avoir au prix.",
+  },
+  {
+    q: "Faut-il émettre un avoir ou une facture rectificative ?",
+    a: "Pour une reprise partielle, l'avoir est la solution habituelle. Pour une reprise totale, une facture qui annule et remplace la précédente convient aussi. Dans les deux cas, le document cite le numéro et la date de la facture initiale, indique le montant hors taxes et la TVA correspondante, avec les noms et adresses des parties (article 289, I, 5 du CGI ; BOFiP § 220 à 260). Ne supprimez jamais la facture d'origine dans votre outil.",
+  },
+  {
+    q: "Comment corriger la TVA après une reprise ?",
+    a: "La TVA que vous avez reversée sur les pièces reprises s'impute ou se rembourse, à condition que la facture initiale soit rectifiée au préalable (article 272 du CGI). L'avoir qui porte le HT et la TVA correspond à cette exigence. Le client assujetti réduit sa déduction à hauteur de la TVA de l'avoir. Vous pouvez aussi renoncer à la TVA sur le rabais, en mentionnant « net de taxes » sur l'avoir, aux conditions du BOFiP § 270. Ces articles sont abrogés au 1er janvier 2027 et repris par le code des impositions sur les biens et services : vérifiez les numéros.",
+  },
+  {
+    q: "Le client a déjà payé : dois-je rembourser ou faire un avoir ?",
+    a: "Comme vous voulez, dans l'accord. Un avoir imputé sur une commande à venir est un crédit, pas un remboursement : le client n'a pas de droit de le récupérer en argent si vous ne l'avez pas écrit. Précisez la durée et le sort du solde non utilisé. Un remboursement doit suivre le contrôle des pièces, pas le précéder, avec un délai écrit.",
+  },
+  {
+    q: "Le client n'a pas payé et déduit les pièces de son virement : que faire ?",
+    a: "La facture reste due en totalité tant que vous n'avez pas accepté la reprise : le client ne peut pas décider seul de rendre la marchandise et de réduire le prix (article 1193). Répondez le jour même, par écrit, que le virement partiel ne vaut pas acceptation et que le solde reste dû. Proposez la reprise aux conditions de votre accord si vous le souhaitez, avec un avoir émis après contrôle.",
+  },
+  {
+    q: "Mon client impose une clause de reprise dans ses conditions d'achat : est-elle valable ?",
+    a: "Cela dépend de son contenu. Une reprise sans limite de volume, sans état exigé, sans frais ni délai peut créer un déséquilibre significatif au sens de l'article L442-1, I, 2° du code de commerce, qui engage la responsabilité de son auteur. Dans un arrêt non publié du 31 mars 2021, la Cour de cassation a cassé un arrêt qui ordonnait l'exécution d'une clause de reprise d'invendus sans rechercher cette question. Négociez avant de signer ; en cas de doute, voyez un avocat.",
+  },
+  {
+    q: "QuoteBuilder peut-il gérer un retour de marchandise ou un avoir ?",
+    a: "Non. QuoteBuilder reçoit et qualifie des demandes de devis, et garde les échanges et les notes internes du dossier. Il n'émet ni facture ni avoir, ne calcule pas la TVA, n'a pas de statut après Gagné ni de rappel daté, et l'équipe ne peut pas joindre de fichier au dossier. Utilisez-le pour qualifier la commande avant la vente (commande ferme ou estimée, livraison échelonnée) et pour garder une note de l'accord, et tenez la reprise dans vos outils de facturation.",
+  },
+  ],
   "fabrication-plan-client-contrefacon-garantie-devis-b2b": [
   {
     q: "Suis-je responsable si je fabrique sur le plan de mon client ?",

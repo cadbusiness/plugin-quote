@@ -133,6 +133,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/fabrication-plan-client-contrefacon-garantie-devis-b2b": "2026-12-03",
   "/secteurs/funnel-devis-fonderie-pieces-moulees": "2026-12-03",
   "/outils/verificateur-fabrication-plan-client-contrefacon": "2026-12-03",
+  "/blog/retour-marchandise-reprise-avoir-restockage-devis-b2b": "2026-12-03",
+  "/outils/calculateur-avoir-reprise-retour-marchandise": "2026-12-03",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

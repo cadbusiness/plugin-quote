@@ -43,7 +43,7 @@ const TOOL_TITLE = "Vérificateur réclamation pour livraison non conforme";
 const TOOL_TEXT =
   "Un client conteste une livraison : la réception sans réserve couvre-t-elle le défaut, que reste-t-il contre le transporteur, exposition, dix points, clause et courrier.";
 const PRIOR_TOOL = "/outils/verificateur-obligation-moyens-resultat";
-const HUB_104 = "Cent neuf outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_104 = "Cent dix outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_103 = "Cent trois outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { id: string; point: string; statut: string; texte: string };
@@ -83,7 +83,7 @@ const C = (result: Resultat, id: string) => result.controles.find((item) => item
 
 assert.equal(SLUG, "verificateur-reclamation-livraison-non-conforme");
 assert.equal(BLOG_TOOL_RECLAMATION_LIVRAISON, TOOL_PATH);
-assert.equal(BLOG_POSTS[5]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[6]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["catalogue", "relances"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisListe);
@@ -138,10 +138,10 @@ assert.ok(outilsHub.includes("vérificateur réclamation pour livraison non conf
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 109);
-assert.equal(BLOG_POSTS.length, 119);
+assert.equal(BLOG_TOOLS.length, 110);
+assert.equal(BLOG_POSTS.length, 120);
 assert.equal(outilsHubIntro(), HUB_104);
-assert.equal(outilsHubIntro(109), outilsHubIntro());
+assert.equal(outilsHubIntro(110), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(103), HUB_103);
 
