@@ -324,6 +324,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Vérificateur devis en devise étrangère : https://www.quotebuilder.co/outils/verificateur-devis-devise-etrangere
 - Fabriquer sur le plan du client : contrefaçon, garantie et clause du devis B2B : https://www.quotebuilder.co/blog/fabrication-plan-client-contrefacon-garantie-devis-b2b
 - Vérificateur fabrication sur plan client : https://www.quotebuilder.co/outils/verificateur-fabrication-plan-client-contrefacon
+- Retour de marchandise entre professionnels : reprise, avoir, frais de restockage, et ce que votre devis doit prévoir : https://www.quotebuilder.co/blog/retour-marchandise-reprise-avoir-restockage-devis-b2b
+- Calculateur d'avoir de reprise et de frais de restockage : https://www.quotebuilder.co/outils/calculateur-avoir-reprise-retour-marchandise
 - Livraison non conforme entre professionnels : réserves à la réception, délais, transporteur, et ce que votre devis doit écrire : https://www.quotebuilder.co/blog/livraison-non-conforme-reclamation-reception-marchandises-devis-b2b
 - Vérificateur réclamation pour livraison non conforme : https://www.quotebuilder.co/outils/verificateur-reclamation-livraison-non-conforme
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu

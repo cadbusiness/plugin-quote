@@ -184,6 +184,7 @@ export const BLOG_TOOL_STOCK_CONSIGNATION = "/outils/verificateur-stock-consigna
 export const BLOG_TOOL_LCR_LETTRE_CHANGE = "/outils/verificateur-lcr-lettre-de-change";
 export const BLOG_TOOL_DEVIS_DEVISE = "/outils/verificateur-devis-devise-etrangere";
 export const BLOG_TOOL_FABRICATION_PLAN_CLIENT = "/outils/verificateur-fabrication-plan-client-contrefacon";
+export const BLOG_TOOL_AVOIR_REPRISE = "/outils/calculateur-avoir-reprise-retour-marchandise";
 
 export type BlogTool = {
   href: string;
@@ -278,6 +279,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     107: "Cent sept",
     108: "Cent huit",
     109: "Cent neuf",
+    110: "Cent dix",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -938,9 +940,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Une pièce à fabriquer sur le plan du client : origine de la forme, droit en jeu, durée du titre, délai d'action, dix points, la clause et le courrier.",
     tags: ["catalogue","relances"],
   },
+  {
+    href: BLOG_TOOL_AVOIR_REPRISE,
+    title: "Calculateur d'avoir de reprise et de frais de restockage",
+    text: "Un client veut rendre des pièces conformes : avoir HT et TVA, solde du client, coût de la reprise, taux de frais qui le couvre, dix points, la clause et le courrier.",
+    tags: ["catalogue","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "retour-marchandise-reprise-avoir-restockage-devis-b2b",
+    path: "/blog/retour-marchandise-reprise-avoir-restockage-devis-b2b",
+    title: "Retour de marchandise entre professionnels : reprise, avoir, frais de restockage, et ce que votre devis doit prévoir",
+    description: "Un client professionnel veut vous rendre des pièces livrées et conformes. Doit-il être repris, à quel prix, quels frais de restockage retenir, comment émettre l'avoir et corriger la TVA, que faire si la facture n'est pas payée ou si le client impose la reprise dans ses conditions d'achat ? Textes relus, exemple chiffré, clause type et calculateur gratuit.",
+    publishedAt: "2026-12-03",
+    readingMinutes: 42,
+    tags: ["catalogue","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisListe,
+    pinned: false,
+  },
   {
     slug: "fabrication-plan-client-contrefacon-garantie-devis-b2b",
     path: "/blog/fabrication-plan-client-contrefacon-garantie-devis-b2b",
