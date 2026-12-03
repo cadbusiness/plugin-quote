@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "fabrication-plan-client-contrefacon-garantie-devis-b2b": [
+  {
+    q: "Suis-je responsable si je fabrique sur le plan de mon client ?",
+    a: "Face au titulaire du droit, oui. La fabrication est un acte interdit sans son accord (articles L613-3 pour le brevet, L513-4 pour le modèle). Pour un brevet, la bonne foi ne protège que ceux qui ne fabriquent pas (article L615-1). Le plan du client compte dans vos rapports avec lui : c'est la clause du devis qui dit qui paie.",
+  },
+  {
+    q: "Ma bonne foi me protège-t-elle ?",
+    a: "Au civil, pour un brevet, non : l'article L615-1 réserve l'exigence de connaissance à ceux qui ne sont pas le fabricant. Pour les modèles et les marques, les articles L521-1 et L716-4 ne prévoient pas d'exonération du fabricant de bonne foi. Au pénal, les peines visent les atteintes portées sciemment : la bonne foi compte.",
+  },
+  {
+    q: "Comment savoir si une pièce est protégée ?",
+    a: "Demandez au client, puis cherchez dans DATA INPI, Espacenet, DesignView et TMview, au nom du client et de ses concurrents. Une recherche qui ne trouve rien ne prouve pas l'absence de droit, mais évite les cas évidents. Pour une grosse série ou une pièce de design, demandez une recherche à un conseil en propriété industrielle.",
+  },
+  {
+    q: "Combien de temps dure un modèle déposé ?",
+    a: "Cinq ans à compter du dépôt, prorogeables par périodes de cinq ans jusqu'à vingt-cinq ans au plus (article L513-1). Un modèle déposé le 15 mars 2022 couvre une première période jusqu'au 15 mars 2027, et peut aller jusqu'au 15 mars 2047. Vérifiez les prorogations dans la base de l'INPI.",
+  },
+  {
+    q: "Combien de temps le titulaire a-t-il pour agir ?",
+    a: "Cinq ans à compter du jour où il a connu ou aurait dû connaître le dernier fait lui permettant d'agir (articles L615-8, L521-3 et L716-4-2). Chaque livraison est un nouveau fait. Pour une dernière livraison le 27 novembre 2026 connue le jour même, au moins jusqu'au 27 novembre 2031.",
+  },
+  {
+    q: "La garantie d'éviction du code civil me protège-t-elle contre mon client ?",
+    a: "Pas vraiment. Elle va du vendeur vers l'acheteur (article 1626) : quand vous vendez des pièces, c'est plutôt vous qui la devez. Elle est écrite pour la vente, et une fabrication sur plan est souvent un contrat d'entreprise. Écrivez une clause de garantie dans le devis.",
+  },
+  {
+    q: "Que doit contenir la clause de garantie ?",
+    a: "L'origine de la forme, la déclaration du client sur ses droits, sa garantie contre les actions des tiers, ce qu'elle couvre (condamnations, frais de défense, pièces et outillages inutilisables), l'information réciproque et votre droit de suspendre sans pénalité. Mettez-la dans le devis accepté, pas seulement dans vos conditions générales.",
+  },
+  {
+    q: "Dois-je arrêter la fabrication dès la première lettre ?",
+    a: "Pas forcément, mais ne continuez pas sans avoir vérifié le titre, fait lire la lettre par un spécialiste et obtenu la position écrite du client. Chaque livraison est un nouveau fait de contrefaçon. Si votre devis prévoit un droit de suspendre sans pénalité, utilisez-le par écrit.",
+  },
+  {
+    q: "Le moule peut-il être détruit ?",
+    a: "Oui. Pour le brevet et la marque, le juge peut ordonner le rappel, la destruction ou la confiscation des produits et des instruments ayant principalement servi à les fabriquer (articles L615-7-1 et L716-4-11). Le devis doit dire qui supporte cette perte.",
+  },
+  {
+    q: "QuoteBuilder peut-il vérifier les droits sur une pièce ?",
+    a: "Non. QuoteBuilder ne consulte aucune base de titres et n'a pas de champ dédié aux droits sur le dossier. Vous pouvez poser dans le funnel une question sur l'origine de la pièce et les droits, recevoir le plan dans la zone « Plan (PDF ou image) » et noter la vérification dans une note interne. Le vérificateur gratuit prépare la clause et le courrier.",
+  },
+  ],
   "devis-devise-etrangere-clause-change-paiement-b2b": [
     {
       q: "Puis-je me faire payer en dollars par un client professionnel ?",
