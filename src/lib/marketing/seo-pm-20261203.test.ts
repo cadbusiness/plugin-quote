@@ -47,7 +47,7 @@ const DAY_PATHS = [BLOG_PATH, TOOL_PATH];
 const TOOL_TITLE = "Calculateur d'avoir de reprise et de frais de restockage";
 const TOOL_TEXT =
   "Un client veut rendre des pièces conformes : avoir HT et TVA, solde du client, coût de la reprise, taux de frais qui le couvre, dix points, la clause et le courrier.";
-const HUB_110 = "Cent dix outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_110 = "Cent onze outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_109 = "Cent neuf outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { id: string; point: string; statut: string; texte: string };
@@ -101,7 +101,7 @@ function C(result: Resultat, id: string) {
 assert.equal(SLUG, "calculateur-avoir-reprise-retour-marchandise");
 assert.equal(BLOG_TOOL_AVOIR_REPRISE, TOOL_PATH);
 assert.equal(BLOG_TOOL_FABRICATION_PLAN_CLIENT, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[0]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[1]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["catalogue", "relances"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisListe);
@@ -157,10 +157,10 @@ assert.ok(outilsHub.includes("calculateur d'avoir de reprise et de frais de rest
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 110);
-assert.equal(BLOG_POSTS.length, 120);
+assert.equal(BLOG_TOOLS.length, 111);
+assert.equal(BLOG_POSTS.length, 121);
 assert.equal(outilsHubIntro(), HUB_110);
-assert.equal(outilsHubIntro(110), outilsHubIntro());
+assert.equal(outilsHubIntro(111), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(109), HUB_109);
 

@@ -72,6 +72,7 @@ const ALL_TEMPLATES = [
   { href: "/secteurs/funnel-devis-agencement-magasin-boutique", label: "Agencement de magasin et boutique" },
   { href: "/secteurs/funnel-devis-chaudronnerie-tuyauterie-industrielle", label: "Chaudronnerie et tuyauterie industrielle" },
   { href: "/secteurs/funnel-devis-fonderie-pieces-moulees", label: "Fonderie et pièces moulées" },
+  { href: "/secteurs/funnel-devis-sous-traitance-electronique-cablage", label: "Sous-traitance électronique et câblage" },
 ];
 
 export default function SecteursPage() {

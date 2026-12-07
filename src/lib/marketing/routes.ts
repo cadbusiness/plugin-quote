@@ -1493,6 +1493,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-03",
   },
+  {
+    path: "/blog/faux-rib-virement-detourne-facture-payee-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-07",
+  },
+  {
+    path: "/secteurs/funnel-devis-sous-traitance-electronique-cablage",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-07",
+  },
+  {
+    path: "/outils/verificateur-changement-rib-fraude-virement",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-07",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];
