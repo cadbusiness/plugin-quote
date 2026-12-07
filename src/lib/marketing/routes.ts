@@ -1511,6 +1511,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-07",
   },
+  {
+    path: "/blog/tolerance-quantite-livree-surplus-manquant-facturation-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-07",
+  },
+  {
+    path: "/outils/calculateur-tolerance-quantite-livree",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-07",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

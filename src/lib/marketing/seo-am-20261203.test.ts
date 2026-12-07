@@ -59,7 +59,7 @@ const DAY_PATHS = [BLOG_PATH, SECTOR_PATH, TOOL_PATH];
 const TOOL_TITLE = "Vérificateur fabrication sur plan client";
 const TOOL_TEXT =
   "Une pièce à fabriquer sur le plan du client : origine de la forme, droit en jeu, durée du titre, délai d'action, dix points, la clause et le courrier.";
-const HUB_109 = "Cent onze outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_109 = "Cent douze outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_108 = "Cent huit outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const BAD = /undefined|NaN|Infinity|\bnull\b|\[object/;
 
@@ -108,7 +108,7 @@ function C(result: Resultat, id: string) {
 assert.equal(SLUG, "verificateur-fabrication-plan-client-contrefacon");
 assert.equal(BLOG_TOOL_FABRICATION_PLAN_CLIENT, TOOL_PATH);
 assert.equal(BLOG_TOOL_DEVIS_DEVISE, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[2]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[3]?.slug, BLOG_SLUG);
 assert.equal(BLOG_POSTS.some((post) => post.slug === SECTOR_SLUG), false);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["catalogue", "relances"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
@@ -174,10 +174,10 @@ assert.ok(secteursHub.includes(SECTOR_PATH));
 assert.ok(secteursHub.includes("Fonderie et pièces moulées"));
 assert.ok(secteursHub.indexOf(SECTOR_PATH) > secteursHub.indexOf(PRIOR_SECTOR));
 
-assert.equal(BLOG_TOOLS.length, 111);
-assert.equal(BLOG_POSTS.length, 121);
+assert.equal(BLOG_TOOLS.length, 112);
+assert.equal(BLOG_POSTS.length, 122);
 assert.equal(outilsHubIntro(), HUB_109);
-assert.equal(outilsHubIntro(111), outilsHubIntro());
+assert.equal(outilsHubIntro(112), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(108), HUB_108);
 

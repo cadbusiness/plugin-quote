@@ -186,6 +186,7 @@ export const BLOG_TOOL_DEVIS_DEVISE = "/outils/verificateur-devis-devise-etrange
 export const BLOG_TOOL_FABRICATION_PLAN_CLIENT = "/outils/verificateur-fabrication-plan-client-contrefacon";
 export const BLOG_TOOL_AVOIR_REPRISE = "/outils/calculateur-avoir-reprise-retour-marchandise";
 export const BLOG_TOOL_CHANGEMENT_RIB = "/outils/verificateur-changement-rib-fraude-virement";
+export const BLOG_TOOL_TOLERANCE_QUANTITE = "/outils/calculateur-tolerance-quantite-livree";
 
 export type BlogTool = {
   href: string;
@@ -282,6 +283,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     109: "Cent neuf",
     110: "Cent dix",
     111: "Cent onze",
+    112: "Cent douze",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -954,9 +956,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Un nouveau RIB à payer ou un virement parti sur un faux compte : dix points de contrôle, qui supporte la perte, les délais, la clause du devis et le courrier.",
     tags: ["catalogue","relances"],
   },
+  {
+    href: BLOG_TOOL_TOLERANCE_QUANTITE,
+    title: "Calculateur de tolérance de quantité livrée",
+    text: "Livré plus ou moins que commandé : fourchette admise, quantité et montant à facturer, surplus ou manquant hors tolérance, huit points, la clause et le courrier.",
+    tags: ["catalogue","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "tolerance-quantite-livree-surplus-manquant-facturation-devis-b2b",
+    path: "/blog/tolerance-quantite-livree-surplus-manquant-facturation-devis-b2b",
+    title: "Tolérance de quantité livrée entre professionnels : surplus, manquant, facturation, et ce que votre devis doit prévoir",
+    description: "Vous avez livré 5 320 pièces pour 5 000 commandées, ou 4 380 seulement. Pouvez-vous facturer le surplus, le client peut-il refuser, que faire d'un manquant, que vaut une tolérance de plus ou moins 10 % écrite dans vos CGV quand les conditions d'achat du client l'excluent ? Textes relus, usages de l'imprimerie, exemple chiffré, clause type et calculateur gratuit.",
+    publishedAt: "2026-12-07",
+    readingMinutes: 46,
+    tags: ["catalogue","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisListe,
+    pinned: false,
+  },
   {
     slug: "faux-rib-virement-detourne-facture-payee-devis-b2b",
     path: "/blog/faux-rib-virement-detourne-facture-payee-devis-b2b",

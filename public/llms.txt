@@ -331,6 +331,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Vérificateur réclamation pour livraison non conforme : https://www.quotebuilder.co/outils/verificateur-reclamation-livraison-non-conforme
 - Faux RIB et virement détourné : qui supporte la perte entre fournisseur et client, et ce que le devis B2B doit prévoir : https://www.quotebuilder.co/blog/faux-rib-virement-detourne-facture-payee-devis-b2b
 - Vérificateur changement de RIB : https://www.quotebuilder.co/outils/verificateur-changement-rib-fraude-virement
+- Tolérance de quantité livrée entre professionnels : surplus, manquant, facturation, et ce que votre devis doit prévoir : https://www.quotebuilder.co/blog/tolerance-quantite-livree-surplus-manquant-facturation-devis-b2b
+- Calculateur de tolérance de quantité livrée : https://www.quotebuilder.co/outils/calculateur-tolerance-quantite-livree
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 
