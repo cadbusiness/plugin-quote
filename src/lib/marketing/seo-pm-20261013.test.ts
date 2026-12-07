@@ -55,16 +55,16 @@ for (const item of BLOG_FAQ[BLOG_SLUG] ?? []) {
   assert.doesNotMatch(item.a, EN_DASH);
 }
 
-assert.equal(BLOG_TOOLS.length, 110);
+assert.equal(BLOG_TOOLS.length, 111);
 assert.ok(BLOG_TOOLS.some((tool) => tool.href === TOOL_PATH));
 assert.equal(BLOG_TOOLS.find((tool) => tool.href === TOOL_PATH)?.title, "Estimateur du coût des accès mal cadrés");
 assert.deepEqual(BLOG_TOOLS.find((tool) => tool.href === TOOL_PATH)?.tags, ["funnel", "catalogue"]);
 for (const tool of BLOG_TOOLS) {
   assert.ok(tool.tags.every((tag) => BLOG_TAG_DEFS.some((def) => def.slug === tag)));
 }
-assert.ok(outilsHubIntro().startsWith("Cent dix outils publics."));
-assert.equal(outilsHubIntro(), "Cent dix outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
-assert.equal(outilsHubIntro(110), outilsHubIntro());
+assert.ok(outilsHubIntro().startsWith("Cent onze outils publics."));
+assert.equal(outilsHubIntro(), "Cent onze outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
+assert.equal(outilsHubIntro(111), outilsHubIntro());
 assert.equal(outilsHubIntro(40), "Quarante outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 

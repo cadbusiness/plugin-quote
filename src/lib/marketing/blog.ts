@@ -185,6 +185,7 @@ export const BLOG_TOOL_LCR_LETTRE_CHANGE = "/outils/verificateur-lcr-lettre-de-c
 export const BLOG_TOOL_DEVIS_DEVISE = "/outils/verificateur-devis-devise-etrangere";
 export const BLOG_TOOL_FABRICATION_PLAN_CLIENT = "/outils/verificateur-fabrication-plan-client-contrefacon";
 export const BLOG_TOOL_AVOIR_REPRISE = "/outils/calculateur-avoir-reprise-retour-marchandise";
+export const BLOG_TOOL_CHANGEMENT_RIB = "/outils/verificateur-changement-rib-fraude-virement";
 
 export type BlogTool = {
   href: string;
@@ -280,6 +281,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     108: "Cent huit",
     109: "Cent neuf",
     110: "Cent dix",
+    111: "Cent onze",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -946,9 +948,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Un client veut rendre des pièces conformes : avoir HT et TVA, solde du client, coût de la reprise, taux de frais qui le couvre, dix points, la clause et le courrier.",
     tags: ["catalogue","relances"],
   },
+  {
+    href: BLOG_TOOL_CHANGEMENT_RIB,
+    title: "Vérificateur changement de RIB",
+    text: "Un nouveau RIB à payer ou un virement parti sur un faux compte : dix points de contrôle, qui supporte la perte, les délais, la clause du devis et le courrier.",
+    tags: ["catalogue","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "faux-rib-virement-detourne-facture-payee-devis-b2b",
+    path: "/blog/faux-rib-virement-detourne-facture-payee-devis-b2b",
+    title: "Faux RIB et virement détourné : qui supporte la perte entre fournisseur et client, et ce que le devis B2B doit prévoir",
+    description: "Votre client a payé votre facture sur un faux RIB envoyé par un escroc qui se faisait passer pour vous. Depuis l'arrêt de la Cour de cassation du 17 juin 2026 (n° 24-13.306), ce paiement n'éteint pas sa dette : l'usurpateur n'est pas un créancier apparent (article 1342-3 du code civil). Ce que cela change pour le fournisseur et pour le client, la faute de chacun, la vérification du bénéficiaire par les banques depuis le 9 octobre 2025, les premières heures, la plainte, les délais, un exemple chiffré, la clause du devis, deux courriers et un vérificateur gratuit.",
+    publishedAt: "2026-12-07",
+    readingMinutes: 49,
+    tags: ["catalogue","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisListe,
+    pinned: false,
+  },
   {
     slug: "retour-marchandise-reprise-avoir-restockage-devis-b2b",
     path: "/blog/retour-marchandise-reprise-avoir-restockage-devis-b2b",

@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "faux-rib-virement-detourne-facture-payee-devis-b2b": [
+  {
+    q: "Mon client a payé sur un faux RIB : ma facture est-elle payée ?",
+    a: "Non. Le paiement doit être fait au créancier ou à la personne désignée pour le recevoir (article 1342-2 du code civil). Un escroc qui se fait passer pour vous n'est pas un créancier apparent : la Cour de cassation l'a jugé le 17 juin 2026 (n° 24-13.306). Le paiement fait sur son compte ne libère pas votre client, qui reste débiteur de la facture.",
+  },
+  {
+    q: "J'ai payé un faux RIB de bonne foi : suis-je libéré ?",
+    a: "Non. La bonne foi ne suffit pas : l'article 1342-3 protège celui qui paie un créancier apparent, pas celui qui paie un usurpateur sur un autre compte. Vous devez toujours la facture au fournisseur. Vos recours visent l'escroc, votre banque si elle a manqué à ses obligations, et le fournisseur seulement si vous prouvez une faute de sa part.",
+  },
+  {
+    q: "Le fournisseur dont la messagerie a été piratée est-il responsable ?",
+    a: "Peut-être, en partie. L'arrêt du 17 juin 2026 ne tranche pas cette question. Le client peut demander réparation sur le fondement de la responsabilité (article 1240) s'il prouve une faute du fournisseur, un dommage et un lien entre les deux. Une messagerie sans double authentification ou un piratage connu mais passé sous silence peuvent peser. Le comportement du client compte aussi.",
+  },
+  {
+    q: "La banque doit-elle me rembourser ?",
+    a: "En principe non : un virement exécuté conformément à l'IBAN fourni est réputé bien exécuté (article L133-21 du code monétaire et financier). La banque doit s'efforcer de récupérer les fonds. Elle doit vous rembourser si elle n'a pas fait la vérification du bénéficiaire qu'elle devait faire et que ce manquement a causé l'erreur (règlement (UE) 2024/886, article 5 quater, paragraphe 8).",
+  },
+  {
+    q: "Qu'est-ce que la vérification du bénéficiaire ?",
+    a: "Depuis le 9 octobre 2025, avant un virement en euros vers un compte de la zone euro, votre banque compare le nom du bénéficiaire que vous saisissez avec le titulaire du compte. Elle vous répond : correspondance exacte, correspondance partielle avec le nom réel, aucune correspondance, ou vérification impossible. Vous pouvez passer outre, en connaissance de cause. Le service est gratuit.",
+  },
+  {
+    q: "Pourquoi le faux RIB est-il passé malgré cette vérification ?",
+    a: "Souvent parce que le virement est parti dans un fichier groupé : une entreprise peut renoncer à la vérification pour ses ordres groupés (article 5 quater, paragraphe 6). Ou parce que l'alerte a été ignorée, ou parce que le compte est hors de la zone euro, où la vérification n'est pas encore obligatoire partout. Faites partir seul le premier virement vers un nouveau compte.",
+  },
+  {
+    q: "Que faire dans la première heure ?",
+    a: "Côté client : appeler sa banque pour suspendre le virement ou demander le retour des fonds, bloquer ce RIB, prévenir le fournisseur au numéro habituel, garder les preuves. Côté fournisseur : appeler le client, vérifier sa messagerie, changer les mots de passe, prévenir les autres clients. Des deux côtés : déposer plainte.",
+  },
+  {
+    q: "Combien de temps ai-je pour agir ?",
+    a: "Cinq ans pour l'action en paiement de la facture, à partir de son échéance, et pour l'action civile en réparation, à partir du jour où vous avez connu ou auriez dû connaître les faits (article 2224 du code civil). Six années révolues pour l'action publique en matière de délit, à partir du jour de l'infraction (article 8 du code de procédure pénale, version en vigueur au 7 décembre 2026). En pratique, ce sont les premières heures qui comptent.",
+  },
+  {
+    q: "Que mettre dans mon devis pour éviter cela ?",
+    a: "Au minimum une ligne près de vos coordonnées : « Nos coordonnées bancaires ne changent jamais par e-mail. En cas de doute, appelez-nous au [numéro]. » Au mieux, une clause qui dit comment un changement se fait, qui le signe, comment il se confirme et quand il prend effet. Le vérificateur propose une clause à adapter, côté fournisseur et côté client.",
+  },
+  {
+    q: "QuoteBuilder protège-t-il contre la fraude au faux RIB ?",
+    a: "Non. QuoteBuilder reçoit et suit des demandes de devis ; il ne gère ni les factures, ni les paiements, ni les coordonnées bancaires, et n'a pas de champ pour un IBAN. Vous pouvez noter un contre-appel dans une note interne du dossier, qui ne se modifie pas. La mention sur vos coordonnées bancaires se met dans votre propre devis et votre facture.",
+  },
+  ],
   "retour-marchandise-reprise-avoir-restockage-devis-b2b": [
   {
     q: "Un client professionnel peut-il me rendre de la marchandise conforme ?",
