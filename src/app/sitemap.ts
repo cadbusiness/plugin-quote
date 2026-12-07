@@ -138,6 +138,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/faux-rib-virement-detourne-facture-payee-devis-b2b": "2026-12-07",
   "/secteurs/funnel-devis-sous-traitance-electronique-cablage": "2026-12-07",
   "/outils/verificateur-changement-rib-fraude-virement": "2026-12-07",
+  "/blog/tolerance-quantite-livree-surplus-manquant-facturation-devis-b2b": "2026-12-07",
+  "/outils/calculateur-tolerance-quantite-livree": "2026-12-07",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

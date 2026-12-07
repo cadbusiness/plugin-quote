@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "tolerance-quantite-livree-surplus-manquant-facturation-devis-b2b": [
+  {
+    q: "Puis-je livrer plus que la quantité commandée et le facturer ?",
+    a: "Oui, si une tolérance s'applique au client et que la clause prévoit la facturation à la quantité livrée. La tolérance doit être écrite dans le devis accepté, ou dans des CGV que le client a reçues et acceptées avant de commander (article 1119 du code civil), ou résulter d'un usage de votre profession que vous pouvez prouver (article 1194). Sans cela, ou au-delà de la fourchette, le client peut refuser le surplus, et vous ne le facturez qu'avec son accord écrit.",
+  },
+  {
+    q: "Une tolérance de plus ou moins 10 % est-elle prévue par la loi ?",
+    a: "Non. Il n'existe pas de tolérance légale générale pour des marchandises fabriquées en série. Les articles 1616 à 1622 du code civil, qui parlent d'un vingtième, traitent de la contenance, surtout pour les immeubles. Les pourcentages courants viennent des contrats et des usages professionnels, comme le barème de l'imprimerie (10 % jusqu'à 2 000 exemplaires, puis dégressif jusqu'à 2 % au-delà de 100 000, dans l'édition de 1997 des usages publiés par la FICG et l'UNIIC).",
+  },
+  {
+    q: "Mes CGV prévoient une tolérance, les conditions d'achat du client l'excluent : qui l'emporte ?",
+    a: "Aucune des deux. Le deuxième alinéa de l'article 1119 du code civil dit que les clauses incompatibles des conditions générales des deux parties sont sans effet. On revient alors à la quantité commandée, sauf usage prouvé. Pour éviter ce cas, écrivez la tolérance dans le devis accepté : les conditions particulières l'emportent sur les conditions générales (troisième alinéa du même article).",
+  },
+  {
+    q: "Le client garde le surplus mais refuse de payer : que faire ?",
+    a: "Écrivez-lui en lui laissant le choix : soit il rend les pièces en plus, que vous reprenez à vos frais, soit il les garde et les paie au prix du devis. C'est aussi la règle de la convention de Vienne pour la vente internationale (article 52) : l'acheteur peut refuser l'excédent, mais s'il le garde, il le paie au tarif du contrat. Gardez sa réponse écrite.",
+  },
+  {
+    q: "J'ai livré moins que prévu : le client peut-il exiger le reste ?",
+    a: "Si la livraison reste dans la fourchette d'une tolérance qui s'applique, non : la livraison vaut exécution complète. Sous la fourchette, ou sans tolérance, oui : le client peut exiger le reste, réduire le prix en proportion ou demander réparation de son préjudice (articles 1217 et 1223 du code civil). Proposez une date de livraison du reliquat, ou un accord écrit pour solder la commande à la quantité livrée.",
+  },
+  {
+    q: "Faut-il facturer la quantité commandée ou la quantité livrée ?",
+    a: "Cela dépend du devis. Avec un prix unitaire et une clause « facturation à la quantité livrée », vous facturez ce qui est livré dans la fourchette. Avec un prix global, le prix reste dû dans la fourchette si la clause le dit, et le surplus n'est pas facturé. Sans règle écrite, attendez-vous à une discussion : le client paiera ce qui l'arrange.",
+  },
+  {
+    q: "Comment calculer la fourchette quand le pourcentage ne tombe pas juste ?",
+    a: "Calculez le pourcentage sur la quantité commandée, puis arrondissez dans le sens qui respecte la tolérance : le bas de la fourchette au nombre entier supérieur, le haut au nombre entier inférieur. Pour 333 pièces à plus ou moins 10 %, la fourchette va de 300 à 366. Le mieux est d'écrire dans le devis la fourchette en pièces, en plus du pourcentage.",
+  },
+  {
+    q: "Mon client a besoin d'exactement la quantité commandée : comment faire ?",
+    a: "Proposez une tolérance en plus seulement (« jamais moins que commandé, au plus 10 % de plus »), ou une quantité exacte avec un prix qui intègre la surproduction nécessaire pour être sûr d'avoir le compte. Écrivez le besoin ferme dans le devis. Une tolérance en moins dans vos CGV ne vous protège pas face à un client qui avait dit par écrit qu'il lui fallait cette quantité.",
+  },
+  {
+    q: "Les usages de l'imprimerie s'appliquent-ils à mon métier ?",
+    a: "Pas d'office. Ils ont été publiés par des organisations de l'imprimerie pour les industriels graphiques et leurs clients. Ils peuvent servir de repère pour écrire votre propre barème, mais pour un autre métier il faut soit un usage propre à ce métier, que vous devrez prouver, soit une clause écrite et acceptée. Renseignez-vous auprès de votre fédération.",
+  },
+  {
+    q: "QuoteBuilder peut-il gérer une tolérance de quantité ou un reliquat ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis. Il n'a pas de champ de tolérance, pas de quantité livrée, pas de reliquat, pas de facture et pas de statut après Gagné. Vous pouvez ajouter au funnel des questions Liste ou Texte sur la quantité minimale ferme ou la tolérance acceptée, et garder l'accord du client dans les notes internes du dossier. La livraison et la facturation se suivent dans vos outils.",
+  },
+  ],
   "faux-rib-virement-detourne-facture-payee-devis-b2b": [
   {
     q: "Mon client a payé sur un faux RIB : ma facture est-elle payée ?",
