@@ -1613,6 +1613,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-10",
   },
+  {
+    path: "/blog/essais-reception-usine-site-fat-sat-equipement-mise-au-point-paiement-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-11",
+  },
+  {
+    path: "/blog/pieces-rechange-disponibilite-duree-fin-serie-equipement-professionnel-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-11",
+  },
+  {
+    path: "/outils/calculateur-echeancier-essais-reception-equipement",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-11",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

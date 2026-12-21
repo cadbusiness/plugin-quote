@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "essais-reception-usine-site-fat-sat-equipement-mise-au-point-paiement-devis-b2b": [
+  {
+    q: "Qu'est-ce qu'un essai de réception en usine (FAT) ?",
+    a: "C'est un essai fait chez le fournisseur, avant l'expédition, souvent en présence du client. Il vérifie que l'équipement est complet, conforme à la commande et qu'il fonctionne. Sa réussite autorise en général l'expédition et, si le devis le prévoit, le paiement d'un jalon. Il ne vaut pas réception définitive, sauf si le contrat le dit.",
+  },
+  {
+    q: "Qu'est-ce qu'un essai de réception sur site (SAT) ?",
+    a: "C'est un essai fait chez le client, après l'installation et la mise en service, dans les conditions réelles : produit du client, opérateurs, utilités, équipements voisins. C'est là que se mesurent les performances promises, comme la cadence ou la précision.",
+  },
+  {
+    q: "Un procès-verbal de réception signé sans réserve protège-t-il le fournisseur ?",
+    a: "Pas toujours. Pour un matériel courant, la réception sans réserve couvre les défauts apparents de conformité (Cass. 1re civ., 12 juillet 2005, n° 03-13.851). Pour une machine complexe, la Cour de cassation a jugé que l'obligation de délivrance n'est pleinement exécutée qu'une fois réalisée la mise au point effective, et un procès-verbal signé sans réserve n'a pas suffi à prouver cette délivrance (Cass. com., 10 février 2015, n° 13-24.501).",
+  },
+  {
+    q: "Que veut dire « mise au point effective » ?",
+    a: "C'est l'expression de l'arrêt du 10 février 2015. Elle vise le moment où la machine fait ce pour quoi elle a été vendue, après installation, mise en route et réglages. Dans cette affaire, le tour n'avait jamais pu fabriquer les pièces prévues avec la précision promise, malgré des réglages pendant plus d'un an.",
+  },
+  {
+    q: "Comment écrire un critère de cadence dans le devis ?",
+    a: "Donnez la valeur, le produit et son format, la durée de l'essai, la façon de compter et la tolérance admise. Par exemple : « 50 barquettes par minute, produit du client de 250 g, pendant deux heures de production continue, tolérance de 5 % ». Précisez ce qui se passe si le critère n'est pas atteint.",
+  },
+  {
+    q: "Comment classer les réserves ?",
+    a: "Séparez les réserves bloquantes (sécurité, fonction principale, performance sous le critère) des réserves non bloquantes (finition, documentation, option mineure). Les premières empêchent l'expédition ou la réception. Les secondes sont listées avec un responsable et une date de levée.",
+  },
+  {
+    q: "Que faire si le client ne vient pas aux essais ?",
+    a: "Le devis peut prévoir une convocation écrite avec un délai, puis des essais faits par le fournisseur, un compte rendu envoyé au client, un délai pour ses observations, et une réception réputée si les critères sont atteints et qu'aucune observation motivée n'arrive. La clause doit rester raisonnable.",
+  },
+  {
+    q: "Quand commence la garantie d'un équipement ?",
+    a: "Cela dépend de ce qui est écrit. On la fait souvent partir de la réception sur site ou de la mise en service, avec une date limite si la mise en service tarde pour une raison qui ne vient pas du fournisseur. La garantie légale des vices cachés suit ses propres règles.",
+  },
+  {
+    q: "Le client peut-il retenir un paiement tant que la cadence n'est pas atteinte ?",
+    a: "Si le devis relie ce paiement aux essais sur site réussis, oui, tant que le critère n'est pas atteint selon la méthode prévue. Si le devis ne dit rien, la discussion porte sur ce que la machine devait faire et sur la mise au point. D'où l'intérêt d'écrire les jalons et les critères avant la commande.",
+  },
+  {
+    q: "QuoteBuilder gère-t-il les essais de réception et les jalons ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis B2B et vous aide à les suivre en équipe. Vous pouvez demander dans votre funnel si le client prévoit des essais et quelle performance il attend, garder le protocole prévu dans les notes internes et suivre le dossier par ses statuts. Il ne suit pas les essais, ne produit pas de procès-verbal, ne fait pas signer et ne facture pas les jalons.",
+  },
+  ],
+  "pieces-rechange-disponibilite-duree-fin-serie-equipement-professionnel-devis-b2b": [
+  {
+    q: "Le fournisseur doit-il garantir la disponibilité des pièces de rechange à un client professionnel ?",
+    a: "Pas pour une durée fixée par la loi, d'après les textes lus. Entre professionnels, cela dépend de ce qui est écrit dans le devis ou les conditions de vente. L'article L111-4 du code de la consommation organise l'information sur la disponibilité des pièces détachées, jusqu'au consommateur.",
+  },
+  {
+    q: "Que dit l'article L111-4 du code de la consommation ?",
+    a: "Il oblige le fabricant ou l'importateur de biens meubles à informer le vendeur professionnel de la disponibilité ou non des pièces détachées indispensables, et le cas échéant de la période ou de la date jusqu'à laquelle elles sont disponibles. Le vendeur doit donner cette information au consommateur avant la vente. Pour certains équipements, il prévoit aussi une disponibilité minimale d'au moins cinq ans après la dernière unité du modèle.",
+  },
+  {
+    q: "La directive européenne sur la réparation s'applique-t-elle aux équipements professionnels ?",
+    a: "La directive (UE) 2024/1799 dit qu'elle s'applique à la réparation des biens achetés par les consommateurs. Un équipement acheté par une entreprise pour son activité n'entre pas dans ce cadre.",
+  },
+  {
+    q: "Quelle durée de disponibilité écrire ?",
+    a: "Celle que vous pouvez tenir, compte tenu de vos fournisseurs de composants. Il n'y a pas de durée standard entre professionnels dans les textes lus. Écrivez la durée, le point de départ et les pièces concernées.",
+  },
+  {
+    q: "Pourquoi le point de départ est-il important ?",
+    a: "Parce qu'une durée à compter de la mise en service et une durée à compter de la fin de commercialisation du modèle ne donnent pas la même date de fin. Si le modèle est arrêté plusieurs années après la vente, la seconde formule dure plus longtemps.",
+  },
+  {
+    q: "Que faire quand une pièce n'est plus fabriquée ?",
+    a: "Le devis peut prévoir un préavis écrit, une dernière commande possible pendant ce préavis, et une proposition de solution équivalente. Si une adaptation est nécessaire, elle peut faire l'objet d'un devis séparé.",
+  },
+  {
+    q: "Le kit de pièces remplace-t-il un engagement de disponibilité ?",
+    a: "Non. Le kit contient un nombre limité de pièces, souvent des pièces d'usure et quelques pièces critiques. Il aide au démarrage et aux premières pannes, mais il ne dit rien de la disponibilité des autres pièces dans le temps.",
+  },
+  {
+    q: "Peut-on fixer le prix des pièces pour plusieurs années ?",
+    a: "Pas toujours. On peut écrire que les pièces sont facturées au tarif en vigueur au jour de la commande, ou prévoir une règle de révision. Un prix garanti doit être limité dans le temps.",
+  },
+  {
+    q: "La garantie couvre-t-elle la disponibilité des pièces ?",
+    a: "Non. La garantie des vices cachés et la garantie contractuelle portent sur les défauts ou sur ce que la garantie contractuelle promet. Elles ne fixent pas de durée de disponibilité des pièces, sauf si le contrat le dit.",
+  },
+  {
+    q: "QuoteBuilder gère-t-il les pièces de rechange et les fins de série ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis B2B et vous aide à les suivre en équipe. Vous pouvez demander dans votre funnel si le client veut un engagement sur les pièces ou un kit, garder l'engagement prévu dans les notes internes et suivre le dossier par ses statuts. Il ne gère pas de stock, ne suit pas les fins de série et ne fait pas signer.",
+  },
+  ],
   "previsions-commande-forecast-zone-ferme-matiere-stock-sous-traitant-devis-b2b": [
   {
     q: "Une prévision de commande engage-t-elle le client ?",

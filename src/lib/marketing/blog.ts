@@ -193,6 +193,7 @@ export const BLOG_TOOL_GTI_GTR_PENALITES_MAINTENANCE = "/outils/calculateur-gti-
 export const BLOG_TOOL_NOTATION_OFFRE_MARCHE_PUBLIC = "/outils/simulateur-notation-offre-marche-public";
 export const BLOG_TOOL_CHRONOLOGIE_DEVIS_PRIME_CEE = "/outils/verificateur-chronologie-devis-prime-cee";
 export const BLOG_TOOL_EXPOSITION_PREVISIONS_COMMANDE = "/outils/calculateur-exposition-previsions-commande";
+export const BLOG_TOOL_ECHEANCIER_ESSAIS_RECEPTION_EQUIPEMENT = "/outils/calculateur-echeancier-essais-reception-equipement";
 
 export type BlogTool = {
   href: string;
@@ -296,6 +297,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     116: "Cent seize",
     117: "Cent dix-sept",
     118: "Cent dix-huit",
+    119: "Cent dix-neuf",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1010,9 +1012,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Votre client baisse ses prévisions : stock sans emploi, part couverte par ce qui est écrit, reste à votre charge, clause du devis et courriel.",
     tags: ["funnel","relances"],
   },
+  {
+    href: BLOG_TOOL_ECHEANCIER_ESSAIS_RECEPTION_EQUIPEMENT,
+    title: "Calculateur d'échéancier lié aux essais de réception d'un équipement : essais en usine, essais sur site, réserves et paiements dus",
+    text: "Votre devis lie les paiements aux essais : dû, bloqué, contesté, clause et courriel au client.",
+    tags: ["funnel","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "essais-reception-usine-site-fat-sat-equipement-mise-au-point-paiement-devis-b2b",
+    path: "/blog/essais-reception-usine-site-fat-sat-equipement-mise-au-point-paiement-devis-b2b",
+    title: "Essais de réception en usine et sur site (FAT, SAT) d'un équipement : protocole, réserves, mise au point, jalons de paiement et départ de garantie, ce que le fournisseur doit écrire dans son devis",
+    description: "Vous vendez une machine ou une ligne à une entreprise. Le client veut des essais de réception en usine avant l'expédition (FAT) et sur son site après la mise en service (SAT). Ce que vaut un procès-verbal signé sans réserve, ce que juge la Cour de cassation sur la mise au point des machines complexes (2015), comment écrire le protocole, les réserves, les jalons de paiement et le départ de la garantie dans le devis, un exemple chiffré sur une ligne de conditionnement et un calculateur gratuit.",
+    publishedAt: "2026-12-11",
+    readingMinutes: 40,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "pieces-rechange-disponibilite-duree-fin-serie-equipement-professionnel-devis-b2b",
+    path: "/blog/pieces-rechange-disponibilite-duree-fin-serie-equipement-professionnel-devis-b2b",
+    title: "Pièces de rechange d'un équipement vendu à une entreprise : durée de disponibilité, fin de série, préavis, stock et prix, ce que le fournisseur doit écrire dans son devis",
+    description: "Votre client professionnel demande pendant combien de temps les pièces de rechange de la machine seront disponibles. Ce que dit l'article L111-4 du code de la consommation, pourquoi il vise l'information du consommateur, ce que prévoient le règlement européen sur l'écoconception et la directive sur la réparation, ce qu'il faut écrire dans le devis entre professionnels (durée, point de départ, préavis de fin de série, dernière commande, pièces équivalentes, prix), un exemple chiffré sur une encartonneuse et un canevas.",
+    publishedAt: "2026-12-11",
+    readingMinutes: 34,
+    tags: ["funnel","catalogue"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.produits,
+    pinned: false,
+  },
   {
     slug: "previsions-commande-forecast-zone-ferme-matiere-stock-sous-traitant-devis-b2b",
     path: "/blog/previsions-commande-forecast-zone-ferme-matiere-stock-sous-traitant-devis-b2b",
