@@ -68,10 +68,10 @@ const secteursHub = readFileSync(join(process.cwd(), "src/app/(marketing)/secteu
 assert.ok(secteursHub.includes("/secteurs/funnel-devis-palettes-caisses-bois-export"));
 assert.ok(secteursHub.includes("Palettes et caisses bois"));
 
-assert.equal(BLOG_TOOLS.length, 115);
-assert.equal(BLOG_POSTS.length, 127);
-assert.equal(outilsHubIntro(), "Cent quinze outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
-assert.equal(outilsHubIntro(115), outilsHubIntro());
+assert.equal(BLOG_TOOLS.length, 116);
+assert.equal(BLOG_POSTS.length, 128);
+assert.equal(outilsHubIntro(), "Cent seize outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
+assert.equal(outilsHubIntro(116), outilsHubIntro());
 assert.equal(outilsHubIntro(71), "Soixante-et-onze outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
 assert.equal(outilsHubIntro(80), "Quatre-vingts outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
 assert.equal(outilsHubIntro(61), "Soixante-et-un outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");

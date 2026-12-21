@@ -190,6 +190,7 @@ export const BLOG_TOOL_TOLERANCE_QUANTITE = "/outils/calculateur-tolerance-quant
 export const BLOG_TOOL_SOUS_TRAITANCE_RGPD = "/outils/verificateur-sous-traitance-rgpd-article-28";
 export const BLOG_TOOL_ANTICORRUPTION_FOURNISSEUR = "/outils/verificateur-questionnaire-anticorruption-fournisseur";
 export const BLOG_TOOL_GTI_GTR_PENALITES_MAINTENANCE = "/outils/calculateur-gti-gtr-penalites-maintenance";
+export const BLOG_TOOL_NOTATION_OFFRE_MARCHE_PUBLIC = "/outils/simulateur-notation-offre-marche-public";
 
 export type BlogTool = {
   href: string;
@@ -290,6 +291,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     113: "Cent treize",
     114: "Cent quatorze",
     115: "Cent quinze",
+    116: "Cent seize",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -986,9 +988,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Un client demande une GTI et une GTR : heure limite, retard en heures ouvrées, pénalités, plafond du mois, comparaison avec la clause 24 h sur 24, clause du devis et courriel.",
     tags: ["funnel","catalogue"],
   },
+  {
+    href: BLOG_TOOL_NOTATION_OFFRE_MARCHE_PUBLIC,
+    title: "Simulateur de notation d'une offre de marché public : prix, valeur technique et critère environnemental",
+    text: "Une consultation note le prix, la valeur technique et l'environnement : rang, prix seuil, valeur d'un point, quatre méthodes, plan du mémoire et courriel de motifs de rejet.",
+    tags: ["funnel","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "repondre-marche-public-procedure-adaptee-criteres-notation-prix-memoire-technique-b2b",
+    path: "/blog/repondre-marche-public-procedure-adaptee-criteres-notation-prix-memoire-technique-b2b",
+    title: "Répondre à un marché public en procédure adaptée : critères pondérés, notation du prix, critère environnemental et mémoire technique, ce que la PME doit savoir avant de chiffrer",
+    description: "Une communauté de communes publie une consultation en procédure adaptée et note les offres sur le prix, la valeur technique et l'environnement. Comment lire le règlement de la consultation, ce que dit le code de la commande publique sur les critères et leur pondération, le critère environnemental obligatoire depuis le 21 août 2026, les trois méthodes de notation du prix de la fiche DAJ, l'arrêt Belleville-sur-Loire, l'offre anormalement basse, le mémoire technique, la demande des motifs de rejet, un exemple chiffré où trois méthodes donnent trois gagnants, et un simulateur gratuit.",
+    publishedAt: "2026-12-09",
+    readingMinutes: 47,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "delai-intervention-garanti-gti-gtr-penalites-contrat-maintenance-devis-b2b",
     path: "/blog/delai-intervention-garanti-gti-gtr-penalites-contrat-maintenance-devis-b2b",

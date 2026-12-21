@@ -163,13 +163,13 @@ assert.ok(outilsHub.includes("calculateur de frais de stockage d'une commande no
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 115);
-assert.equal(BLOG_POSTS.length, 127);
-assert.equal(outilsHubIntro(), "Cent quinze outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
-assert.equal(outilsHubIntro(115), outilsHubIntro());
+assert.equal(BLOG_TOOLS.length, 116);
+assert.equal(BLOG_POSTS.length, 128);
+assert.equal(outilsHubIntro(), "Cent seize outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
+assert.equal(outilsHubIntro(116), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(filterBlogPosts(BLOG_POSTS, { tag: "catalogue" }).length, 76);
-assert.equal(filterBlogPosts(BLOG_POSTS, { tag: "relances" }).length, 79);
+assert.equal(filterBlogPosts(BLOG_POSTS, { tag: "relances" }).length, 80);
 
 function faqQuestionCount(body: string) {
   const marker = "\n## FAQ\n";

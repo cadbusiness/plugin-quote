@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "repondre-marche-public-procedure-adaptee-criteres-notation-prix-memoire-technique-b2b": [
+  {
+    q: "Qu'est-ce qu'un MAPA ?",
+    a: "Un marché à procédure adaptée. C'est une procédure dont l'acheteur fixe librement les modalités, dans le respect des principes de la commande publique, quand la valeur estimée du besoin est inférieure aux seuils européens (article L2123-1 du code de la commande publique). Fin 2026, ces seuils sont de 216 000 € HT pour les fournitures et services d'une collectivité et de 5 404 000 € HT pour les travaux. En dessous de 60 000 € HT (fournitures et services) ou 100 000 € HT (travaux), l'acheteur peut même se passer de publicité et de mise en concurrence.",
+  },
+  {
+    q: "Les critères de notation doivent-ils être pondérés en procédure adaptée ?",
+    a: "Le code impose la pondération en procédure formalisée, sauf impossibilité objective (article R2152-12). En procédure adaptée, l'article R2152-11 impose que les critères d'attribution et les modalités de leur mise en œuvre soient indiqués dans les documents de la consultation. Dans les faits, la plupart des RC de procédure adaptée donnent une pondération. Si elle manque, posez la question par le profil d'acheteur.",
+  },
+  {
+    q: "Un marché public peut-il encore être attribué sur le seul prix ?",
+    a: "Plus pour les consultations engagées depuis le 21 août 2026. L'article R2152-7, modifié par le décret du 2 mai 2022, ne prévoit plus que deux options : le critère unique du coût, apprécié de manière globale et en tenant compte de l'environnement, ou plusieurs critères dont le prix ou le coût et au moins un critère environnemental. Les consultations lancées avant cette date restent soumises à l'ancienne règle.",
+  },
+  {
+    q: "Comment est calculée la note de prix ?",
+    a: "Cela dépend de la méthode choisie par l'acheteur. La plus répandue, la méthode classique, donne la note maximale à l'offre la moins chère et aux autres : barème × prix le plus bas / prix de l'offre. La fiche de la DAJ présente aussi la notation linéaire, entre le prix le plus bas et le plus élevé, et des formules fondées sur le prix moyen des offres. Avec les mêmes offres, ces méthodes peuvent donner des gagnants différents.",
+  },
+  {
+    q: "L'acheteur doit-il publier sa méthode de notation ?",
+    a: "Non. Le Conseil d'État a jugé le 3 novembre 2014 (Commune de Belleville-sur-Loire, n° 373362) que l'acheteur définit librement la méthode de notation et n'est pas tenu de la publier. Mais une méthode qui neutralise la pondération ou peut conduire à ne pas retenir la meilleure offre est irrégulière, même publiée. Les sous-critères qui influencent la présentation des offres, eux, doivent être annoncés.",
+  },
+  {
+    q: "Qu'est-ce qu'une offre anormalement basse ?",
+    a: "Une offre dont le prix est manifestement sous-évalué et de nature à compromettre la bonne exécution du marché (article L2152-5). L'acheteur qui en soupçonne une doit demander des justifications à l'entreprise, et la rejette si elles ne sont pas satisfaisantes ou si l'offre ne respecte pas le droit social, du travail ou de l'environnement. Il n'y a pas de pourcentage légal : un écart de prix avec une autre offre ne suffit pas à lui seul (Conseil d'État, 29 mai 2013, n° 366606).",
+  },
+  {
+    q: "Que mettre dans un mémoire technique ?",
+    a: "Des réponses précises au cahier des charges de ce marché, organisées selon les sous-critères du RC et dans le même ordre : qui intervient, combien d'heures, comment la qualité est contrôlée, comment les absences sont remplacées, comment se passe le démarrage, ce que vous faites pour l'environnement. Des faits et des preuves plutôt que des adjectifs, et rien que vous ne puissiez tenir pendant toute la durée du marché.",
+  },
+  {
+    q: "Peut-on proposer une variante dans un MAPA ?",
+    a: "Oui, sauf si les documents de la consultation l'interdisent : en procédure adaptée, les variantes sont autorisées sauf mention contraire (article R2151-8). Lisez si le RC exige aussi une offre de base. La variante est notée avec les mêmes critères que l'offre de base ; elle n'a d'intérêt que si elle rapporte des points.",
+  },
+  {
+    q: "Comment connaître les raisons du rejet de mon offre ?",
+    a: "En procédure adaptée, demandez-les par écrit à l'acheteur. Il a quinze jours à compter de la réception de la demande pour vous communiquer les motifs du rejet, et, si votre offre était régulière, acceptable et appropriée, les caractéristiques et avantages de l'offre retenue et le nom de l'attributaire (article R2181-2). En procédure formalisée, la notification de rejet contient déjà les motifs (article R2181-3).",
+  },
+  {
+    q: "QuoteBuilder peut-il gérer mes réponses aux appels d'offres ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis B2B et vous aide à les suivre en équipe. Il ne surveille pas les profils d'acheteurs, n'a pas de champ date limite ou note obtenue, ne calcule pas de classement et ne permet pas à l'équipe de joindre un mémoire au dossier. Il est utile pour les acheteurs publics qui vous demandent un devis directement, et pour garder dans les notes internes ce que vous apprenez de chaque consultation. Le calcul de notation se fait avec le simulateur gratuit.",
+  },
+  ],
   "delai-intervention-garanti-gti-gtr-penalites-contrat-maintenance-devis-b2b": [
   {
     q: "Quelle est la différence entre GTI et GTR ?",
