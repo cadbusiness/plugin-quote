@@ -32,6 +32,7 @@ import {
   SLUG,
   compute,
   eur,
+  formatPct,
   pct,
 } from "./calculateur-livraison-facturation-partielle-devis";
 
@@ -333,6 +334,11 @@ assert.equal(eur(2016000), "20 160,00 €");
 assert.equal(eur(0), "0,00 €");
 assert.equal(eur(-360000), "-3 600,00 €");
 assert.equal(pct(80), "80,00 %");
+assert.equal(formatPct(33.33), "33,33 %");
+assert.equal(formatPct(12.5), "12,5 %");
+assert.equal(formatPct(30), "30 %");
+assert.equal(formatPct(33.33).includes("."), false);
+assert.equal(formatPct(12.5).includes("."), false);
 
 const d = run({});
 assert.equal(d.ok, true);
@@ -408,5 +414,113 @@ for (const k of ["toString", "valueOf", "hasOwnProperty", "__proto__", "isProtot
 assert.equal(run({ ht1: "18000,50" }).ok, true);
 assert.equal(run({ portUnique: "1000000", portParLot: "0" }).surcoutPortC, 0);
 assert.equal(run({ nom4: "Lot 4", ht4: "1000", date4: "2027-02-01" }).lignes?.length, 4);
+
+for (const taux of ["12.5", "33.33"]) {
+  const affiche = taux.replace(".", ",") + " %";
+  for (const imputation of ["prorata", "premier", "dernier"]) {
+    const rTaux = run({ acomptePct: taux, imputation, clause: "oui" });
+    assert.equal(rTaux.ok, true, taux + " " + imputation);
+    for (const text of [rTaux.resume ?? "", rTaux.clause ?? "", rTaux.message ?? ""]) {
+      assert.ok(text.includes(affiche), imputation + " " + taux + " missing " + affiche);
+      assert.equal(text.includes(taux), false, imputation + " " + taux + " still has a decimal point");
+      assert.equal(text.includes(taux + " %"), false, imputation + " " + taux + " still shows a dotted percent");
+    }
+  }
+}
+assert.ok((d.resume ?? "").includes("Acompte (30 %) :"));
+assert.ok((d.clause ?? "").includes("L'acompte de 30 %"));
+assert.ok((d.message ?? "").includes("acompte de 30 %"));
+
+function lotsInactifs(depuis: number): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (let i = depuis; i <= N; i++) {
+    out["nom" + i] = "";
+    out["ht" + i] = "0";
+    out["date" + i] = "";
+  }
+  return out;
+}
+
+const rReport = run({
+  clause: "oui",
+  imputation: "premier",
+  acomptePct: "30",
+  nom1: "Lot 1",
+  ht1: "5000",
+  date1: "2026-11-30",
+  nom2: "Lot 2",
+  ht2: "18000",
+  date2: "2026-12-14",
+  ...lotsInactifs(3),
+});
+assert.equal(rReport.ok, true);
+assert.equal(rReport.totalC, 2300000);
+assert.equal(rReport.acompteTotalC, 690000);
+assert.equal(rReport.soldeTotalC, 1610000);
+assert.equal(rReport.hasNeg, false);
+assert.equal(rReport.lignes?.length, 2);
+assert.equal(rReport.lignes?.[0]?.impC, 500000);
+assert.equal(rReport.lignes?.[0]?.netC, 0);
+assert.equal(eur(rReport.lignes?.[0]?.netC ?? -1), "0,00 €");
+assert.equal(rReport.lignes?.[1]?.impC, 190000);
+assert.equal(eur(rReport.lignes?.[1]?.impC ?? -1), "1 900,00 €");
+assert.equal(rReport.lignes?.[1]?.netC, 1610000);
+assert.ok((rReport.message ?? "").includes("0,00 € HT"));
+assert.equal((rReport.verdict.texte ?? "").includes("facture négative"), false);
+{
+  const lignes = rReport.lignes ?? [];
+  const sumImp = lignes.reduce((sum, ligne) => sum + ligne.impC, 0);
+  const sumNet = lignes.reduce((sum, ligne) => sum + ligne.netC, 0);
+  assert.equal(sumImp, rReport.acompteTotalC);
+  assert.equal(sumNet, rReport.soldeTotalC);
+  assert.equal(sumImp + sumNet, rReport.totalC);
+}
+
+const rSuite = run({
+  clause: "oui",
+  imputation: "premier",
+  acomptePct: "30",
+  nom1: "Lot 1",
+  ht1: "2000",
+  date1: "2026-11-30",
+  nom2: "Lot 2",
+  ht2: "1500",
+  date2: "2026-12-14",
+  nom3: "Lot 3",
+  ht3: "19500",
+  date3: "2027-01-25",
+  ...lotsInactifs(4),
+});
+assert.equal(rSuite.ok, true);
+assert.equal(rSuite.acompteTotalC, 690000);
+assert.equal(rSuite.hasNeg, false);
+assert.equal(rSuite.lignes?.[0]?.netC, 0);
+assert.equal(rSuite.lignes?.[0]?.impC, 200000);
+assert.equal(rSuite.lignes?.[1]?.netC, 0);
+assert.equal(rSuite.lignes?.[1]?.impC, 150000);
+assert.equal(rSuite.lignes?.[2]?.impC, 340000);
+assert.equal(rSuite.lignes?.[2]?.netC, 1610000);
+{
+  const lignes = rSuite.lignes ?? [];
+  const sumImp = lignes.reduce((sum, ligne) => sum + ligne.impC, 0);
+  const sumNet = lignes.reduce((sum, ligne) => sum + ligne.netC, 0);
+  assert.equal(sumImp, rSuite.acompteTotalC);
+  assert.equal(sumNet, rSuite.soldeTotalC);
+  assert.equal(sumImp + sumNet, rSuite.totalC);
+}
+
+const rPremierLarge = run({ clause: "oui", imputation: "premier" });
+assert.equal(rPremierLarge.ok, true);
+assert.equal(rPremierLarge.hasNeg, false);
+assert.equal(rPremierLarge.lignes?.[0]?.impC, 1080000);
+assert.equal(rPremierLarge.lignes?.[1]?.impC, 0);
+assert.equal(rPremierLarge.lignes?.[2]?.impC, 0);
+{
+  const lignes = rPremierLarge.lignes ?? [];
+  const sumImp = lignes.reduce((sum, ligne) => sum + ligne.impC, 0);
+  const sumNet = lignes.reduce((sum, ligne) => sum + ligne.netC, 0);
+  assert.equal(sumImp, rPremierLarge.acompteTotalC);
+  assert.equal(sumNet, rPremierLarge.soldeTotalC);
+}
 
 console.log("seo pm 2026-12-17 tests ok");

@@ -209,6 +209,10 @@ export function pct(val: number): string {
   return val.toFixed(2).replace(".", ",") + " %";
 }
 
+export function formatPct(n: number): string {
+  return String(n).replace(".", ",") + " %";
+}
+
 function clean(s: unknown): string {
   return String(s === undefined || s === null ? "" : s)
     .replace(/\s+/g, " ")
@@ -306,7 +310,8 @@ export function compute(raw: Record<string, string> = {}): ResultatLivraison {
         acompteRestant -= impC;
       }
     } else if (v.imputation === "premier") {
-      if (b === 0) impC = acompteTotalC;
+      impC = Math.min(l.htC, acompteRestant);
+      acompteRestant -= impC;
     } else if (b === lots.length - 1) {
       impC = acompteTotalC;
     }
@@ -378,7 +383,7 @@ export function compute(raw: Record<string, string> = {}): ResultatLivraison {
 
   const resumeLines = [
     "Devis total : " + eur(totalC) + " HT (" + lots.length + " lot" + (lots.length > 1 ? "s" : "") + ")",
-    "Acompte (" + v.acomptePct + " %) : " + eur(acompteTotalC) + " HT · Solde à facturer : " + eur(soldeTotalC) + " HT",
+    "Acompte (" + formatPct(v.acomptePct) + ") : " + eur(acompteTotalC) + " HT · Solde à facturer : " + eur(soldeTotalC) + " HT",
     "Imputation de l'acompte : " + IMPUTATION[v.imputation],
     "Délai de paiement : " + v.delaiJours + " jours date de facture",
     "Montant livré avant le dernier lot exposé au blocage : " +
@@ -398,12 +403,12 @@ export function compute(raw: Record<string, string> = {}): ResultatLivraison {
 
   const impPhrase =
     v.imputation === "prorata"
-      ? "L'acompte de " + v.acomptePct + " % versé à la commande s'impute au prorata du montant HT de chaque facture partielle."
+      ? "L'acompte de " + formatPct(v.acomptePct) + " versé à la commande s'impute au prorata du montant HT de chaque facture partielle."
       : v.imputation === "premier"
         ? "L'acompte de " +
-          v.acomptePct +
-          " % versé à la commande s'impute sur la première facture partielle (avec report éventuel du reliquat d'acompte sur la suivante)."
-        : "L'acompte de " + v.acomptePct + " % versé à la commande s'impute sur la dernière facture de solde.";
+          formatPct(v.acomptePct) +
+          " versé à la commande s'impute sur la première facture partielle (avec report éventuel du reliquat d'acompte sur la suivante)."
+        : "L'acompte de " + formatPct(v.acomptePct) + " versé à la commande s'impute sur la dernière facture de solde.";
 
   const portPhrase =
     v.origine === "client"
@@ -447,8 +452,8 @@ export function compute(raw: Record<string, string> = {}): ResultatLivraison {
     "Pour ne pas retarder la mise en service de votre site, nous vous proposons de livrer les lots prêts au fur et à mesure" +
     (v.origine === "fournisseur" ? ", sans frais de port supplémentaires à votre charge pour le reliquat," : "") +
     " et d'émettre une facture partielle à chaque livraison (après imputation de l'acompte de " +
-    v.acomptePct +
-    " %, soit " +
+    formatPct(v.acomptePct) +
+    ", soit " +
     eur(premierLot.netC) +
     " HT sur le premier lot, payable à " +
     v.delaiJours +
