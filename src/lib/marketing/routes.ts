@@ -1661,6 +1661,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-14",
   },
+  {
+    path: "/blog/pret-materiel-essai-demonstration-vente-a-l-essai-pret-a-usage-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-14",
+  },
+  {
+    path: "/outils/calculateur-cout-essai-pret-materiel-demonstration",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-14",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

@@ -188,10 +188,10 @@ assert.ok(secteursHub.includes(SECTOR_PATH));
 assert.ok(secteursHub.includes("Injection plastique et moules"));
 assert.ok(secteursHub.indexOf(SECTOR_PATH) > secteursHub.indexOf("/secteurs/funnel-devis-palettes-caisses-bois-export"));
 
-assert.equal(BLOG_TOOLS.length, 121);
-assert.equal(BLOG_POSTS.length, 136);
-assert.equal(outilsHubIntro(), "Cent vingt et un outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
-assert.equal(outilsHubIntro(121), outilsHubIntro());
+assert.equal(BLOG_TOOLS.length, 122);
+assert.equal(BLOG_POSTS.length, 137);
+assert.equal(outilsHubIntro(), "Cent vingt-deux outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
+assert.equal(outilsHubIntro(122), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 
 function faqQuestionCount(body: string) {

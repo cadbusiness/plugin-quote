@@ -356,6 +356,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Garantie de restitution d'acompte et garantie de bonne exécution demandées par le client : garantie à première demande ou caution, montant, durée, mainlevée et appel abusif, ce que le fournisseur doit écrire dans son devis : https://www.quotebuilder.co/blog/garantie-restitution-acompte-bonne-execution-premiere-demande-fournisseur-devis-b2b
 - Avance dans un marché public : quand elle est obligatoire, comment calculer son montant (5 à 30 %, taux minimal des PME), comment elle se rembourse et quand l'acheteur peut exiger une garantie à première demande : https://www.quotebuilder.co/blog/avance-marche-public-montant-remboursement-garantie-premiere-demande-titulaire-devis-b2b
 - Calculateur de coût des garanties de restitution d'acompte et de bonne exécution : trimestres entamés, frais d'acte, dates d'expiration demandées ou négociées : https://www.quotebuilder.co/outils/calculateur-garantie-restitution-acompte-bonne-execution
+- Prêter une machine à l'essai avant la commande : prêt à usage, location d'essai ou vente à l'essai, durée, casse, usure, assurance et coût, ce que le fournisseur doit écrire dans son devis : https://www.quotebuilder.co/blog/pret-materiel-essai-demonstration-vente-a-l-essai-pret-a-usage-devis-b2b
+- Calculateur du coût d'un essai de matériel avant commande : prêt, location d'essai ou vente à l'essai, coût par commande gagnée et points à écrire : https://www.quotebuilder.co/outils/calculateur-cout-essai-pret-materiel-demonstration
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 
