@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "sous-traitance-rgpd-article-28-dpa-devis-prestation-b2b": [
+  {
+    q: "Suis-je obligé de signer le DPA de mon client ?",
+    a: "Si vous traitez des données personnelles pour son compte, un contrat conforme à l'article 28 du RGPD est obligatoire, pour lui comme pour vous. Vous n'êtes pas obligé de signer son modèle tel quel : vous pouvez proposer le vôtre ou les clauses contractuelles types de la Commission européenne, et négocier les points qui dépassent le texte (délai de notification, audits, frais, responsabilité).",
+  },
+  {
+    q: "Qu'est-ce que l'article 28 impose exactement dans le contrat ?",
+    a: "Une description (objet, durée, nature et finalité du traitement, types de données, catégories de personnes, droits et obligations du responsable) et huit engagements du sous-traitant : instructions documentées, confidentialité du personnel, sécurité de l'article 32, conditions pour recourir à d'autres sous-traitants, aide pour les droits des personnes, aide pour les articles 32 à 36, suppression ou restitution en fin de prestation au choix du client, et information et audits.",
+  },
+  {
+    q: "Le RGPD fixe-t-il un délai pour signaler une violation au client ?",
+    a: "Non. L'article 33, paragraphe 2, dit seulement que le sous-traitant notifie la violation au responsable « dans les meilleurs délais après en avoir pris connaissance ». Le délai de 72 heures de l'article 33, paragraphe 1, concerne le client vis-à-vis de la CNIL. Un délai en heures pour le sous-traitant vient du contrat : 24 heures est un compromis fréquent.",
+  },
+  {
+    q: "Mon client peut-il m'auditer quand il veut, à mes frais ?",
+    a: "L'article 28 vous oblige à permettre les audits et à y contribuer, mais il ne dit rien de la fréquence ni des frais. Ces points se négocient : questionnaire d'abord, un audit sur place par an sauf incident, préavis de 30 jours, un temps inclus et le reste facturé.",
+  },
+  {
+    q: "Dois-je déclarer mon hébergeur et mes outils comme sous-traitants ultérieurs ?",
+    a: "Oui, dès qu'ils ont accès aux données du client. Il vous faut l'autorisation écrite du client, spécifique ou générale (article 28, paragraphe 2), et vous devez leur imposer les mêmes obligations par contrat. Si l'un d'eux manque à ses obligations, vous restez pleinement responsable devant votre client.",
+  },
+  {
+    q: "Les clauses contractuelles types de la Commission suffisent-elles ?",
+    a: "Elles satisfont aux exigences de l'article 28, paragraphes 3 et 4, selon la décision d'exécution (UE) 2021/915. Il faut remplir sérieusement leurs annexes, et on ne modifie pas les clauses elles-mêmes. Elles ne servent pas à encadrer un transfert de données hors de l'Union : il faut alors un autre outil.",
+  },
+  {
+    q: "Puis-je facturer le temps passé sur le DPA et les audits ?",
+    a: "Oui, c'est une décision commerciale. Le plus simple est de l'annoncer dans le devis : une ligne pour la mise en place du cadre, et un temps inclus par an pour les audits et questionnaires, avec le tarif au delà. Dans l'exemple, cela représente 2 790 € HT sur trois ans, soit 8,33 % d'un contrat de 33 480 € HT.",
+  },
+  {
+    q: "Ma responsabilité peut-elle être plafonnée dans le DPA ?",
+    a: "Entre vous et votre client, un plafond contractuel est en principe possible entre professionnels, dans les limites du droit commun. Il ne joue pas contre les personnes concernées, qui peuvent agir sur le fondement de l'article 82 du RGPD. Vérifiez aussi ce que couvre votre assurance avant d'accepter une responsabilité illimitée.",
+  },
+  {
+    q: "Je n'ai accès à aucune donnée personnelle : que répondre au service achats ?",
+    a: "Dites-le par écrit, en décrivant la prestation, et proposez de signer une attestation simple plutôt qu'un DPA de sous-traitance. Si votre prestation change et que vous accédez plus tard à des données, le sujet reviendra à ce moment-là.",
+  },
+  {
+    q: "QuoteBuilder gère-t-il les DPA et les contrats de sous-traitance ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis. Vous pouvez ajouter au funnel des questions Liste ou Texte sur les données personnelles et sur l'existence d'un DPA, garder ce qui a été convenu dans les notes internes et mettre le dossier « En attente » pendant la relecture. Le DPA, sa signature et ses annexes restent dans vos outils : l'équipe ne peut pas joindre de fichier au dossier.",
+  },
+  ],
+  "produits-defectueux-directive-2024-2853-logiciel-composant-devis-b2b": [
+  {
+    q: "Un logiciel peut-il être un produit défectueux ?",
+    a: "Selon la directive (UE) 2024/2853, oui : sa définition du produit comprend expressément les logiciels, pour les produits mis sur le marché ou mis en service après le 9 décembre 2026. Les logiciels libres fournis hors activité commerciale sont exclus. En France, l'article 1245-2 du code civil, qui définit le produit comme un bien meuble, n'a pas encore été modifié : la transposition doit passer par une ordonnance.",
+  },
+  {
+    q: "La France a-t-elle transposé la directive au 9 décembre 2026 ?",
+    a: "Non. Le projet de loi n° 192, enregistré au Sénat le 25 novembre 2026, habilite le Gouvernement à la transposer par ordonnance dans les neuf mois suivant la promulgation de la loi. Au 8 décembre 2026, les articles 1245 à 1245-17 du code civil sont inchangés.",
+  },
+  {
+    q: "Je fabrique une pièce sur le plan de mon client : suis-je responsable si le produit blesse quelqu'un ?",
+    a: "Vous êtes fabricant d'un composant, et la victime peut agir contre vous et contre le fabricant du produit. Mais vous n'êtes pas responsable si vous prouvez que le défaut vient de la conception du produit ou des instructions de votre client (article 1245-10, dernier alinéa, du code civil ; article 11 de la directive). Gardez le plan, sa version et la validation.",
+  },
+  {
+    q: "Puis-je écrire dans mon devis que je ne suis pas responsable des dommages corporels ?",
+    a: "Non, une telle clause n'a pas d'effet envers la victime : l'article 1245-14 du code civil et l'article 15 de la directive l'interdisent. Vous pouvez en revanche organiser la répartition finale avec votre client professionnel, par exemple par un plafond contractuel ou, pour un logiciel fourni par une petite entreprise, une renonciation au recours.",
+  },
+  {
+    q: "Qu'est-ce que la renonciation au recours pour les petites entreprises ?",
+    a: "L'article 12, paragraphe 2, de la directive prévoit que le fabricant qui intègre un composant logiciel n'a pas de recours contre le fabricant de ce logiciel si ce dernier était une microentreprise ou une petite entreprise au moment de la mise sur le marché, et si l'intégrateur y a renoncé par contrat. Ce n'est pas automatique : il faut l'écrire.",
+  },
+  {
+    q: "Les dommages matériels chez mon client industriel sont-ils couverts par ce régime ?",
+    a: "Aujourd'hui, le code civil couvre les dommages aux biens au delà de 500 €, sans distinguer les biens professionnels, et permet les clauses entre professionnels pour ces biens. La directive exclut les biens utilisés exclusivement à des fins professionnelles. Pour ces dommages, ce sont surtout le contrat, la garantie des vices cachés et vos clauses de responsabilité qui joueront.",
+  },
+  {
+    q: "Combien de temps suis-je exposé ?",
+    a: "Trois ans à compter du moment où la victime connaît le dommage, le défaut et l'identité du responsable, et au plus dix ans après la mise sur le marché du produit (code civil comme directive). La directive porte ce délai à vingt-cinq ans quand la latence d'une lésion corporelle a empêché d'agir plus tôt.",
+  },
+  {
+    q: "Si je ne fournis plus de mises à jour, suis-je déchargé ?",
+    a: "Pas forcément. Sous la directive, le fabricant qui garde le contrôle du produit ne peut pas s'exonérer quand le défaut vient de l'absence de mises à jour nécessaires à la sécurité. D'où l'intérêt d'écrire qui fournit et déploie les mises à jour, pendant combien de temps, et ce qui se passe après.",
+  },
+  {
+    q: "Mon assurance responsabilité civile professionnelle suffit-elle ?",
+    a: "Pas toujours. Une responsabilité civile professionnelle couvre en général les dommages causés par une faute, alors que le régime des produits défectueux ne demande pas de faute. Demandez à votre assureur si vos activités sont couvertes en responsabilité civile produits et après livraison, et à quel montant.",
+  },
+  {
+    q: "QuoteBuilder gère-t-il la responsabilité produit ou les versions de plans ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis. Le prospect peut déposer un plan (PDF ou image) à l'étape Personnalisation, vous pouvez ajouter des questions sur la mise sur le marché ou les mises à jour, et garder ce qui a été convenu dans les notes internes. Il n'y a pas de champ de version, pas de dépôt de fichier par l'équipe, pas de signature ni de statut après Gagné.",
+  },
+  ],
   "tolerance-quantite-livree-surplus-manquant-facturation-devis-b2b": [
   {
     q: "Puis-je livrer plus que la quantité commandée et le facturer ?",

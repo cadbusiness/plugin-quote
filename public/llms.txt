@@ -333,6 +333,9 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Vérificateur changement de RIB : https://www.quotebuilder.co/outils/verificateur-changement-rib-fraude-virement
 - Tolérance de quantité livrée entre professionnels : surplus, manquant, facturation, et ce que votre devis doit prévoir : https://www.quotebuilder.co/blog/tolerance-quantite-livree-surplus-manquant-facturation-devis-b2b
 - Calculateur de tolérance de quantité livrée : https://www.quotebuilder.co/outils/calculateur-tolerance-quantite-livree
+- Le client vous envoie son DPA avant de signer le devis : sous-traitance RGPD, article 28, et ce qu'il faut chiffrer : https://www.quotebuilder.co/blog/sous-traitance-rgpd-article-28-dpa-devis-prestation-b2b
+- Vérificateur de contrat de sous-traitance RGPD (article 28) : https://www.quotebuilder.co/outils/verificateur-sous-traitance-rgpd-article-28
+- Produits défectueux : ce que la directive 2024/2853 change pour les logiciels, les composants et vos devis B2B : https://www.quotebuilder.co/blog/produits-defectueux-directive-2024-2853-logiciel-composant-devis-b2b
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 

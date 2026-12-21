@@ -187,6 +187,7 @@ export const BLOG_TOOL_FABRICATION_PLAN_CLIENT = "/outils/verificateur-fabricati
 export const BLOG_TOOL_AVOIR_REPRISE = "/outils/calculateur-avoir-reprise-retour-marchandise";
 export const BLOG_TOOL_CHANGEMENT_RIB = "/outils/verificateur-changement-rib-fraude-virement";
 export const BLOG_TOOL_TOLERANCE_QUANTITE = "/outils/calculateur-tolerance-quantite-livree";
+export const BLOG_TOOL_SOUS_TRAITANCE_RGPD = "/outils/verificateur-sous-traitance-rgpd-article-28";
 
 export type BlogTool = {
   href: string;
@@ -284,6 +285,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     110: "Cent dix",
     111: "Cent onze",
     112: "Cent douze",
+    113: "Cent treize",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -962,9 +964,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Livré plus ou moins que commandé : fourchette admise, quantité et montant à facturer, surplus ou manquant hors tolérance, huit points, la clause et le courrier.",
     tags: ["catalogue","relances"],
   },
+  {
+    href: BLOG_TOOL_SOUS_TRAITANCE_RGPD,
+    title: "Vérificateur de contrat de sous-traitance RGPD",
+    text: "Le client vous envoie son DPA avant de signer : douze points de l'article 28, le délai qui reste au client sur 72 heures, le coût du cadre, la clause du devis et le courriel.",
+    tags: ["funnel","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "sous-traitance-rgpd-article-28-dpa-devis-prestation-b2b",
+    path: "/blog/sous-traitance-rgpd-article-28-dpa-devis-prestation-b2b",
+    title: "Le client vous envoie son DPA avant de signer le devis : sous-traitance RGPD, article 28, et ce qu'il faut chiffrer",
+    description: "Votre client vous demande de signer son accord de traitement des données (DPA) avant d'accepter votre devis de maintenance, d'hébergement ou de développement. Ce que l'article 28 du RGPD impose vraiment, les clauses à refuser ou à négocier (notification en 12 heures, audits illimités, sous-traitants ultérieurs), le temps à facturer, un exemple chiffré et un vérificateur gratuit.",
+    publishedAt: "2026-12-08",
+    readingMinutes: 36,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "produits-defectueux-directive-2024-2853-logiciel-composant-devis-b2b",
+    path: "/blog/produits-defectueux-directive-2024-2853-logiciel-composant-devis-b2b",
+    title: "Produits défectueux : ce que la directive 2024/2853 change pour les logiciels, les composants et vos devis B2B",
+    description: "Depuis le 9 décembre 2026, la nouvelle directive européenne sur la responsabilité du fait des produits défectueux vise les produits mis sur le marché, logiciels compris, alors que la France n'a pas encore modifié le code civil. Qui est responsable entre fabricant, sous-traitant de composant et éditeur de firmware, ce que vous pouvez écrire dans un devis, la renonciation au recours pour les petites entreprises, les mises à jour, les délais, un exemple chiffré.",
+    publishedAt: "2026-12-08",
+    readingMinutes: 35,
+    tags: ["catalogue","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisListe,
+    pinned: false,
+  },
   {
     slug: "tolerance-quantite-livree-surplus-manquant-facturation-devis-b2b",
     path: "/blog/tolerance-quantite-livree-surplus-manquant-facturation-devis-b2b",
