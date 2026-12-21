@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "delai-intervention-garanti-gti-gtr-penalites-contrat-maintenance-devis-b2b": [
+  {
+    q: "Quelle est la différence entre GTI et GTR ?",
+    a: "La GTI, garantie de temps d'intervention, est le délai entre l'appel et le début de l'intervention : l'arrivée du technicien ou la prise en main à distance. La GTR, garantie de temps de rétablissement, est le délai entre l'appel et la remise en état de marche de l'équipement. La GTR est donc toujours plus longue que la GTI, et elle dépend aussi de la disponibilité des pièces.",
+  },
+  {
+    q: "Une GTI de 4 heures, c'est 4 heures ouvrées ou 4 heures calendaires ?",
+    a: "C'est ce que dit le contrat. S'il ne précise rien, le client lira 4 heures calendaires, 24 heures sur 24. Écrivez toujours la plage : par exemple « en heures ouvrées, du lundi au vendredi de 7 h à 19 h, hors jours fériés légaux ». Un appel le vendredi à 17 h 20 donne alors une heure limite le lundi à 9 h 20, au lieu du vendredi à 21 h 20.",
+  },
+  {
+    q: "Les jours fériés comptent-ils dans le délai d'intervention ?",
+    a: "Seulement si le contrat le prévoit, ou s'il compte 24 heures sur 24. Pour les exclure, citez l'article L3133-1 du code du travail, qui liste les onze fêtes légales. Pensez à l'Alsace et à la Moselle, où d'autres jours sont fériés, et au lundi de Pentecôte, souvent travaillé chez le client.",
+  },
+  {
+    q: "Le client peut-il fixer une pénalité sans plafond ?",
+    a: "Il peut le proposer, et vous pouvez l'accepter. Mais une pénalité manifestement excessive peut être réduite par le juge, même d'office, selon l'article 1231-5 du code civil, et le contrat ne peut pas l'interdire. Dans les faits, mieux vaut négocier un plafond mensuel et annuel exprimé en pourcentage de la redevance.",
+  },
+  {
+    q: "Le juge peut-il réduire les pénalités prévues au contrat ?",
+    a: "Oui. L'article 1231-5 du code civil permet au juge de modérer ou d'augmenter la pénalité si elle est manifestement excessive ou dérisoire, et de la diminuer à proportion de l'exécution partielle. Toute clause contraire est réputée non écrite. Mais il faut aller devant lui, souvent après que le client a déjà déduit la somme.",
+  },
+  {
+    q: "Faut-il une mise en demeure avant d'appliquer une pénalité de retard ?",
+    a: "Selon l'article 1231-5, sauf inexécution définitive, la pénalité n'est encourue que lorsque le débiteur est mis en demeure. Le contrat peut prévoir que le seul dépassement du délai suffit, et beaucoup de contrats de maintenance le font. Lisez votre clause, et prévoyez une procédure écrite avec le relevé des horaires.",
+  },
+  {
+    q: "Un plafond de pénalités est-il toujours valable ?",
+    a: "Il est valable s'il ne prive pas de sa substance l'obligation essentielle (article 1170 du code civil) et en l'absence de faute lourde ou dolosive. L'arrêt Faurecia du 29 juin 2010 n'écarte que la clause qui contredit la portée de l'obligation essentielle, et juge que la faute lourde suppose un comportement d'une particulière gravité, pas un simple manquement. Un plafond qui représente une part réelle de la redevance tient mieux qu'un plafond symbolique.",
+  },
+  {
+    q: "Que faire si la pièce n'est pas en stock ?",
+    a: "Le contrat doit le prévoir. La rédaction habituelle : la GTR s'applique aux pannes réparables avec le stock convenu ; pour les autres pièces, le délai est prolongé du temps d'approvisionnement, signalé par écrit avec une date estimée, et le prestataire propose une solution provisoire quand c'est possible. Sans cette clause, le retard de votre fournisseur est votre retard.",
+  },
+  {
+    q: "Comment calculer un taux de disponibilité ?",
+    a: "On divise le temps de fonctionnement par le temps total de la période, sur la plage convenue. Sur un mois de 30 jours compté 24 heures sur 24, 99 % tolère 7 h 12 d'arrêt. Sur une plage de 12 heures par jour ouvré, en janvier 2027 (240 heures), 99 % tolère 2 h 24. Un taux sans période ni plage ne veut rien dire.",
+  },
+  {
+    q: "QuoteBuilder calcule-t-il les délais d'intervention et les pénalités ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis. Vous pouvez ajouter au funnel des questions sur le délai attendu et les horaires du site, présenter l'astreinte en option d'un produit du catalogue et garder la négociation dans les notes internes. Il n'y a pas de champ GTI ou GTR, pas de suivi des interventions après la signature, et l'équipe ne peut pas joindre de fichier au dossier. Le calcul se fait avec le calculateur gratuit.",
+  },
+  ],
+  "declaration-reach-svhc-rohs-scip-fournisseur-devis-b2b": [
+  {
+    q: "Qu'est-ce qu'une substance SVHC ?",
+    a: "Une substance extrêmement préoccupante, qui répond aux critères de l'article 57 de REACH et qui a été inscrite sur la liste candidate de l'ECHA. La liste comptait 253 entrées depuis le 4 février 2026 selon le service d'assistance REACH de l'Ineris ; elle est mise à jour en général deux fois par an. Son inscription ne l'interdit pas, mais elle déclenche des obligations d'information pour les articles qui la contiennent.",
+  },
+  {
+    q: "Dois-je déclarer une SVHC présente sous 0,1 % du produit entier ?",
+    a: "Oui, si elle dépasse 0,1 % de la masse d'un des articles qui composent le produit. La Cour de justice de l'Union européenne l'a jugé le 10 septembre 2015 (affaire C-106/14) : le seuil se calcule article par article. Une cosse à 2,5 % de plomb dans un faisceau à 0,0343 % de plomb doit être déclarée.",
+  },
+  {
+    q: "Que doit contenir l'information de l'article 33 ?",
+    a: "Au minimum le nom de la substance, et les informations dont vous disposez pour permettre une utilisation sûre de l'article. Pas la composition complète. En pratique : la substance, l'article qui la contient, une fourchette de concentration, les précautions d'utilisation et de fin de vie.",
+  },
+  {
+    q: "Suis-je obligé de fournir une attestation d'absence de SVHC ?",
+    a: "Non, l'article 33 n'impose rien quand aucune SVHC ne dépasse le seuil. Mais votre client en a besoin pour ses propres obligations, et il vous la demandera. Vous pouvez la fournir si vous avez les déclarations de vos fournisseurs, datée et rattachée à une version de la liste candidate. Le service d'assistance REACH propose des modèles de lettres.",
+  },
+  {
+    q: "Qu'est-ce qu'un numéro SCIP et qui doit en avoir un ?",
+    a: "C'est l'identifiant d'une notification dans la base SCIP de l'ECHA. Depuis le 5 janvier 2021, tout fournisseur d'un article contenant une SVHC au-dessus de 0,1 % doit notifier cet article (article L521-5, III, du code de l'environnement en France). Un assembleur peut renvoyer aux notifications de ses fournisseurs au lieu de tout ressaisir.",
+  },
+  {
+    q: "Dois-je notifier l'ECHA au titre de l'article 7.2 ?",
+    a: "Seulement si vous êtes producteur ou importateur d'articles, que la SVHC dépasse 0,1 % dans ces articles et que la quantité totale de cette substance dépasse une tonne par an. Dans l'exemple, 576 g de plomb par an : pas de notification 7.2, mais l'information de l'article 33 et la notification SCIP restent dues.",
+  },
+  {
+    q: "La directive RoHS s'applique-t-elle à mes pièces ?",
+    a: "Elle s'applique aux équipements électriques et électroniques des catégories de l'annexe I, avec leurs câbles et pièces détachées. Elle exclut notamment les gros outils industriels fixes, les grosses installations fixes, les moyens de transport et les engins mobiles non routiers à usage exclusivement professionnel. Si votre client vous la demande quand même, c'est une exigence contractuelle : écrivez que vous ne vous prononcez pas sur l'équipement final.",
+  },
+  {
+    q: "Quelle est la différence entre REACH et RoHS ?",
+    a: "REACH, pour les articles, oblige surtout à informer : vous dites au client quelles SVHC dépassent 0,1 % dans un article. RoHS interdit : un EEE dans le champ ne doit pas contenir dix substances au-delà d'une concentration maximale dans chaque matériau homogène, sauf exemption. Les deux se cumulent, avec des bases de calcul différentes.",
+  },
+  {
+    q: "Puis-je signer une clause « aucune substance dangereuse » ?",
+    a: "Mieux vaut pas. Presque tout produit contient une substance classée dangereuse, comme le plomb du laiton, autorisé dans l'alliage par une exemption RoHS. Proposez une clause qui renvoie aux obligations de REACH et de RoHS en vigueur à la date de livraison, avec une règle de mise à jour et un plafond de responsabilité.",
+  },
+  {
+    q: "QuoteBuilder gère-t-il les déclarations REACH et RoHS ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis. Vous pouvez ajouter au funnel une question sur les documents de conformité attendus, laisser le prospect déposer sa nomenclature, garder ce qui a été convenu dans les notes internes et mettre le dossier « En attente ». Les déclarations, les nomenclatures et les notifications SCIP restent dans vos outils : l'équipe ne peut pas joindre de fichier au dossier, et il n'y a pas de rappel daté.",
+  },
+  ],
   "questionnaire-anticorruption-sapin-2-evaluation-fournisseur-devis-b2b": [
   {
     q: "Ma PME est-elle obligée d'avoir un dispositif anticorruption ?",

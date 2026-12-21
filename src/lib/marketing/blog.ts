@@ -189,6 +189,7 @@ export const BLOG_TOOL_CHANGEMENT_RIB = "/outils/verificateur-changement-rib-fra
 export const BLOG_TOOL_TOLERANCE_QUANTITE = "/outils/calculateur-tolerance-quantite-livree";
 export const BLOG_TOOL_SOUS_TRAITANCE_RGPD = "/outils/verificateur-sous-traitance-rgpd-article-28";
 export const BLOG_TOOL_ANTICORRUPTION_FOURNISSEUR = "/outils/verificateur-questionnaire-anticorruption-fournisseur";
+export const BLOG_TOOL_GTI_GTR_PENALITES_MAINTENANCE = "/outils/calculateur-gti-gtr-penalites-maintenance";
 
 export type BlogTool = {
   href: string;
@@ -288,6 +289,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     112: "Cent douze",
     113: "Cent treize",
     114: "Cent quatorze",
+    115: "Cent quinze",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -978,9 +980,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Le client vous envoie son questionnaire anticorruption avant de commander : quinze points, seuils de l'article 17, coût du cadre, clause du devis et courriel au service achats.",
     tags: ["funnel","relances"],
   },
+  {
+    href: BLOG_TOOL_GTI_GTR_PENALITES_MAINTENANCE,
+    title: "Calculateur GTI et GTR : délai d'intervention garanti et pénalités de maintenance",
+    text: "Un client demande une GTI et une GTR : heure limite, retard en heures ouvrées, pénalités, plafond du mois, comparaison avec la clause 24 h sur 24, clause du devis et courriel.",
+    tags: ["funnel","catalogue"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "delai-intervention-garanti-gti-gtr-penalites-contrat-maintenance-devis-b2b",
+    path: "/blog/delai-intervention-garanti-gti-gtr-penalites-contrat-maintenance-devis-b2b",
+    title: "Délai d'intervention garanti dans un devis de maintenance : GTI, GTR, heures ouvrées, pénalités et plafond, ce qu'il faut écrire avant de signer",
+    description: "Votre client veut une GTI de 4 heures, une GTR de 8 heures et des pénalités par heure de retard dans le contrat de maintenance. Ce que veulent dire ces sigles, pourquoi tout dépend de l'horloge (heures ouvrées ou 24 heures sur 24), ce que dit le code civil sur la clause pénale et le plafond, la référence du CCAG-TIC, un exemple daté et chiffré, la clause à mettre dans le devis et un calculateur gratuit.",
+    publishedAt: "2026-12-09",
+    readingMinutes: 35,
+    tags: ["funnel","catalogue"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "declaration-reach-svhc-rohs-scip-fournisseur-devis-b2b",
+    path: "/blog/declaration-reach-svhc-rohs-scip-fournisseur-devis-b2b",
+    title: "Le client exige une déclaration REACH et RoHS avant de commander : SVHC, seuil de 0,1 %, base SCIP, ce que le fournisseur doit répondre et chiffrer",
+    description: "Votre client industriel demande, avant la commande, une déclaration REACH à jour de la liste candidate, une déclaration RoHS et les numéros SCIP de vos pièces. Ce que disent vraiment l'article 33 de REACH, l'arrêt de la CJUE de 2015 sur le calcul du 0,1 %, la base SCIP et la directive RoHS, ce que vous devez déclarer et ce que vous n'êtes pas obligé de fournir, le temps à prévoir, un exemple chiffré et la clause à mettre dans le devis.",
+    publishedAt: "2026-12-09",
+    readingMinutes: 37,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.funnels,
+    pinned: false,
+  },
   {
     slug: "questionnaire-anticorruption-sapin-2-evaluation-fournisseur-devis-b2b",
     path: "/blog/questionnaire-anticorruption-sapin-2-evaluation-fournisseur-devis-b2b",

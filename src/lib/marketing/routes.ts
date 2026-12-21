@@ -1553,6 +1553,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-08",
   },
+  {
+    path: "/blog/delai-intervention-garanti-gti-gtr-penalites-contrat-maintenance-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-09",
+  },
+  {
+    path: "/blog/declaration-reach-svhc-rohs-scip-fournisseur-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-09",
+  },
+  {
+    path: "/outils/calculateur-gti-gtr-penalites-maintenance",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-09",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];
