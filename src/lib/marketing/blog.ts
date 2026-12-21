@@ -195,6 +195,7 @@ export const BLOG_TOOL_CHRONOLOGIE_DEVIS_PRIME_CEE = "/outils/verificateur-chron
 export const BLOG_TOOL_EXPOSITION_PREVISIONS_COMMANDE = "/outils/calculateur-exposition-previsions-commande";
 export const BLOG_TOOL_ECHEANCIER_ESSAIS_RECEPTION_EQUIPEMENT = "/outils/calculateur-echeancier-essais-reception-equipement";
 export const BLOG_TOOL_REGIME_MACHINE_2027 = "/outils/verificateur-regime-machine-directive-reglement-2027";
+export const BLOG_TOOL_GARANTIE_RESTITUTION_ACOMPTE = "/outils/calculateur-garantie-restitution-acompte-bonne-execution";
 
 export type BlogTool = {
   href: string;
@@ -300,6 +301,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     118: "Cent dix-huit",
     119: "Cent dix-neuf",
     120: "Cent vingt",
+    121: "Cent vingt et un",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1026,9 +1028,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Date de première livraison, rôle et report : texte applicable, franchissement du 20 janvier 2027, surcoût de dossier, documents et clause du devis.",
     tags: ["funnel","relances"],
   },
+  {
+    href: BLOG_TOOL_GARANTIE_RESTITUTION_ACOMPTE,
+    title: "Calculateur de coût des garanties de restitution d'acompte et de bonne exécution : trimestres entamés, frais d'acte, dates d'expiration demandées ou négociées",
+    text: "Prix, acompte, bonne exécution, commission et dates d'expiration : trimestres entamés, coût demandé ou négocié, couverture du planning et clause du devis.",
+    tags: ["funnel","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "garantie-restitution-acompte-bonne-execution-premiere-demande-fournisseur-devis-b2b",
+    path: "/blog/garantie-restitution-acompte-bonne-execution-premiere-demande-fournisseur-devis-b2b",
+    title: "Garantie de restitution d'acompte et garantie de bonne exécution demandées par le client : garantie à première demande ou caution, montant, durée, mainlevée et appel abusif, ce que le fournisseur doit écrire dans son devis",
+    description: "Votre client accepte de verser un acompte, mais demande en échange une garantie bancaire de restitution d'acompte, puis une garantie de bonne exécution de 10 %. Ce que dit l'article 2321 du code civil, la différence avec un cautionnement, ce que la Cour de cassation a jugé sur l'appel manifestement abusif (1987, 1991, 2015, 2026), ce que coûte une garantie, comment fixer son montant, sa date d'expiration et sa mainlevée, un exemple chiffré chez un fabricant de convoyeurs et un canevas de devis.",
+    publishedAt: "2026-12-14",
+    readingMinutes: 45,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "avance-marche-public-montant-remboursement-garantie-premiere-demande-titulaire-devis-b2b",
+    path: "/blog/avance-marche-public-montant-remboursement-garantie-premiere-demande-titulaire-devis-b2b",
+    title: "Avance dans un marché public : quand elle est obligatoire, comment calculer son montant (5 à 30 %, taux minimal des PME), comment elle se rembourse et quand l'acheteur peut exiger une garantie à première demande",
+    description: "Vous remportez un marché public de plus de 50 000 € HT et de plus de deux mois : l'acheteur vous doit une avance. Ce que disent les articles R2191-3 à R2191-18 du code de la commande publique (montant entre 5 et 30 %, calcul sur douze mois pour les marchés longs, taux minimal de 10 ou 30 % pour les PME, sous-traitance en paiement direct), le remboursement par précompte à partir de 65 %, la garantie à première demande que l'acheteur peut exiger et son effet sur le délai de paiement, un exemple chiffré chez un fabricant de mobilier et ce qu'il faut écrire dans l'offre.",
+    publishedAt: "2026-12-14",
+    readingMinutes: 35,
+    tags: ["funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisListe,
+    pinned: false,
+  },
   {
     slug: "machine-vendue-entreprise-marquage-ce-declaration-conformite-notice-reglement-machines-2027-devis-b2b",
     path: "/blog/machine-vendue-entreprise-marquage-ce-declaration-conformite-notice-reglement-machines-2027-devis-b2b",
