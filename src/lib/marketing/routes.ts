@@ -1541,6 +1541,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.8,
     lastModified: "2026-12-08",
   },
+  {
+    path: "/blog/questionnaire-anticorruption-sapin-2-evaluation-fournisseur-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-08",
+  },
+  {
+    path: "/outils/verificateur-questionnaire-anticorruption-fournisseur",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-08",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];
