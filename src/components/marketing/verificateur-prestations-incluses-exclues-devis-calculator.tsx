@@ -18,9 +18,6 @@ import {
 
 const fieldClass =
   "mt-2 w-full rounded-xl bg-[#fffdf9] px-3 py-2.5 text-base ring-1 ring-mk-border focus:outline-none focus:ring-2 focus:ring-mk-accent/40";
-const compactClass =
-  "w-full rounded-lg bg-[#fffdf9] px-2 py-1.5 text-sm ring-1 ring-mk-border focus:outline-none focus:ring-2 focus:ring-mk-accent/40";
-
 const INITIAL: Record<string, string> = { ...DEFAULTS };
 
 export function VerificateurPrestationsInclusesExcluesDevisCalculator() {
@@ -45,79 +42,79 @@ export function VerificateurPrestationsInclusesExcluesDevisCalculator() {
         </div>
         <p className="mt-3 text-[13px] leading-5 text-mk-faint">{"Valeurs par défaut : hypothèses d'exemple, pas un dossier réel."}</p>
         <h2 className="mt-6 text-base font-semibold">Les postes</h2>
-        <div className="mt-4 overflow-x-auto">
-          <table className="w-full border-collapse text-sm">
-            <thead>
-              <tr className="text-left text-mk-muted">
-                <th className="py-2 pr-2 font-semibold">Poste</th>
-                <th className="py-2 pr-2 font-semibold">Le client</th>
-                <th className="py-2 pr-2 font-semibold">Le devis</th>
-                <th className="py-2 pr-2 font-semibold">Coût estimé (€ HT)</th>
-              </tr>
-            </thead>
-            <tbody>
-              {Array.from({ length: N }, (_, index) => {
-                const i = index + 1;
-                return (
-                  <tr key={i}>
-                    <td className="border-t border-mk-border py-2 pr-2 align-top">
-                      <input
-                        id={"nom" + i}
-                        type="text"
-                        aria-label={"Nom du poste " + i}
-                        className={compactClass}
-                        value={values["nom" + i] ?? ""}
-                        onChange={(event) => setValue("nom" + i, event.target.value)}
-                      />
-                    </td>
-                    <td className="border-t border-mk-border py-2 pr-2 align-top">
-                      <select
-                        id={"dem" + i}
-                        aria-label={"Demande du client, poste " + i}
-                        className={compactClass}
-                        value={values["dem" + i]}
-                        onChange={(event) => setValue("dem" + i, event.target.value)}
-                      >
-                        {Object.entries(DEMANDE).map(([optionValue, optionLabel]) => (
-                          <option key={optionValue} value={optionValue}>
-                            {optionLabel}
-                          </option>
-                        ))}
-                      </select>
-                    </td>
-                    <td className="border-t border-mk-border py-2 pr-2 align-top">
-                      <select
-                        id={"etat" + i}
-                        aria-label={"Ce que dit le devis, poste " + i}
-                        className={compactClass}
-                        value={values["etat" + i]}
-                        onChange={(event) => setValue("etat" + i, event.target.value)}
-                      >
-                        {Object.entries(ETAT).map(([optionValue, optionLabel]) => (
-                          <option key={optionValue} value={optionValue}>
-                            {optionLabel}
-                          </option>
-                        ))}
-                      </select>
-                    </td>
-                    <td className="border-t border-mk-border py-2 pr-2 align-top">
-                      <input
-                        id={"cout" + i}
-                        type="number"
-                        min="0"
-                        max="100000000"
-                        step="any"
-                        aria-label={"Coût estimé, poste " + i}
-                        className={compactClass}
-                        value={values["cout" + i] ?? ""}
-                        onChange={(event) => setValue("cout" + i, event.target.value)}
-                      />
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
+        <div className="mt-4 space-y-4">
+          {Array.from({ length: N }, (_, index) => {
+            const i = index + 1;
+            return (
+              <div key={i} className="rounded-xl bg-[#fffdf9] p-3 ring-1 ring-mk-border">
+                <label htmlFor={"nom" + i} className="text-sm font-medium">
+                  Poste {i}
+                </label>
+                <input
+                  id={"nom" + i}
+                  type="text"
+                  aria-label={"Nom du poste " + i}
+                  className={fieldClass}
+                  value={values["nom" + i] ?? ""}
+                  onChange={(event) => setValue("nom" + i, event.target.value)}
+                />
+                <div className="mt-3 grid gap-3 sm:grid-cols-3">
+                  <div>
+                    <label htmlFor={"dem" + i} className="text-sm font-medium">
+                      Le client
+                    </label>
+                    <select
+                      id={"dem" + i}
+                      aria-label={"Demande du client, poste " + i}
+                      className={fieldClass}
+                      value={values["dem" + i]}
+                      onChange={(event) => setValue("dem" + i, event.target.value)}
+                    >
+                      {Object.entries(DEMANDE).map(([optionValue, optionLabel]) => (
+                        <option key={optionValue} value={optionValue}>
+                          {optionLabel}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                  <div>
+                    <label htmlFor={"etat" + i} className="text-sm font-medium">
+                      Le devis
+                    </label>
+                    <select
+                      id={"etat" + i}
+                      aria-label={"Ce que dit le devis, poste " + i}
+                      className={fieldClass}
+                      value={values["etat" + i]}
+                      onChange={(event) => setValue("etat" + i, event.target.value)}
+                    >
+                      {Object.entries(ETAT).map(([optionValue, optionLabel]) => (
+                        <option key={optionValue} value={optionValue}>
+                          {optionLabel}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                  <div>
+                    <label htmlFor={"cout" + i} className="text-sm font-medium">
+                      Coût estimé (€ HT)
+                    </label>
+                    <input
+                      id={"cout" + i}
+                      type="number"
+                      min="0"
+                      max="100000000"
+                      step="any"
+                      aria-label={"Coût estimé, poste " + i}
+                      className={fieldClass}
+                      value={values["cout" + i] ?? ""}
+                      onChange={(event) => setValue("cout" + i, event.target.value)}
+                    />
+                  </div>
+                </div>
+              </div>
+            );
+          })}
         </div>
         <p className="mt-3 text-[13px] leading-5 text-mk-faint">
           {"Effacez le nom et mettez le coût à 0 sur les lignes dont vous n'avez pas besoin. Le coût estimé est ce que le poste vous coûterait si vous deviez le faire sans l'avoir chiffré."}
@@ -144,7 +141,7 @@ export function VerificateurPrestationsInclusesExcluesDevisCalculator() {
           </section>
           <section className="rounded-2xl bg-white p-5 ring-1 ring-mk-border sm:p-6" aria-live="polite">
             <h2 className="text-base font-semibold">Le contrôle poste par poste</h2>
-            <div className="mt-4 overflow-x-auto">
+            <div className="mt-4 hidden overflow-x-auto md:block">
               <table className="w-full border-collapse text-sm tabular-nums">
                 <thead>
                   <tr className="text-left text-mk-muted">
@@ -169,6 +166,18 @@ export function VerificateurPrestationsInclusesExcluesDevisCalculator() {
                   ))}
                 </tbody>
               </table>
+            </div>
+            <div className="mt-4 space-y-3 md:hidden">
+              {(view.lignes ?? []).map((row: LignePoste) => (
+                <div key={row.i} className={"rounded-xl p-3 ring-1 ring-mk-border " + (row.cat === "fort" ? "bg-amber-50" : "bg-[#fffdf9]")}>
+                  <p className="font-medium">{row.nom}</p>
+                  <p className="mt-1 text-sm text-mk-muted">
+                    {DEMANDE[row.dem]} · {ETAT[row.etat]} · {CAT_LABELS[row.cat]}
+                    {row.cat === "inclus" || row.cat === "exclu" ? "" : " · " + eur(row.coutC)}
+                  </p>
+                  <p className="mt-2 text-sm leading-6">{row.note}</p>
+                </div>
+              ))}
             </div>
           </section>
           <section className="rounded-2xl bg-white p-5 ring-1 ring-mk-border sm:p-6" aria-live="polite">
