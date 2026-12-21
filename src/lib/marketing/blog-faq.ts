@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "limites-de-fourniture-prestations-incluses-exclues-devis-b2b": [
+  {
+    q: "Un poste absent du devis est-il exclu ?",
+    a: "Non, pas automatiquement. Le silence laisse une question ouverte. On cherchera la commune intention des parties (article 1188), et le contrat oblige aussi à ce que l'usage, l'équité ou la loi y ajoutent (article 1194).",
+  },
+  {
+    q: "Faut-il écrire les exclusions dans le devis ou dans les conditions générales ?",
+    a: "Les deux peuvent servir, mais une liste dans le devis lui-même, sous les yeux du client, est plus difficile à contester. Si les conditions générales contredisent le devis, les clauses se lisent ensemble (article 1189).",
+  },
+  {
+    q: "Le client dit qu'il pensait que tout était compris. Que faire ?",
+    a: "Relisez sa demande, les échanges et le compte rendu de visite. Proposez une clarification écrite. Si le poste n'était pas compris, proposez un devis complémentaire. Si le désaccord persiste, voyez votre conseil.",
+  },
+  {
+    q: "Dois-je dire au client qu'un poste qu'il attend n'est pas chiffré ?",
+    a: "Oui, c'est prudent. L'article 1112-1 impose d'informer l'autre partie d'une information déterminante pour son consentement, et ce devoir ne peut être ni limité ni exclu.",
+  },
+  {
+    q: "Que veut dire installation complète ?",
+    a: "C'est une formule vague. Elle peut être lue largement par le client. Préférez une liste précise des prestations comprises.",
+  },
+  {
+    q: "Contre qui joue le doute ?",
+    a: "Dans un contrat de gré à gré, contre le créancier et en faveur du débiteur ; dans un contrat d'adhésion, contre celui qui l'a proposé (article 1190). Tout dépend de l'obligation discutée.",
+  },
+  {
+    q: "Peut-on ajouter un poste après l'acceptation ?",
+    a: "Oui, avec l'accord des deux parties (article 1193), par un devis complémentaire ou un avenant écrit, avec son prix.",
+  },
+  {
+    q: "Une clause claire peut-elle être discutée ?",
+    a: "L'article 1192 dit qu'on ne peut pas interpréter les clauses claires et précises, à peine de dénaturation. Une exclusion nommée précisément est donc plus solide qu'une formule générale.",
+  },
+  {
+    q: "Le devis doit-il être détaillé ?",
+    a: "L'article L441-1 du code de commerce prévoit, quand le prix d'un service ne peut être déterminé a priori, un devis suffisamment détaillé si le destinataire le demande. Séparer les postes aide.",
+  },
+  {
+    q: "QuoteBuilder peut-il vérifier les limites de fourniture de mes devis ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis. Il ne rédige pas vos clauses. Il permet de poser dès la demande les questions sur l'existant, les raccordements et l'accès, puis de garder ces réponses en notes internes.",
+  },
+  ],
+  "autofacturation-facture-emise-par-le-client-mandat-mention-devis-b2b": [
+  {
+    q: "Un client peut-il émettre mes factures à ma place ?",
+    a: "Oui, si vous lui donnez mandat. L'article 289, I, 2, du CGI prévoit que les factures peuvent être matériellement émises par le client ou par un tiers lorsque l'assujetti leur donne mandat à cet effet.",
+  },
+  {
+    q: "Qui est responsable de l'autofacture ?",
+    a: "La facture est émise au nom et pour le compte du fournisseur, sous réserve de son acceptation. Le fournisseur doit s'assurer qu'une facture est émise, et il doit en conserver un double.",
+  },
+  {
+    q: "Quelle mention doit porter une autofacture ?",
+    a: "La mention Autofacturation, lorsque l'acquéreur ou le preneur émet la facture au nom et pour le compte du fournisseur (annexe II, article 242 nonies A, I, 14°), avec les autres mentions obligatoires.",
+  },
+  {
+    q: "Comment accepter une autofacture ?",
+    a: "Le texte ne précise pas la forme ni le délai de l'acceptation. Écrivez-le dans le mandat : validation explicite, ou absence de contestation dans un délai convenu.",
+  },
+  {
+    q: "Que faire si l'autofacture indique une quantité ou un prix différent ?",
+    a: "Comparez avec le devis et les bons de livraison signés, puis contestez par écrit dans le délai convenu, en demandant une facture rectifiée.",
+  },
+  {
+    q: "Comment numéroter les autofactures ?",
+    a: "La facture doit porter un numéro unique basé sur une séquence chronologique et continue, avec des séries distinctes possibles si l'activité le justifie. Nous n'avons pas lu de doctrine propre aux autofactures : fixez la règle avec votre expert-comptable.",
+  },
+  {
+    q: "L'autofacturation change-t-elle avec la facturation électronique ?",
+    a: "Le circuit des factures passe par des plateformes agréées. Nous n'avons pas lu de texte précis sur l'autofacturation dans ce circuit : vérifiez avec votre expert-comptable.",
+  },
+  {
+    q: "Peut-on arrêter l'autofacturation ?",
+    a: "Le mandat peut prévoir comment y mettre fin. Sinon, voyez votre conseil avant de changer le fonctionnement.",
+  },
+  {
+    q: "L'autofacture peut-elle déduire des pénalités ?",
+    a: "Une retenue non convenue est une autre question. Voyez l'article sur la compensation et la déduction sur facture, et contestez par écrit.",
+  },
+  {
+    q: "QuoteBuilder peut-il gérer l'autofacturation ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis. Il n'émet ni ne vérifie de facture. Il permet de demander dès la demande de devis le mode de facturation du client.",
+  },
+  ],
   "facture-non-contestee-silence-du-client-acceptation-tacite-preuve-commande-livraison-devis-b2b": [
   {
     q: "Une facture non contestée est-elle une facture acceptée ?",

@@ -1733,6 +1733,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-16",
   },
+  {
+    path: "/blog/limites-de-fourniture-prestations-incluses-exclues-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-17",
+  },
+  {
+    path: "/blog/autofacturation-facture-emise-par-le-client-mandat-mention-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-17",
+  },
+  {
+    path: "/outils/verificateur-prestations-incluses-exclues-devis",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-17",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];
