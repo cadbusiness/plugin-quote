@@ -358,6 +358,9 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Calculateur de coût des garanties de restitution d'acompte et de bonne exécution : trimestres entamés, frais d'acte, dates d'expiration demandées ou négociées : https://www.quotebuilder.co/outils/calculateur-garantie-restitution-acompte-bonne-execution
 - Prêter une machine à l'essai avant la commande : prêt à usage, location d'essai ou vente à l'essai, durée, casse, usure, assurance et coût, ce que le fournisseur doit écrire dans son devis : https://www.quotebuilder.co/blog/pret-materiel-essai-demonstration-vente-a-l-essai-pret-a-usage-devis-b2b
 - Calculateur du coût d'un essai de matériel avant commande : prêt, location d'essai ou vente à l'essai, coût par commande gagnée et points à écrire : https://www.quotebuilder.co/outils/calculateur-cout-essai-pret-materiel-demonstration
+- Enchère inversée électronique demandée par un client : les règles de l'article L442-8, le prix plancher à fixer avant d'entrer, le gagnant qui fait défaut et ce que le fournisseur doit écrire dans son offre : https://www.quotebuilder.co/blog/enchere-inversee-electronique-article-l442-8-prix-plancher-fournisseur-devis-b2b
+- Clause du client le plus favorisé, alignement sur un concurrent et remise rétroactive demandés par un client : ce que l'article L442-3 annule, ce qui reste permis et ce que le fournisseur peut répondre dans son devis : https://www.quotebuilder.co/blog/clause-client-le-plus-favorise-alignement-remise-retroactive-article-l442-3-devis-b2b
+- Calculateur de prix plancher avant une enchère inversée ou une demande d'alignement : coût complet, nombre de pas, marge au prix demandé, remise sur le passé et points à vérifier : https://www.quotebuilder.co/outils/calculateur-prix-plancher-enchere-inversee-alignement
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 

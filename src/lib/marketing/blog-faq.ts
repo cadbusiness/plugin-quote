@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "enchere-inversee-electronique-article-l442-8-prix-plancher-fournisseur-devis-b2b": [
+  {
+    q: "Peut-on refuser de participer à une enchère inversée ?",
+    a: "Oui. Les négociations précontractuelles sont libres (article 1112 du code civil). Le refus peut avoir des conséquences commerciales, mais aucun texte n'oblige un fournisseur à enchérir. Si la relation est ancienne, gardez la trace de l'invitation et de votre réponse.",
+  },
+  {
+    q: "Que doit communiquer l'acheteur avant l'enchère ?",
+    a: "Selon l'article L442-8 du code de commerce, à tous les candidats admis et de la même façon : les éléments déterminants des produits ou services achetés, ses conditions et modalités d'achat, ses critères de sélection détaillés et les règles de déroulement de l'enchère.",
+  },
+  {
+    q: "Que se passe-t-il si l'acheteur n'a pas respecté ces règles ?",
+    a: "Le contrat par lequel le fournisseur s'est engagé sur son prix à l'issue de l'enchère est nul, et l'acheteur engage sa responsabilité (article L442-8, I et IV). Seule la victime peut faire constater la nullité ; le ministre et le ministère public peuvent aussi agir et demander une amende civile (article L442-4).",
+  },
+  {
+    q: "Le gagnant se retire. Dois-je reprendre le lot au dernier prix ?",
+    a: "Non. Le texte dit que « nul n'est tenu de reprendre le marché au dernier prix ni à la dernière enchère ». Vous pouvez reprendre la discussion à partir de votre propre offre, ou refuser.",
+  },
+  {
+    q: "Puis-je savoir qui a gagné ?",
+    a: "Oui, si vous avez participé et que vous le demandez : l'identité du candidat retenu vous est révélée (article L442-8, I, 2°). Le texte ne parle pas du prix gagnant.",
+  },
+  {
+    q: "Comment calculer mon prix plancher ?",
+    a: "Additionnez le coût variable par pièce et les frais fixes du contrat ramenés à la pièce, puis divisez par (1 moins la marge minimale). Dans l'exemple (hypothèses d'exemple), 11,40 + 1,20 = 12,60 €, puis 12,60 / 0,92 = 13,70 € arrondi au centime supérieur. Le [calculateur](https://www.quotebuilder.co/outils/calculateur-prix-plancher-enchere-inversee-alignement) fait le calcul avec vos chiffres.",
+  },
+  {
+    q: "Mon client remet tout en concurrence chaque trimestre. Est-ce permis ?",
+    a: "Pas forcément. L'article L442-1, I, 6° vise les mises en concurrence ou appels d'offres répétés dont la fréquence ou les modalités créent un déséquilibre significatif. Tout dépend du rythme, du produit et de ce qu'ils vous coûtent. Gardez la trace de chaque consultation.",
+  },
+  {
+    q: "Après dix ans de relation, une enchère perdue est-elle une rupture brutale ?",
+    a: "Pas toujours. Dans l'arrêt du 11 janvier 2023 (n° 21-18.299), des appels d'offres annuels depuis 2010 ont rendu la relation précaire, et le transporteur sortant n'a pas obtenu réparation. Une relation sans remise en concurrence réelle peut être jugée autrement : voir l'article sur la rupture brutale.",
+  },
+  {
+    q: "L'acheteur peut-il me demander une remise de plus après l'enchère ?",
+    a: "Il peut demander, vous pouvez refuser. Une remise sur des commandes déjà facturées est une remise rétroactive, que l'article L442-3 déclare nulle quand elle est prévue au contrat. Un avantage sans contrepartie peut engager la responsabilité de celui qui l'obtient (article L442-1, I, 1°).",
+  },
+  {
+    q: "QuoteBuilder peut-il gérer mes enchères ?",
+    a: "Non. Il peut faire remonter dans la demande de devis le mode de consultation, le volume et la date de décision, et garder dans les notes internes votre plancher et les dates, en texte simple. Il n'organise pas d'enchère, ne calcule pas de plancher dans le dossier et ne signe pas d'offre.",
+  },
+  ],
+  "clause-client-le-plus-favorise-alignement-remise-retroactive-article-l442-3-devis-b2b": [
+  {
+    q: "Une clause du client le plus favorisé est-elle toujours nulle ?",
+    a: "Elle est nulle quand elle permet au client de bénéficier automatiquement des conditions plus favorables accordées à ses concurrents (article L442-3, b, du code de commerce). Une clause qui oblige seulement à rediscuter n'est pas visée dans les mêmes termes, mais elle peut être jugée sous l'angle du déséquilibre significatif (article L442-1, I, 2°).",
+  },
+  {
+    q: "Une remise de fin d'année est-elle une remise rétroactive ?",
+    a: "Pas si elle a été convenue avant la période, avec ses conditions (par exemple un seuil de chiffre d'affaires). Elle l'est si elle est décidée après coup sur des achats déjà faits. L'article L442-3, a, annule la clause qui permet de bénéficier rétroactivement de remises ou de ristournes.",
+  },
+  {
+    q: "Le client peut-il m'imposer de m'aligner sur un concurrent ?",
+    a: "Il peut le demander. Une obligation d'alignement automatique sur les conditions faites à ses concurrents est nulle. Pour l'alignement sur l'offre d'un concurrent à vous, rien ne vous oblige à accepter : vous pouvez faire une contre-proposition avec contreparties, ou laisser partir le volume.",
+  },
+  {
+    q: "J'ai déjà signé une clause de ce type. Que faire ?",
+    a: "Seule la victime peut faire constater la nullité (article L442-4). Commencez par écrire au client pour en demander la suppression, en citant le texte. Si le client a déjà obtenu des remises sur ce fondement, la restitution des avantages indus peut être demandée en justice. Faites-vous conseiller.",
+  },
+  {
+    q: "Les conditions d'achat sont soumises à une loi étrangère. Ces règles s'appliquent-elles ?",
+    a: "Dans l'arrêt du 8 juillet 2020 (n° 17-31.536), la Cour de cassation a jugé que ces règles sont des lois de police qui s'imposent au juge, dès lors que les victimes étaient situées en France.",
+  },
+  {
+    q: "Puis-je vendre moins cher à un autre client ?",
+    a: "Oui, si des conditions différentes le justifient. L'article L441-1 permet des CGV différenciées selon les catégories d'acheteurs et des conditions particulières négociées. Écrivez dans vos devis les conditions qui fondent chaque prix.",
+  },
+  {
+    q: "Comment prouver qu'un client m'a demandé une remise rétroactive ?",
+    a: "Par écrit. Dans l'affaire jugée en 2019 (n° 17-16.823), une seule attestation d'un salarié du fournisseur n'a pas suffi. Confirmez par mail toute demande orale le jour même, et gardez les comptes rendus.",
+  },
+  {
+    q: "Ces règles valent-elles seulement pour la grande distribution ?",
+    a: "Non. L'article L442-3 vise toute personne exerçant des activités de production, de distribution ou de services. La convention annuelle de l'article L441-3, elle, ne concerne que les relations entre fournisseurs et distributeurs ou prestataires de services.",
+  },
+  {
+    q: "Comment chiffrer une demande d'alignement ?",
+    a: "Écart de prix multiplié par le volume annuel, puis rapporté à la marge. Dans l'exemple (hypothèses d'exemple), passer de 45,00 € à 41,00 € le mille sur 9 500 milliers coûte 38 000 €, soit 42,33 % de la marge. Le [calculateur](https://www.quotebuilder.co/outils/calculateur-prix-plancher-enchere-inversee-alignement) compare le prix demandé à votre plancher.",
+  },
+  {
+    q: "QuoteBuilder peut-il repérer ces clauses ou gérer mes ristournes ?",
+    a: "Non. Il recueille dans la demande de devis le volume, les finitions et les conditions attendues, et garde dans les notes internes les demandes du client et vos réponses, en texte simple. Il ne lit pas les conditions d'achat, ne calcule pas de ristourne et ne produit ni avoir ni facture.",
+  },
+  ],
   "pret-materiel-essai-demonstration-vente-a-l-essai-pret-a-usage-devis-b2b": [
   {
     q: "Prêter une machine gratuitement à un prospect, c'est quel contrat ?",
