@@ -1751,6 +1751,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-17",
   },
+  {
+    path: "/blog/livraison-partielle-facturation-partielle-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-17",
+  },
+  {
+    path: "/outils/calculateur-livraison-facturation-partielle-devis",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-17",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

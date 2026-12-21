@@ -178,6 +178,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/limites-de-fourniture-prestations-incluses-exclues-devis-b2b": "2026-12-17",
   "/blog/autofacturation-facture-emise-par-le-client-mandat-mention-devis-b2b": "2026-12-17",
   "/outils/verificateur-prestations-incluses-exclues-devis": "2026-12-17",
+  "/blog/livraison-partielle-facturation-partielle-devis-b2b": "2026-12-17",
+  "/outils/calculateur-livraison-facturation-partielle-devis": "2026-12-17",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

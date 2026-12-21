@@ -371,6 +371,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Limites de fourniture : prestations incluses et exclues dans un devis B2B, ce que disent les articles 1103, 1112-1, 1188 à 1192 et 1194 du code civil, et comment écrire ce qui est compris avant que le client le découvre sur le chantier : https://www.quotebuilder.co/blog/limites-de-fourniture-prestations-incluses-exclues-devis-b2b
 - Autofacturation : quand le client émet lui-même la facture au nom de son fournisseur, ce que disent l'article 289 du CGI et la mention obligatoire, et ce qu'il faut prévoir dès le devis pour garder la main sur les prix, les quantités et la numérotation : https://www.quotebuilder.co/blog/autofacturation-facture-emise-par-le-client-mandat-mention-devis-b2b
 - Vérificateur des prestations incluses et exclues d'un devis : repérer les postes flous, chiffrer ce qui est en jeu et préparer la liste des limites de fourniture : https://www.quotebuilder.co/outils/verificateur-prestations-incluses-exclues-devis
+- Livraison partielle et facturation partielle dans un devis B2B : ce que disent l'article 1342-4 du code civil et les articles L. 441-9 et L. 441-10 du code de commerce, et comment encadrer les lots avant la commande : https://www.quotebuilder.co/blog/livraison-partielle-facturation-partielle-devis-b2b
+- Calculateur de livraison et facturation partielles d'un devis B2B : chiffrer l'échéancier, la trésorerie bloquée et générer la clause : https://www.quotebuilder.co/outils/calculateur-livraison-facturation-partielle-devis
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 
