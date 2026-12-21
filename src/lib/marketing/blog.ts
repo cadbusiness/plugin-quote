@@ -188,6 +188,7 @@ export const BLOG_TOOL_AVOIR_REPRISE = "/outils/calculateur-avoir-reprise-retour
 export const BLOG_TOOL_CHANGEMENT_RIB = "/outils/verificateur-changement-rib-fraude-virement";
 export const BLOG_TOOL_TOLERANCE_QUANTITE = "/outils/calculateur-tolerance-quantite-livree";
 export const BLOG_TOOL_SOUS_TRAITANCE_RGPD = "/outils/verificateur-sous-traitance-rgpd-article-28";
+export const BLOG_TOOL_ANTICORRUPTION_FOURNISSEUR = "/outils/verificateur-questionnaire-anticorruption-fournisseur";
 
 export type BlogTool = {
   href: string;
@@ -286,6 +287,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     111: "Cent onze",
     112: "Cent douze",
     113: "Cent treize",
+    114: "Cent quatorze",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -970,9 +972,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Le client vous envoie son DPA avant de signer : douze points de l'article 28, le délai qui reste au client sur 72 heures, le coût du cadre, la clause du devis et le courriel.",
     tags: ["funnel","relances"],
   },
+  {
+    href: BLOG_TOOL_ANTICORRUPTION_FOURNISSEUR,
+    title: "Vérificateur de questionnaire anticorruption fournisseur",
+    text: "Le client vous envoie son questionnaire anticorruption avant de commander : quinze points, seuils de l'article 17, coût du cadre, clause du devis et courriel au service achats.",
+    tags: ["funnel","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "questionnaire-anticorruption-sapin-2-evaluation-fournisseur-devis-b2b",
+    path: "/blog/questionnaire-anticorruption-sapin-2-evaluation-fournisseur-devis-b2b",
+    title: "Le client vous envoie un questionnaire anticorruption avant de valider votre devis : loi Sapin II, évaluation des tiers, et ce que votre PME doit préparer",
+    description: "Un grand client vous demande de remplir son questionnaire anticorruption, de signer son code de conduite fournisseur et d'accepter une clause d'audit avant de valider votre devis. Ce que l'article 17 de la loi Sapin II impose vraiment à ce client, ce qu'il n'impose pas à votre PME, les pièces à préparer, les clauses à négocier (résiliation sur simple soupçon, audits illimités), le temps à prévoir, un exemple chiffré et un vérificateur gratuit.",
+    publishedAt: "2026-12-08",
+    readingMinutes: 42,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "sous-traitance-rgpd-article-28-dpa-devis-prestation-b2b",
     path: "/blog/sous-traitance-rgpd-article-28-dpa-devis-prestation-b2b",

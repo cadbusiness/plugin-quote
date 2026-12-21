@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "questionnaire-anticorruption-sapin-2-evaluation-fournisseur-devis-b2b": [
+  {
+    q: "Ma PME est-elle obligée d'avoir un dispositif anticorruption ?",
+    a: "Non. L'article 17 de la loi Sapin II ne vise que les sociétés d'au moins 500 salariés, ou appartenant à un groupe de cette taille dont la mère a son siège en France, et dont le chiffre d'affaires dépasse 100 millions d'euros. Le guide PME de l'AFA le confirme. Mais vos grands clients sont tenus de vous évaluer, et l'interdiction de la corruption du code pénal s'applique à toutes les entreprises.",
+  },
+  {
+    q: "Puis-je refuser de remplir le questionnaire ?",
+    a: "Vous le pouvez, mais le client ne pourra probablement pas vous référencer. Les fiches de l'AFA qualifient le refus non justifié de communiquer les éléments demandés de « signal d'alerte élevé ». Mieux vaut répondre vrai, même par « non », en expliquant ce que vous faites et ce que vous allez faire.",
+  },
+  {
+    q: "Que se passe-t-il si je réponds « non » à la question sur le code de conduite ?",
+    a: "Ce n'est pas éliminatoire en soi. L'AFA écrit que l'appréciation de l'absence de mesures anticorruption doit être adaptée à la taille du tiers et à ses activités. Une PME locale sans export ni marché public présente rarement un risque élevé. Ajoutez une date de mise en place et décrivez les règles que vous appliquez déjà.",
+  },
+  {
+    q: "Qui doit signer le questionnaire ?",
+    a: "Les fiches de l'AFA indiquent que le questionnaire externe doit être complété et signé à un niveau hiérarchique approprié. En pratique, le dirigeant ou une personne qui a le pouvoir d'engager l'entreprise, pas le commercial qui suit le dossier.",
+  },
+  {
+    q: "Dois-je déclarer mon agent commercial ou mon apporteur d'affaires ?",
+    a: "Oui. Les intermédiaires sont l'une des trois catégories citées par l'article 17, et les commissions liées à l'obtention de contrats font partie des signaux d'alerte de l'AFA. Ce qui pose problème, c'est l'opacité, pas l'agent : déclarez-le, avec son contrat, sa mission et sa rémunération.",
+  },
+  {
+    q: "Puis-je continuer à offrir des cadeaux à mes clients ?",
+    a: "Oui, dans les limites de la politique du client si vous avez signé son code de conduite, et de la loi. Un cadeau de valeur destiné à obtenir une décision d'un salarié du client peut relever de l'article 445-1 du code pénal. Lisez la politique cadeaux du client, alignez-vous sur la règle la plus stricte et notez ce que vous offrez.",
+  },
+  {
+    q: "La clause qui permet au client de résilier « sur simple soupçon » est-elle négociable ?",
+    a: "Les fiches de l'AFA invitent elles-mêmes les entreprises à négocier ces clauses. Vous pouvez accepter le principe d'une résiliation sans indemnité pour des manquements précis, et demander une notification écrite des faits, un délai pour répondre (sauf faits graves) et le paiement des prestations déjà réalisées.",
+  },
+  {
+    q: "Qui paie les audits ?",
+    a: "Rien dans l'article 17 ne le dit. C'est une question de contrat. Une rédaction équilibrée prévoit un audit sur pièces d'abord, au plus un audit sur place par an avec préavis, les frais de l'auditeur à la charge du client sauf manquement grave constaté, et un temps d'accompagnement inclus dans votre devis.",
+  },
+  {
+    q: "Combien de temps le client garde-t-il mes réponses ?",
+    a: "Les fiches de l'AFA, qui citent ses recommandations du 12 janvier 2021, indiquent que le dossier d'évaluation du tiers et l'historique des modifications sont conservés cinq ans après la fin de la relation, ou après la date d'une opération occasionnelle, sous réserve d'une règle plus exigeante.",
+  },
+  {
+    q: "QuoteBuilder gère-t-il les questionnaires de référencement fournisseur ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis. Vous pouvez ajouter au funnel une question sur le référencement et son délai, garder ce qui a été convenu dans les notes internes et mettre le dossier « En attente » pendant la procédure. Le questionnaire, le code de conduite signé et le contrat restent dans vos outils : l'équipe ne peut pas joindre de fichier au dossier, et il n'y a pas de rappel daté.",
+  },
+  ],
   "sous-traitance-rgpd-article-28-dpa-devis-prestation-b2b": [
   {
     q: "Suis-je obligé de signer le DPA de mon client ?",
