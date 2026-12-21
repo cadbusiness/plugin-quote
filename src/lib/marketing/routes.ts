@@ -1631,6 +1631,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-11",
   },
+  {
+    path: "/blog/machine-vendue-entreprise-marquage-ce-declaration-conformite-notice-reglement-machines-2027-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-11",
+  },
+  {
+    path: "/outils/verificateur-regime-machine-directive-reglement-2027",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-11",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

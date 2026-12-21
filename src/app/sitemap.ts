@@ -158,6 +158,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/essais-reception-usine-site-fat-sat-equipement-mise-au-point-paiement-devis-b2b": "2026-12-11",
   "/blog/pieces-rechange-disponibilite-duree-fin-serie-equipement-professionnel-devis-b2b": "2026-12-11",
   "/outils/calculateur-echeancier-essais-reception-equipement": "2026-12-11",
+  "/blog/machine-vendue-entreprise-marquage-ce-declaration-conformite-notice-reglement-machines-2027-devis-b2b": "2026-12-11",
+  "/outils/verificateur-regime-machine-directive-reglement-2027": "2026-12-11",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",
