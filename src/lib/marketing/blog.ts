@@ -201,6 +201,7 @@ export const BLOG_TOOL_PRIX_PLANCHER_ENCHERE_INVERSEE = "/outils/calculateur-pri
 export const BLOG_TOOL_PLAN_PAIEMENT_ECHELONNE = "/outils/simulateur-plan-paiement-echelonne-client-en-retard";
 export const BLOG_TOOL_AVIS_PENALITE_LOGISTIQUE = "/outils/verificateur-avis-penalite-logistique-distributeur";
 export const BLOG_TOOL_PREUVE_FACTURE_NON_CONTESTEE = "/outils/verificateur-preuve-facture-non-contestee-silence-client";
+export const BLOG_TOOL_PRESTATIONS_INCLUSES_EXCLUES = "/outils/verificateur-prestations-incluses-exclues-devis";
 
 export type BlogTool = {
   href: string;
@@ -312,6 +313,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     124: "Cent vingt-quatre",
     125: "Cent vingt-cinq",
     126: "Cent vingt-six",
+    127: "Cent vingt-sept",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1074,9 +1076,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Devis, supplément, livraison, envoi de la facture, clause de contestation et comportement du client : parties bien prouvées, à l'appréciation du juge ou à prouver autrement, et dix contrôles.",
     tags: ["funnel","relances"],
   },
+  {
+    href: BLOG_TOOL_PRESTATIONS_INCLUSES_EXCLUES,
+    title: "Vérificateur des prestations incluses et exclues d'un devis : repérer les postes flous, chiffrer ce qui est en jeu et préparer la liste des limites de fourniture",
+    text: "Jusqu'à dix postes, demande du client et mention du devis : classement des postes, montant exposé, clause de limites de fourniture et message au client.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "limites-de-fourniture-prestations-incluses-exclues-devis-b2b",
+    path: "/blog/limites-de-fourniture-prestations-incluses-exclues-devis-b2b",
+    title: "Limites de fourniture : prestations incluses et exclues dans un devis B2B, ce que disent les articles 1103, 1112-1, 1188 à 1192 et 1194 du code civil, et comment écrire ce qui est compris avant que le client le découvre sur le chantier",
+    description: "Votre devis dit fourniture et pose, sans dire qui décharge, qui raccorde, qui dépose l'ancien matériel. Ce que disent le code civil sur la force du contrat, le devoir d'information, l'interprétation et les suites du contrat, comment écrire les limites de fourniture, un exemple chiffré chez un poseur de rayonnage et un vérificateur gratuit.",
+    publishedAt: "2026-12-17",
+    readingMinutes: 29,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "autofacturation-facture-emise-par-le-client-mandat-mention-devis-b2b",
+    path: "/blog/autofacturation-facture-emise-par-le-client-mandat-mention-devis-b2b",
+    title: "Autofacturation : quand le client émet lui-même la facture au nom de son fournisseur, ce que disent l'article 289 du CGI et la mention obligatoire, et ce qu'il faut prévoir dès le devis pour garder la main sur les prix, les quantités et la numérotation",
+    description: "Un client propose d'établir lui-même vos factures, à partir de ses réceptions. Ce que dit l'article 289 du code général des impôts sur la facture émise par le client ou par un tiers (mandat, acceptation, nom et compte du fournisseur), la mention Autofacturation, un exemple chiffré chez un sous-traitant d'usinage et les points à écrire dès le devis.",
+    publishedAt: "2026-12-17",
+    readingMinutes: 22,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "facture-non-contestee-silence-du-client-acceptation-tacite-preuve-commande-livraison-devis-b2b",
     path: "/blog/facture-non-contestee-silence-du-client-acceptation-tacite-preuve-commande-livraison-devis-b2b",
