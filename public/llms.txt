@@ -343,6 +343,9 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Calculateur GTI et GTR : délai d'intervention garanti et pénalités de maintenance : https://www.quotebuilder.co/outils/calculateur-gti-gtr-penalites-maintenance
 - Répondre à un marché public en procédure adaptée : critères pondérés, notation du prix, critère environnemental et mémoire technique, ce que la PME doit savoir avant de chiffrer : https://www.quotebuilder.co/blog/repondre-marche-public-procedure-adaptee-criteres-notation-prix-memoire-technique-b2b
 - Simulateur de notation d'une offre de marché public : prix, valeur technique et critère environnemental : https://www.quotebuilder.co/outils/simulateur-notation-offre-marche-public
+- Prime CEE sur un devis pour une entreprise : rôle actif et incitatif, date d'engagement, mention dans le devis, ce que l'installateur doit écrire avant la signature : https://www.quotebuilder.co/blog/prime-cee-devis-entreprise-role-actif-incitatif-date-engagement-b2b
+- Le client veut financer votre matériel par location financière ou crédit-bail : devis, accord du loueur, procès-verbal de livraison et contrats liés, ce que le fournisseur doit savoir avant de chiffrer : https://www.quotebuilder.co/blog/location-financiere-credit-bail-client-devis-fournisseur-pv-livraison-b2b
+- Vérificateur de chronologie d'un devis avec prime CEE : dates, mention et montant estimé : https://www.quotebuilder.co/outils/verificateur-chronologie-devis-prime-cee
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 

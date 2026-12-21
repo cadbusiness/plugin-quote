@@ -49,7 +49,7 @@ const DAY_PATHS = [BLOG_PATH, TOOL_PATH];
 const TOOL_TITLE = "Calculateur de tolérance de quantité livrée";
 const TOOL_TEXT =
   "Livré plus ou moins que commandé : fourchette admise, quantité et montant à facturer, surplus ou manquant hors tolérance, huit points, la clause et le courrier.";
-const HUB_112 = "Cent seize outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_112 = "Cent dix-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_111 = "Cent onze outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { id: string; point: string; statut: string; texte: string };
@@ -102,7 +102,7 @@ function C(result: Resultat, id: string) {
 assert.equal(SLUG, "calculateur-tolerance-quantite-livree");
 assert.equal(BLOG_TOOL_TOLERANCE_QUANTITE, TOOL_PATH);
 assert.equal(BLOG_TOOL_CHANGEMENT_RIB, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[6]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[8]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["catalogue", "relances"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisListe);
@@ -158,10 +158,10 @@ assert.ok(outilsHub.includes("calculateur de tolérance de quantité livrée"));
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 116);
-assert.equal(BLOG_POSTS.length, 128);
+assert.equal(BLOG_TOOLS.length, 117);
+assert.equal(BLOG_POSTS.length, 130);
 assert.equal(outilsHubIntro(), HUB_112);
-assert.equal(outilsHubIntro(116), outilsHubIntro());
+assert.equal(outilsHubIntro(117), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(111), HUB_111);
 

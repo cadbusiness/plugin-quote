@@ -191,6 +191,7 @@ export const BLOG_TOOL_SOUS_TRAITANCE_RGPD = "/outils/verificateur-sous-traitanc
 export const BLOG_TOOL_ANTICORRUPTION_FOURNISSEUR = "/outils/verificateur-questionnaire-anticorruption-fournisseur";
 export const BLOG_TOOL_GTI_GTR_PENALITES_MAINTENANCE = "/outils/calculateur-gti-gtr-penalites-maintenance";
 export const BLOG_TOOL_NOTATION_OFFRE_MARCHE_PUBLIC = "/outils/simulateur-notation-offre-marche-public";
+export const BLOG_TOOL_CHRONOLOGIE_DEVIS_PRIME_CEE = "/outils/verificateur-chronologie-devis-prime-cee";
 
 export type BlogTool = {
   href: string;
@@ -292,6 +293,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     114: "Cent quatorze",
     115: "Cent quinze",
     116: "Cent seize",
+    117: "Cent dix-sept",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -994,9 +996,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Une consultation note le prix, la valeur technique et l'environnement : rang, prix seuil, valeur d'un point, quatre méthodes, plan du mémoire et courriel de motifs de rejet.",
     tags: ["funnel","relances"],
   },
+  {
+    href: BLOG_TOOL_CHRONOLOGIE_DEVIS_PRIME_CEE,
+    title: "Vérificateur de chronologie d'un devis avec prime CEE : dates, mention et montant estimé",
+    text: "Un devis avec prime CEE pour une entreprise : ordre des dates, mention, partenariat, signataire, délai de dépôt, estimation IND-UT-102 et courriel à l'acheteur.",
+    tags: ["funnel","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "prime-cee-devis-entreprise-role-actif-incitatif-date-engagement-b2b",
+    path: "/blog/prime-cee-devis-entreprise-role-actif-incitatif-date-engagement-b2b",
+    title: "Prime CEE sur un devis pour une entreprise : rôle actif et incitatif, date d'engagement, mention dans le devis, ce que l'installateur doit écrire avant la signature",
+    description: "Votre client industriel ou tertiaire veut la prime CEE déduite de votre devis. Ce que disent le code de l'énergie et l'arrêté du 4 septembre 2014 sur le rôle actif et incitatif, la date d'engagement quand le client est une entreprise, la mention à taper dans le corps du devis, le contrat de partenariat, les pièces à garder, la décision du Conseil d'État de 2019 sur une mention mise sur une page à part, un exemple chiffré sur la fiche IND-UT-102 et un vérificateur gratuit.",
+    publishedAt: "2026-12-10",
+    readingMinutes: 40,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.funnels,
+    pinned: false,
+  },
+  {
+    slug: "location-financiere-credit-bail-client-devis-fournisseur-pv-livraison-b2b",
+    path: "/blog/location-financiere-credit-bail-client-devis-fournisseur-pv-livraison-b2b",
+    title: "Le client veut financer votre matériel par location financière ou crédit-bail : devis, accord du loueur, procès-verbal de livraison et contrats liés, ce que le fournisseur doit savoir avant de chiffrer",
+    description: "Votre client ne veut pas acheter, il veut passer par un loueur. À qui adresser le devis, qui commande et qui paie, ce que vaut le procès-verbal de livraison, ce que la Cour de cassation juge sur les contrats liés (chambre mixte 2013 et 2018, chambre commerciale 2017), les articles 1186 et 1187 du code civil, les promesses commerciales qui reviennent contre le fournisseur, la maintenance dans le loyer, un exemple chiffré sur une ligne de conditionnement à 62 400 € HT et un canevas.",
+    publishedAt: "2026-12-10",
+    readingMinutes: 35,
+    tags: ["funnel","catalogue"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "repondre-marche-public-procedure-adaptee-criteres-notation-prix-memoire-technique-b2b",
     path: "/blog/repondre-marche-public-procedure-adaptee-criteres-notation-prix-memoire-technique-b2b",

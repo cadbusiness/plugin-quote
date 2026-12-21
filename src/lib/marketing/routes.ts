@@ -1583,6 +1583,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-09",
   },
+  {
+    path: "/blog/prime-cee-devis-entreprise-role-actif-incitatif-date-engagement-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-10",
+  },
+  {
+    path: "/blog/location-financiere-credit-bail-client-devis-fournisseur-pv-livraison-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-10",
+  },
+  {
+    path: "/outils/verificateur-chronologie-devis-prime-cee",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-10",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

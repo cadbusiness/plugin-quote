@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "prime-cee-devis-entreprise-role-actif-incitatif-date-engagement-b2b": [
+  {
+    q: "Qu'est-ce que le rôle actif et incitatif dans les CEE ?",
+    a: "C'est la contribution apportée au client par le demandeur des certificats, ou par une entreprise liée à lui par contrat, qui a permis la réalisation des travaux : une prime, un bon d'achat, un prêt bonifié, un audit ou un conseil personnalisé, un produit ou un service offert. L'article R221-22 du code de l'énergie exige qu'elle soit intervenue avant le déclenchement de l'opération. Sans preuve de cette antériorité, pas de certificat.",
+  },
+  {
+    q: "Quelle est la date d'engagement d'une opération CEE pour une entreprise ?",
+    a: "Sauf disposition particulière de la fiche, c'est la date de signature du contrat de travaux, la date d'acceptation du devis ou du bon de commande daté et signé par le client, la date de l'ordre de service signé ou la date de l'acte d'engagement d'un marché public (annexe 5 de l'arrêté du 4 septembre 2014, point 4.2). En pratique, c'est le premier document signé par le client qui l'engage sur les travaux.",
+  },
+  {
+    q: "Peut-on obtenir la prime CEE si le client a déjà signé le devis ?",
+    a: "Pas pour une entreprise cliente si la contribution n'était pas écrite avant ou au plus tard le jour de la signature. La tolérance de quatorze jours après la date d'engagement ne vaut que pour les particuliers et les syndicats de copropriétaires, et toujours avant le début des travaux.",
+  },
+  {
+    q: "Que doit contenir la mention CEE sur le devis ?",
+    a: "La nature précise de la contribution, sa valeur financière et le cas échéant sa base de calcul en cas de révision, la raison sociale du demandeur et le fait qu'il est à l'origine de la contribution dans le cadre du dispositif des certificats d'économies d'énergie. Elle est tapée dans le corps du devis. Un tampon ou un autocollant sont admis si le client date et signe à côté.",
+  },
+  {
+    q: "La mention peut-elle figurer dans les conditions générales ou sur une annexe ?",
+    a: "C'est risqué. Le Conseil d'État a confirmé le 30 septembre 2019 (n° 421090) des sanctions contre un obligé dont les devis portaient la mention sur une page indépendante, non numérotée et sans lien avec le devis. La mention doit être dans le corps du devis signé.",
+  },
+  {
+    q: "Qui est le bénéficiaire si l'équipement est en crédit-bail ?",
+    a: "Le locataire. L'arrêté du 4 septembre 2014 traite le crédit-bail et la location avec option d'achat comme des locations, dont le bénéficiaire est le locataire. Si la durée de location est plus courte que la durée de vie conventionnelle prévue par la fiche, l'opération relève des opérations spécifiques.",
+  },
+  {
+    q: "Combien de temps a-t-on pour déposer la demande de certificats ?",
+    a: "La demande est déposée moins de douze mois après la date d'achèvement, en général la date de la facture (article 4-1 de l'arrêté). C'est le demandeur qui dépose, mais il a besoin de votre dossier complet bien avant.",
+  },
+  {
+    q: "Combien rapporte un variateur de vitesse en CEE ?",
+    a: "Pour la fiche IND-UT-102, le montant est de 12 400 kWh cumac par kW pour le pompage, 12 200 pour la ventilation, 11 900 pour un compresseur d'air, 7 100 pour un compresseur frigorifique et 5 500 pour les autres applications, multiplié par la puissance nominale du moteur. Le montant en euros dépend du prix proposé par l'obligé ou son mandataire, qui varie.",
+  },
+  {
+    q: "Que risque l'installateur si le dossier est non conforme ?",
+    a: "Devant l'administration, c'est le demandeur qui est sanctionné : annulation de certificats, sanction pécuniaire jusqu'à 10 % de son chiffre d'affaires depuis la loi du 30 juin 2025, suspension de ses demandes. Mais les contrats de partenariat prévoient en général que l'installateur ne touche pas la prime ou la rembourse si son dossier est en cause. Et si la prime était déduite du devis, l'installateur doit souvent l'absorber.",
+  },
+  {
+    q: "QuoteBuilder peut-il gérer mes dossiers CEE ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis B2B et vous aide à les suivre en équipe. Vous pouvez y poser les bonnes questions dès la demande (commande déjà signée, âge de l'équipement, propriétaire) et garder vos relevés dans les notes internes. Il ne calcule pas de prime, n'a pas de champ date d'engagement, ne porte pas de mention sur son PDF et ne fait pas signer de devis. Le contrôle des dates se fait avec le vérificateur gratuit.",
+  },
+  ],
+  "location-financiere-credit-bail-client-devis-fournisseur-pv-livraison-b2b": [
+  {
+    q: "À qui adresser le devis quand le client passe par un loueur ?",
+    a: "Cela dépend du loueur. Beaucoup demandent un devis ou une facture pro forma à leur nom, avec le nom du locataire et le lieu d'installation ; d'autres partent du devis au nom du client et émettent leur propre bon de commande. Demandez la procédure au client avant d'envoyer le document final. La facture, elle, est en général adressée au loueur, qui devient propriétaire du matériel.",
+  },
+  {
+    q: "Quelle est la différence entre location financière et crédit-bail ?",
+    a: "Le crédit-bail donne au locataire la possibilité d'acheter le matériel en fin de contrat, pour un prix qui tient compte au moins en partie des loyers versés (article L313-7 du code monétaire et financier). La location financière n'a pas d'option d'achat. Pour le fournisseur, la Cour de cassation applique des raisonnements proches dans les deux cas : si la vente tombe, le financement devient caduc.",
+  },
+  {
+    q: "Quand le fournisseur est-il payé par le loueur ?",
+    a: "En général après la signature du procès-verbal de livraison par le locataire et la réception de votre facture, dans le délai prévu par les conditions du loueur. Il n'y a habituellement pas d'acompte, sauf accord particulier. Demandez le délai avant de signer.",
+  },
+  {
+    q: "Que vaut le procès-verbal de livraison ?",
+    a: "Pour le loueur, c'est un bon à payer : il règle le fournisseur sur sa base. Un locataire qui l'a signé alors que le matériel n'était pas livré ne peut en principe pas opposer son erreur au loueur (Cass. 1re civ., 2 novembre 1994, n° 92-16.683). Mais si le fournisseur l'a obtenu par des manœuvres, par exemple en le présentant comme une formalité, ces manœuvres sont opposables au loueur (Cass. com., 27 septembre 2017, n° 16-15.542).",
+  },
+  {
+    q: "Le client peut-il arrêter de payer ses loyers si le matériel ne marche pas ?",
+    a: "Les contrats de location prévoient en général que les loyers restent dus même en cas de panne et que le locataire agit lui-même contre le fournisseur. S'il cesse de payer sans rien faire d'autre, il s'expose à la résiliation par le loueur. Si la vente est résolue, le contrat de location ou de crédit-bail devient caduc : le loueur rend les loyers au client et le fournisseur rend le prix au loueur (chambre mixte, 13 avril 2018).",
+  },
+  {
+    q: "Qu'est-ce que l'interdépendance des contrats en location financière ?",
+    a: "C'est la règle posée par la chambre mixte le 17 mai 2013 : les contrats conclus en même temps ou successivement dans une opération qui inclut une location financière sont interdépendants, et les clauses qui disent le contraire sont réputées non écrites. Si l'un tombe, les autres deviennent caducs (chambre commerciale, 12 juillet 2017). L'article 1186 du code civil reprend cette idée depuis 2016.",
+  },
+  {
+    q: "Le contrat de maintenance tombe-t-il avec la location ?",
+    a: "S'il a été conclu dans la même opération, oui : la chambre commerciale a jugé le 12 juillet 2017 que la résiliation de la location financière rendait caduc le contrat d'entretien des photocopieurs conclu le même jour, et que sa clause d'indemnité de résiliation ne s'appliquait pas. Seule une indemnisation pour faute reste possible.",
+  },
+  {
+    q: "Peut-on inclure une clause d'indépendance des contrats ?",
+    a: "On peut l'écrire, mais elle est réputée non écrite si elle est inconciliable avec l'interdépendance de l'opération (chambre mixte, 17 mai 2013). Dans cette affaire, le contrat de location disait expressément qu'il était indépendant du contrat de prestation, et la clause a été écartée.",
+  },
+  {
+    q: "Le fournisseur doit-il garder une réserve de propriété ?",
+    a: "C'est prudent tant que le loueur n'a pas payé. Si le financement est refusé après la livraison, ou si le loueur tarde, la réserve de propriété permet de revendiquer le matériel. Elle doit être écrite à temps et acceptée : notre article sur la [clause de réserve de propriété](https://www.quotebuilder.co/blog/clause-reserve-propriete-devis-b2b) explique comment la rédiger.",
+  },
+  {
+    q: "QuoteBuilder gère-t-il les financements par loueur ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis B2B et vous aide à les suivre en équipe. Vous pouvez demander dans votre funnel le mode de financement et le nom du loueur, garder le suivi dans les notes internes et les statuts. Il ne calcule pas de loyer, ne transmet rien aux loueurs, ne fait pas signer de devis ni de procès-verbal et ne produit pas de facture.",
+  },
+  ],
   "repondre-marche-public-procedure-adaptee-criteres-notation-prix-memoire-technique-b2b": [
   {
     q: "Qu'est-ce qu'un MAPA ?",
