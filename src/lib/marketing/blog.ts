@@ -194,6 +194,7 @@ export const BLOG_TOOL_NOTATION_OFFRE_MARCHE_PUBLIC = "/outils/simulateur-notati
 export const BLOG_TOOL_CHRONOLOGIE_DEVIS_PRIME_CEE = "/outils/verificateur-chronologie-devis-prime-cee";
 export const BLOG_TOOL_EXPOSITION_PREVISIONS_COMMANDE = "/outils/calculateur-exposition-previsions-commande";
 export const BLOG_TOOL_ECHEANCIER_ESSAIS_RECEPTION_EQUIPEMENT = "/outils/calculateur-echeancier-essais-reception-equipement";
+export const BLOG_TOOL_REGIME_MACHINE_2027 = "/outils/verificateur-regime-machine-directive-reglement-2027";
 
 export type BlogTool = {
   href: string;
@@ -298,6 +299,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     117: "Cent dix-sept",
     118: "Cent dix-huit",
     119: "Cent dix-neuf",
+    120: "Cent vingt",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1018,9 +1020,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Votre devis lie les paiements aux essais : dû, bloqué, contesté, clause et courriel au client.",
     tags: ["funnel","relances"],
   },
+  {
+    href: BLOG_TOOL_REGIME_MACHINE_2027,
+    title: "Vérificateur du régime applicable à une machine vendue : directive 2006/42/CE ou règlement (UE) 2023/1230, date de première livraison et documents à fournir",
+    text: "Date de première livraison, rôle et report : texte applicable, franchissement du 14 janvier 2027, surcoût de dossier, documents et clause du devis.",
+    tags: ["funnel","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "machine-vendue-entreprise-marquage-ce-declaration-conformite-notice-reglement-machines-2027-devis-b2b",
+    path: "/blog/machine-vendue-entreprise-marquage-ce-declaration-conformite-notice-reglement-machines-2027-devis-b2b",
+    title: "Machine ou équipement vendu à une entreprise : marquage CE, déclaration UE de conformité, notice et passage de la directive au règlement machines le 14 janvier 2027, ce que le fournisseur doit écrire dans son devis",
+    description: "Vous vendez une machine ou un équipement à une entreprise, livraison début 2027. Quel texte s'applique, la directive 2006/42/CE ou le règlement (UE) 2023/1230 applicable le 14 janvier 2027 ? Quelle date compte, qui est le fabricant, quels documents remettre (déclaration UE de conformité, notice), ce que dit l'article L4311-5 du code du travail sur la résolution de la vente, un arrêt de la cour d'appel de Rennes de 2023, un exemple chiffré chez un constructeur de machines spéciales et un canevas de devis.",
+    publishedAt: "2026-12-11",
+    readingMinutes: 50,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "essais-reception-usine-site-fat-sat-equipement-mise-au-point-paiement-devis-b2b",
     path: "/blog/essais-reception-usine-site-fat-sat-equipement-mise-au-point-paiement-devis-b2b",

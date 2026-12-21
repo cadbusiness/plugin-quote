@@ -226,8 +226,8 @@ for (const required of [
   assert.ok(paths.includes(required), `missing route ${required}`);
 }
 
-assert.equal(BLOG_POSTS.length, 133);
-assert.equal(BLOG_TOOLS.length, 119);
+assert.equal(BLOG_POSTS.length, 134);
+assert.equal(BLOG_TOOLS.length, 120);
 assert.ok(BLOG_TOOLS.some((tool) => tool.href === "/outils/estimateur-cout-demandes-orales-non-capturees"));
 assert.ok(BLOG_TOOLS.some((tool) => tool.href === "/outils/estimateur-cout-double-saisie-devis"));
 assert.ok(BLOG_TOOLS.some((tool) => tool.href === "/outils/estimateur-cout-handoff-commercial-technique-devis"));
@@ -237,7 +237,7 @@ const outilsHub = readFileSync(new URL("../../app/(marketing)/outils/page.tsx", 
 assert.match(outilsHub, /outilsHubIntro\(\)/);
 assert.equal(
   outilsHubIntro(),
-  "Cent dix-neuf outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.",
+  "Cent vingt outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.",
 );
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.doesNotMatch(outilsHub, /Vingt-quatre|Vingt-cinq|Vingt-six|Vingt-sept|Vingt-huit|Vingt-neuf|Trente/);
@@ -938,7 +938,7 @@ assert.equal(filterBlogPosts(BLOG_POSTS, { tag: "integrations" }).length, 13);
 assert.equal(filterBlogPosts(BLOG_POSTS, { tag: "catalogue" }).length, 78);
 assert.equal(filterBlogPosts(BLOG_POSTS, { q: "woocommerce" }).length, 2);
 assert.equal(midArticleHeadingIndex(12), 5);
-assert.ok(trimMetaDescription(BLOG_POSTS[6]!.description).length <= 155);
+assert.ok(trimMetaDescription(BLOG_POSTS[7]!.description).length <= 155);
 assert.equal(BLOG_UI.tryFree, "Essayer gratuitement");
 assert.equal(BLOG_UI.toc, "Sur cette page");
 assert.equal(BLOG_UI.midCtaLink, "Ouvrir la démo");

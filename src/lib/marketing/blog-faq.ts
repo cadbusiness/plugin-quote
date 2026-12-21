@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "machine-vendue-entreprise-marquage-ce-declaration-conformite-notice-reglement-machines-2027-devis-b2b": [
+  {
+    q: "À partir de quand le règlement machines s'applique-t-il ?",
+    a: "À partir du 14 janvier 2027 (règlement (UE) 2023/1230, article 54). La directive 2006/42/CE est abrogée avec effet à la même date (article 51, paragraphe 2). Des dispositions particulières s'appliquaient déjà à des dates antérieures, par exemple les articles 26 à 42 sur les organismes notifiés depuis le 14 janvier 2024, mais les obligations du fabricant s'appliquent au 14 janvier 2027.",
+  },
+  {
+    q: "Ma machine est construite en 2026 et livrée en 2027 : quel texte s'applique ?",
+    a: "Le texte de la date de mise sur le marché, c'est-à-dire de la première mise à disposition sur le marché de l'Union (article 3, point 12). À la lecture des définitions, une machine encore chez son fabricant au 14 janvier 2027 n'a pas été mise à disposition et relève du règlement lorsqu'elle sera livrée. C'est notre lecture du texte : le guide d'application de la Commission n'a pas été lu, et la prudence veut qu'on l'écrive dans le devis avec la date de livraison prévue.",
+  },
+  {
+    q: "Une machine mise sur le marché avant le 14 janvier 2027 doit-elle être mise en conformité au nouveau texte ?",
+    a: "L'article 52, paragraphe 1, dit que les États membres n'empêchent pas la mise à disposition des produits mis sur le marché conformément à la directive 2006/42/CE avant le 14 janvier 2027. La machine déjà vendue n'a donc pas à être refaite. Nous n'avons pas étudié en détail le sort des obligations après vente, des modifications ou de la revente d'occasion : voir « Non lus ».",
+  },
+  {
+    q: "Qui est le fabricant quand je fais fabriquer sous ma marque ?",
+    a: "C'est vous, si vous faites concevoir ou fabriquer le produit et le commercialisez en votre nom ou sous votre marque (article 3, point 18, a). Votre sous-traitant fabrique pour vous, mais le dossier technique, la déclaration UE de conformité et le marquage sont les vôtres. Le devis ou le contrat de sous-traitance précise qui prépare quel document.",
+  },
+  {
+    q: "Quels documents dois-je remettre avec la machine ?",
+    a: "La notice d'instructions et les informations de l'annexe III, la déclaration UE de conformité ou l'adresse ou le code qui y donne accès, et le marquage CE sur la machine, avec l'identification (désignation, type, année de construction, numéro de série) et les coordonnées du fabricant (article 10, paragraphes 5 à 8). Le dossier technique n'est pas remis : il est tenu à la disposition des autorités.",
+  },
+  {
+    q: "La notice peut-elle être seulement numérique ?",
+    a: "Oui, avec conditions : indiquer comment y accéder, l'offrir dans un format imprimable, téléchargeable et sauvegardable, la maintenir accessible en ligne pendant la durée de vie prévue et au moins dix ans. Si l'utilisateur le demande à l'achat, la version papier est fournie gratuitement dans un délai d'un mois (article 10, paragraphe 7). La langue est celle que détermine l'État membre : pour la France, le français.",
+  },
+  {
+    q: "Puis-je écrire dans mon devis que le client renonce à tout recours sur la conformité de la machine ?",
+    a: "Vous pouvez l'écrire, mais cela n'écartera pas l'article L4311-5 du code du travail : l'acheteur d'un équipement de travail livré dans des conditions contraires aux règles peut demander la résolution « nonobstant toute clause contraire » dans l'année qui suit la livraison. Une clause de ce type rassure surtout celui qui l'écrit.",
+  },
+  {
+    q: "Si le client attend plus d'un an, peut-il encore demander la résolution pour absence de marquage CE ?",
+    a: "Sur le fondement de l'article L4311-5, la cour d'appel de Rennes a jugé le 3 octobre 2023 que le délai d'une année à compter de la livraison est impératif et que l'acheteur qui l'a dépassé est forclos pour demander la résolution en raison de l'absence de marquage CE. C'est un arrêt d'appel, rendu sous la directive de 2006. Les autres actions (par exemple fondées sur les vices cachés ou sur l'inexécution) obéissent à leurs propres règles, traitées dans l'article sur la [garantie et le SAV](https://www.quotebuilder.co/blog/garantie-vices-caches-sav-devis-b2b).",
+  },
+  {
+    q: "Je réalise un rétrofit ou une mise en conformité sur la machine d'un client. Suis-je fabricant ?",
+    a: "Peut-être. L'article 18 considère comme fabricant celui qui apporte une modification substantielle à une machine. La définition (article 3, point 16) vise une modification non prévue par le fabricant qui affecte la sécurité en créant un danger ou en augmentant un risque, et qui oblige à ajouter des protecteurs impliquant de modifier le système de commande de sécurité, ou à prendre des mesures de stabilité ou de résistance mécanique. Si c'est le cas, vous appliquez l'évaluation de la conformité et vous déclarez sous votre responsabilité. Faites l'analyse avant de chiffrer.",
+  },
+  {
+    q: "QuoteBuilder vérifie-t-il le marquage CE ou génère-t-il la déclaration de conformité ?",
+    a: "Non. QuoteBuilder recueille la demande, pose vos questions (objet de la demande, lieu d'utilisation, date de livraison), garde vos notes et suit les statuts. Il ne dit pas quel texte s'applique, n'a pas de champ pour le régime ou la date de mise sur le marché, et ne joint pas de fichier au dossier. Le document de conformité reste dans vos outils.",
+  },
+  ],
   "essais-reception-usine-site-fat-sat-equipement-mise-au-point-paiement-devis-b2b": [
   {
     q: "Qu'est-ce qu'un essai de réception en usine (FAT) ?",
