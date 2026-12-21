@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "facture-non-contestee-silence-du-client-acceptation-tacite-preuve-commande-livraison-devis-b2b": [
+  {
+    q: "Une facture non contestée est-elle une facture acceptée ?",
+    a: "Pas par principe. L'article 1120 dit que le silence ne vaut pas acceptation, sauf si la loi, les usages, les relations d'affaires ou des circonstances particulières en décident autrement. Dans les arrêts lus, l'absence de protestation n'a pesé que dans des relations de fournitures régulières (7 avril 1987) ou quand le client avait lui-même admis des commandes et des livraisons (25 novembre 1997). Le 8 octobre 1996 et le 22 mars 1994, elle n'a pas suffi.",
+  },
+  {
+    q: "Combien de temps le client a-t-il pour contester une facture ?",
+    a: "On n'a pas lu de délai légal général de contestation d'une facture entre professionnels. Le délai vient du contrat : une clause de contestation, si le client l'a acceptée. À défaut de clause, rien de ce qu'on a lu ne ferme au client le droit de contester, et ce que pèse un long silence dépend des circonstances. Le délai de paiement, lui, est encadré par l'article L441-10 du code de commerce.",
+  },
+  {
+    q: "Le bon de livraison signé suffit-il à prouver la commande ?",
+    a: "Il prouve que la chose a été remise ou la prestation exécutée, et que le client en a eu connaissance. Il ne prouve pas à lui seul qui a commandé, ni à quel prix, surtout pour un supplément. Reliez-le à un devis ou à un bon d'intervention.",
+  },
+  {
+    q: "Un supplément demandé à l'oral peut-il être facturé ?",
+    a: "Entre commerçants, la preuve est libre : on peut prouver une demande orale par un e-mail, un paiement partiel ou d'autres échanges. Ce n'est pas impossible, c'est fragile. Dans un marché à forfait de construction, la règle est plus stricte : voir l'article sur les [travaux supplémentaires et l'avenant](https://www.quotebuilder.co/blog/travaux-supplementaires-avenant-devis-b2b).",
+  },
+  {
+    q: "Mes conditions générales au dos de la facture protègent-elles ?",
+    a: "Elles n'ont effet que si le client les a connues et acceptées (article 1119). Le 16 mars 2022, des conditions imprimées au dos de factures en petits caractères n'ont pas été retenues. Faites-les accepter avec le devis.",
+  },
+  {
+    q: "Que faire quand le client répond tard que la facture est contestée ?",
+    a: "Répondez par écrit, vite, sans polémique. Séparez la partie non contestée, exigible et à régler, de la partie contestée. Listez vos pièces, demandez la ligne et le motif. N'écrivez pas que le silence vaut acceptation, sauf si une clause acceptée le dit, et même alors gardez vos preuves de fond.",
+  },
+  {
+    q: "Un paiement partiel vaut-il reconnaissance de toute la facture ?",
+    a: "Non, pas automatiquement. Il compte pour la partie payée et pour ce qu'il révèle du comportement du client. Pour la prescription, voir l'article sur la [prescription d'une facture impayée](https://www.quotebuilder.co/blog/prescription-facture-impayee-devis-b2b).",
+  },
+  {
+    q: "Mon client est une association, que change-t-il ?",
+    a: "L'article L110-3 ne joue plus. L'article 1359 exige un écrit au-dessus d'un seuil fixé par décret, avec les exceptions des articles 1360 et 1361. Un commencement de preuve par écrit (article 1362) doit être corroboré. Vérifiez le seuil en vigueur.",
+  },
+  {
+    q: "Peut-on opposer à un client sa propre comptabilité ?",
+    a: "L'article L123-23 dit que la comptabilité régulièrement tenue peut être admise en justice pour faire preuve entre commerçants pour faits de commerce. Cet article ne dit pas comment elle se combine avec l'article 1363 : on n'a pas lu de décision sur ce point. Ne comptez pas sur elle seule.",
+  },
+  {
+    q: "QuoteBuilder peut-il prouver qu'un client a accepté une facture ou un supplément ?",
+    a: "Non. QuoteBuilder reçoit et suit des demandes de devis : il n'y a ni acceptation ni signature en ligne, ni facture, et il n'est pas présenté comme un archivage à valeur probante. Il garde la demande d'origine, les réponses du prospect et les notes de l'équipe, qui portent une date de création. Ce sont des repères pour reconstituer l'historique, pas une preuve contre le client.",
+  },
+  ],
   "penalites-logistiques-distributeur-article-l441-17-plafond-deduction-d-office-fournisseur-devis-b2b": [
   {
     q: "Le plafond de 2 % se calcule sur quoi exactement ?",
