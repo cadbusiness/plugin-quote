@@ -48,7 +48,7 @@ const TOOL_TITLE =
   "Vérificateur du régime applicable à une machine vendue : directive 2006/42/CE ou règlement (UE) 2023/1230, date de première livraison et documents à fournir";
 const TOOL_TEXT =
   "Date de première livraison, rôle et report : texte applicable, franchissement du 20 janvier 2027, surcoût de dossier, documents et clause du devis.";
-const HUB_120 = "Cent vingt-quatre outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_120 = "Cent vingt-cinq outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_119 = "Cent dix-neuf outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { id: string; label: string; statut: string; texte: string };
@@ -102,7 +102,7 @@ function C(result: Resultat, id: string) {
 assert.equal(SLUG, "verificateur-regime-machine-directive-reglement-2027");
 assert.equal(BLOG_TOOL_REGIME_MACHINE_2027, TOOL_PATH);
 assert.equal(BLOG_TOOL_ECHEANCIER_ESSAIS_RECEPTION_EQUIPEMENT, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[6]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[8]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["funnel", "relances"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisDetail);
@@ -158,10 +158,10 @@ assert.ok(outilsHub.includes("vérificateur du régime applicable à une machine
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 124);
-assert.equal(BLOG_POSTS.length, 140);
+assert.equal(BLOG_TOOLS.length, 125);
+assert.equal(BLOG_POSTS.length, 142);
 assert.equal(outilsHubIntro(), HUB_120);
-assert.equal(outilsHubIntro(124), outilsHubIntro());
+assert.equal(outilsHubIntro(125), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(119), HUB_119);
 

@@ -45,7 +45,7 @@ const TOOL_TITLE =
   "Simulateur de plan de paiement échelonné pour un client en retard : échéancier daté, pénalités, coût de portage, comparaison avec le plan du client et points à écrire avant de signer";
 const TOOL_TEXT =
   "Facture, dates, acompte, échéances et taux : échéancier daté, pénalités, coût de portage, comparaison avec le plan du client et 24 échéances.";
-const HUB_124 = "Cent vingt-quatre outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_124 = "Cent vingt-cinq outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_123 = "Cent vingt-trois outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { label: string; statut: string; texte: string };
@@ -86,7 +86,7 @@ function C(result: Resultat, label: string) {
 assert.equal(SLUG, "simulateur-plan-paiement-echelonne-client-en-retard");
 assert.equal(BLOG_TOOL_PLAN_PAIEMENT_ECHELONNE, TOOL_PATH);
 assert.equal(BLOG_TOOL_PRIX_PLANCHER_ENCHERE_INVERSEE, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[0]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[2]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["funnel", "relances"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisDetail);
@@ -142,10 +142,10 @@ assert.ok(outilsHub.includes("simulateur de plan de paiement échelonné pour un
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 124);
-assert.equal(BLOG_POSTS.length, 140);
+assert.equal(BLOG_TOOLS.length, 125);
+assert.equal(BLOG_POSTS.length, 142);
 assert.equal(outilsHubIntro(), HUB_124);
-assert.equal(outilsHubIntro(124), outilsHubIntro());
+assert.equal(outilsHubIntro(125), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(123), HUB_123);
 
