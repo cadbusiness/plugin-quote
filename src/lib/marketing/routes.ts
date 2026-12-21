@@ -1673,6 +1673,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-14",
   },
+  {
+    path: "/blog/enchere-inversee-electronique-article-l442-8-prix-plancher-fournisseur-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-15",
+  },
+  {
+    path: "/blog/clause-client-le-plus-favorise-alignement-remise-retroactive-article-l442-3-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-15",
+  },
+  {
+    path: "/outils/calculateur-prix-plancher-enchere-inversee-alignement",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-15",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

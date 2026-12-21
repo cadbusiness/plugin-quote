@@ -197,6 +197,7 @@ export const BLOG_TOOL_ECHEANCIER_ESSAIS_RECEPTION_EQUIPEMENT = "/outils/calcula
 export const BLOG_TOOL_REGIME_MACHINE_2027 = "/outils/verificateur-regime-machine-directive-reglement-2027";
 export const BLOG_TOOL_GARANTIE_RESTITUTION_ACOMPTE = "/outils/calculateur-garantie-restitution-acompte-bonne-execution";
 export const BLOG_TOOL_COUT_ESSAI_PRET_MATERIEL = "/outils/calculateur-cout-essai-pret-materiel-demonstration";
+export const BLOG_TOOL_PRIX_PLANCHER_ENCHERE_INVERSEE = "/outils/calculateur-prix-plancher-enchere-inversee-alignement";
 
 export type BlogTool = {
   href: string;
@@ -304,6 +305,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     120: "Cent vingt",
     121: "Cent vingt et un",
     122: "Cent vingt-deux",
+    123: "Cent vingt-trois",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1042,9 +1044,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Prix, marge, machine de démonstration, transport, heures, usure, loyer et transformation : coût par commande gagnée, dates, régime, casse, assurance et clause du devis.",
     tags: ["funnel","relances"],
   },
+  {
+    href: BLOG_TOOL_PRIX_PLANCHER_ENCHERE_INVERSEE,
+    title: "Calculateur de prix plancher avant une enchère inversée ou une demande d'alignement : coût complet, nombre de pas, marge au prix demandé, remise sur le passé et points à vérifier",
+    text: "Coût variable, frais fixes, marge minimale, prix de départ, pas et prix demandé : prix plancher, nombre de pas, marge, remise sur le passé et hausse de la matière.",
+    tags: ["funnel","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "enchere-inversee-electronique-article-l442-8-prix-plancher-fournisseur-devis-b2b",
+    path: "/blog/enchere-inversee-electronique-article-l442-8-prix-plancher-fournisseur-devis-b2b",
+    title: "Enchère inversée électronique demandée par un client : les règles de l'article L442-8, le prix plancher à fixer avant d'entrer, le gagnant qui fait défaut et ce que le fournisseur doit écrire dans son offre",
+    description: "Votre client vous invite à une enchère inversée en ligne pour un lot de pièces ou une prestation. Ce que l'article L442-8 du code de commerce oblige l'acheteur à communiquer avant l'enchère, quand le contrat est nul, pourquoi personne n'est tenu de reprendre le marché au prix du gagnant défaillant, ce que disent les articles L442-1, L442-4 et L442-9, ce qu'ont jugé la Cour de cassation et la cour d'appel de Paris, comment calculer son prix plancher et le nombre de pas avant d'entrer, un exemple chiffré chez un tôlier et un canevas d'offre.",
+    publishedAt: "2026-12-15",
+    readingMinutes: 36,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "clause-client-le-plus-favorise-alignement-remise-retroactive-article-l442-3-devis-b2b",
+    path: "/blog/clause-client-le-plus-favorise-alignement-remise-retroactive-article-l442-3-devis-b2b",
+    title: "Clause du client le plus favorisé, alignement sur un concurrent et remise rétroactive demandés par un client : ce que l'article L442-3 annule, ce qui reste permis et ce que le fournisseur peut répondre dans son devis",
+    description: "Votre client veut des prix « au moins aussi bas que vos meilleurs clients », une ristourne sur l'année passée et un alignement sur le devis d'un concurrent. Ce que dit l'article L442-3 du code de commerce (remises rétroactives, alignement automatique, clause d'incessibilité), ce que l'article L442-1 ajoute, ce qu'a jugé la Cour de cassation dans l'affaire des clauses de parité des plateformes hôtelières (2020), pourquoi la preuve compte (2019), comment chiffrer chaque demande, un exemple chez un fabricant d'étiquettes et un canevas de réponse.",
+    publishedAt: "2026-12-15",
+    readingMinutes: 32,
+    tags: ["funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisListe,
+    pinned: false,
+  },
   {
     slug: "pret-materiel-essai-demonstration-vente-a-l-essai-pret-a-usage-devis-b2b",
     path: "/blog/pret-materiel-essai-demonstration-vente-a-l-essai-pret-a-usage-devis-b2b",
