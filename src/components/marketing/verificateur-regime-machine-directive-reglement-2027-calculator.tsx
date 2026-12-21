@@ -178,8 +178,8 @@ export function VerificateurRegimeMachineDirectiveReglement2027Calculator() {
             <dl className="mt-4 grid gap-3 sm:grid-cols-2">
               <Metric label="Texte applicable à la date de livraison" value={view.regimeLabel ?? ""} />
               <Metric label="Jour de la livraison" value={view.jourLivraison ?? ""} />
-              <Metric label="Écart avec le 14 janvier 2027" value={ecart} />
-              <Metric label="Report franchit le 14 janvier 2027" value={franchit} />
+              <Metric label="Écart avec le 20 janvier 2027" value={ecart} />
+              <Metric label="Report franchit le 20 janvier 2027" value={franchit} />
               <Metric label="Écart de report" value={report} />
               <Metric label="Surcoût de mise en conformité" value={fmtEur(view.surcout ?? 0)} />
               <Metric label="Part du prix" value={pctPrix} />

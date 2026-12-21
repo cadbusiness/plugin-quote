@@ -4,15 +4,15 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
   "machine-vendue-entreprise-marquage-ce-declaration-conformite-notice-reglement-machines-2027-devis-b2b": [
   {
     q: "À partir de quand le règlement machines s'applique-t-il ?",
-    a: "À partir du 14 janvier 2027 (règlement (UE) 2023/1230, article 54). La directive 2006/42/CE est abrogée avec effet à la même date (article 51, paragraphe 2). Des dispositions particulières s'appliquaient déjà à des dates antérieures, par exemple les articles 26 à 42 sur les organismes notifiés depuis le 14 janvier 2024, mais les obligations du fabricant s'appliquent au 14 janvier 2027.",
+    a: "À partir du 20 janvier 2027 (règlement (UE) 2023/1230, article 54). La directive 2006/42/CE est abrogée avec effet à la même date (article 51, paragraphe 2). Le rectificatif du 4 juillet 2023 (JO L 169, p. 35) a fixé cette date au 20 janvier 2027. Des dispositions particulières s'appliquaient déjà à des dates antérieures, par exemple les articles 26 à 42 sur les organismes notifiés depuis le 20 janvier 2024, mais les obligations du fabricant s'appliquent au 20 janvier 2027.",
   },
   {
     q: "Ma machine est construite en 2026 et livrée en 2027 : quel texte s'applique ?",
-    a: "Le texte de la date de mise sur le marché, c'est-à-dire de la première mise à disposition sur le marché de l'Union (article 3, point 12). À la lecture des définitions, une machine encore chez son fabricant au 14 janvier 2027 n'a pas été mise à disposition et relève du règlement lorsqu'elle sera livrée. C'est notre lecture du texte : le guide d'application de la Commission n'a pas été lu, et la prudence veut qu'on l'écrive dans le devis avec la date de livraison prévue.",
+    a: "Le texte de la date de mise sur le marché, c'est-à-dire de la première mise à disposition sur le marché de l'Union (article 3, point 12). À la lecture des définitions, une machine encore chez son fabricant au 20 janvier 2027 n'a pas été mise à disposition et relève du règlement lorsqu'elle sera livrée. C'est notre lecture du texte : le guide d'application de la Commission n'a pas été lu, et la prudence veut qu'on l'écrive dans le devis avec la date de livraison prévue.",
   },
   {
-    q: "Une machine mise sur le marché avant le 14 janvier 2027 doit-elle être mise en conformité au nouveau texte ?",
-    a: "L'article 52, paragraphe 1, dit que les États membres n'empêchent pas la mise à disposition des produits mis sur le marché conformément à la directive 2006/42/CE avant le 14 janvier 2027. La machine déjà vendue n'a donc pas à être refaite. Nous n'avons pas étudié en détail le sort des obligations après vente, des modifications ou de la revente d'occasion : voir « Non lus ».",
+    q: "Une machine mise sur le marché avant le 20 janvier 2027 doit-elle être mise en conformité au nouveau texte ?",
+    a: "L'article 52, paragraphe 1, dit que les États membres n'empêchent pas la mise à disposition des produits mis sur le marché conformément à la directive 2006/42/CE avant le 20 janvier 2027. La machine déjà vendue n'a donc pas à être refaite. Nous n'avons pas étudié en détail le sort des obligations après vente, des modifications ou de la revente d'occasion : voir « Non lus ».",
   },
   {
     q: "Qui est le fabricant quand je fais fabriquer sous ma marque ?",

@@ -47,7 +47,7 @@ const DAY_PATHS = [BLOG_PATH, TOOL_PATH];
 const TOOL_TITLE =
   "Vérificateur du régime applicable à une machine vendue : directive 2006/42/CE ou règlement (UE) 2023/1230, date de première livraison et documents à fournir";
 const TOOL_TEXT =
-  "Date de première livraison, rôle et report : texte applicable, franchissement du 14 janvier 2027, surcoût de dossier, documents et clause du devis.";
+  "Date de première livraison, rôle et report : texte applicable, franchissement du 20 janvier 2027, surcoût de dossier, documents et clause du devis.";
 const HUB_120 = "Cent vingt outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_119 = "Cent dix-neuf outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
@@ -232,7 +232,10 @@ function assertBlog(slug: string, needles: string[]) {
 assertBlog(BLOG_SLUG, [
   "2023/1230",
   "2006/42/CE",
-  "14 janvier 2027",
+  "20 janvier 2027",
+  "rectificatif du 4 juillet 2023",
+  "16 jours",
+  "sept jours avant",
   "L4311-5",
   "21/05027",
   "96 000 € HT",
@@ -293,7 +296,7 @@ const componentSrc = readFileSync(
   "utf8",
 );
 assert.ok(pageSrc.includes(TOOL_TITLE));
-assert.ok(pageSrc.includes("Le règlement (UE) 2023/1230 sur les machines s'applique à partir du 14 janvier 2027"));
+assert.ok(pageSrc.includes("Le règlement (UE) 2023/1230 sur les machines s'applique à partir du 20 janvier 2027"));
 assert.ok(pageSrc.includes("pas un conseil juridique"));
 assert.ok(pageSrc.includes("Valeurs par défaut : hypothèses d'exemple, pas un dossier réel."));
 assert.ok(pageSrc.includes("Calcul local · aucune donnée envoyée."));
@@ -344,8 +347,8 @@ for (const label of [
   "Le résultat",
   "Texte applicable à la date de livraison",
   "Jour de la livraison",
-  "Écart avec le 14 janvier 2027",
-  "Report franchit le 14 janvier 2027",
+  "Écart avec le 20 janvier 2027",
+  "Report franchit le 20 janvier 2027",
   "Écart de report",
   "Surcoût de mise en conformité",
   "Part du prix",
@@ -379,11 +382,12 @@ assert.equal(fmtEur(4770), "4\u202f770,00 €");
 assert.equal(fmtPct(4.97), "4,97 %");
 assert.equal(fmtJours(1), "1 jour");
 assert.equal(fmtJours(23), "23 jours");
-assert.equal((toDay("2027-01-14") ?? 0) - (toDay("2027-01-13") ?? 0), 1);
+assert.equal((toDay("2027-01-20") ?? 0) - (toDay("2027-01-19") ?? 0), 1);
 assert.equal(toDay("2028-02-30"), null);
 assert.equal(toDay("2027-02-29"), null);
 assert.equal(toDay(""), null);
-assert.equal(fmtDate(toDay("2027-01-14") ?? 0), "jeudi 14 janvier 2027");
+assert.equal(fmtDate(toDay("2027-01-20") ?? 0), "mercredi 20 janvier 2027");
+assert.equal(fmtDate(toDay("2027-01-19") ?? 0), "mardi 19 janvier 2027");
 assert.equal(fmtDate(toDay("2027-02-01") ?? 0), "lundi 1er février 2027");
 assert.equal(fmtDate(addYears(toDay("2028-02-29") ?? 0, 1)), "mercredi 28 février 2029");
 
@@ -391,7 +395,7 @@ const d = run({});
 assert.equal(d.ok, true);
 assert.equal(d.regime, "reglement");
 assert.equal(d.jourLivraison, "vendredi 5 février 2027");
-assert.equal(d.ecartSeuil, 22);
+assert.equal(d.ecartSeuil, 16);
 assert.equal(d.report, 23);
 assert.equal(d.franchit, true);
 assert.equal(d.iniLabel, "mercredi 13 janvier 2027");
@@ -412,7 +416,7 @@ assert.equal(d.totalFournisseur, 8610);
 assert.equal(d.pctFournisseur, 8.97);
 assert.equal(d.l4311Label, "samedi 5 février 2028");
 assert.equal(d.conservLabel, "jeudi 5 février 2037");
-assert.equal(d.cmdAvantSeuil, 56);
+assert.equal(d.cmdAvantSeuil, 62);
 assert.equal(d.verdict.niveau, "bad");
 assert.equal(C(d, "report").statut, "bad");
 assert.equal(C(d, "role").statut, "ok");
@@ -420,18 +424,20 @@ assert.equal(C(d, "logiciel").statut, "warn");
 assert.equal(C(d, "annexe").statut, "ok");
 assert.match(d.procedure ?? "", /module A \(article 25, paragraphe 4\)/);
 assert.ok((d.message ?? "").includes("mercredi 13 janvier 2027") && (d.message ?? "").includes("vendredi 5 février 2027") && (d.message ?? "").includes("4\u202f770,00 €"));
-assert.ok((d.clause ?? "").includes("14 janvier 2027") && (d.clause ?? "").includes("13 janvier 2027") && (d.clause ?? "").includes("vendredi 5 février 2027"));
-assert.ok((d.recap ?? "").includes("22 jours après") && (d.recap ?? "").includes("23 jours"));
+assert.ok((d.clause ?? "").includes("20 janvier 2027") && (d.clause ?? "").includes("19 janvier 2027") && (d.clause ?? "").includes("vendredi 5 février 2027"));
+assert.ok((d.recap ?? "").includes("16 jours après") && (d.recap ?? "").includes("23 jours"));
 for (const text of [d.verdict.texte, d.clause ?? "", d.message ?? "", d.recap ?? "", d.procedure ?? "", ...d.documents, ...d.controles.map((item) => item.texte)]) {
   assert.equal(BAD.test(text), false, text);
   assertNoDashes(text, text);
 }
 
 assert.equal(run({ dateLivraison: "2027-01-13", dateInitiale: "" }).regime, "directive");
-assert.equal(run({ dateLivraison: "2027-01-14", dateInitiale: "" }).regime, "reglement");
-assert.equal(run({ dateLivraison: "2027-01-14", dateInitiale: "2027-01-13" }).franchit, true);
-assert.equal(run({ dateLivraison: "2027-01-13", dateInitiale: "2027-01-12" }).franchit, false);
-assert.equal(run({ dateLivraison: "2027-03-01", dateInitiale: "2027-01-14" }).franchit, false);
+assert.equal(run({ dateLivraison: "2027-01-19", dateInitiale: "" }).regime, "directive");
+assert.equal(run({ dateLivraison: "2027-01-20", dateInitiale: "" }).regime, "reglement");
+assert.equal(run({ dateLivraison: "2027-01-20", dateInitiale: "2027-01-19" }).franchit, true);
+assert.equal(run({ dateLivraison: "2027-01-19", dateInitiale: "2027-01-13" }).franchit, false);
+assert.equal(run({ dateLivraison: "2027-01-20", dateInitiale: "2027-01-13" }).franchit, true);
+assert.equal(run({ dateLivraison: "2027-03-01", dateInitiale: "2027-01-20" }).franchit, false);
 
 const inv = run({ dateLivraison: "2027-01-13", dateInitiale: "2027-02-05" });
 assert.equal(inv.inverse, true);
@@ -504,7 +510,7 @@ const dirDocs = run({ dateLivraison: "2027-01-05", dateInitiale: "" });
 assert.ok(dirDocs.documents.length >= 1 && /directive 2006\/42\/CE/.test(dirDocs.documents[0] ?? ""));
 assert.equal(C(run({ dateCommande: "2026-11-19" }), "commande").statut, "warn");
 assert.equal(C(run({ dateCommande: "2026-11-19", dateLivraison: "2027-01-05", dateInitiale: "" }), "commande").statut, "ok");
-assert.equal(C(run({ dateCommande: "2027-01-14" }), "commande").statut, "info");
+assert.equal(C(run({ dateCommande: "2027-01-20" }), "commande").statut, "info");
 
 const z = run({ prix: "0", marge: "0" });
 assert.equal(z.pctPrix, null);

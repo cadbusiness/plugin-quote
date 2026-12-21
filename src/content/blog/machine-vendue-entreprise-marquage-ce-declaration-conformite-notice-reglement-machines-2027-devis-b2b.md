@@ -1,13 +1,13 @@
 ---
-title: "Machine ou équipement vendu à une entreprise : marquage CE, déclaration UE de conformité, notice et passage de la directive au règlement machines le 14 janvier 2027, ce que le fournisseur doit écrire dans son devis"
+title: "Machine ou équipement vendu à une entreprise : marquage CE, déclaration UE de conformité, notice et passage de la directive au règlement machines le 20 janvier 2027, ce que le fournisseur doit écrire dans son devis"
 slug: machine-vendue-entreprise-marquage-ce-declaration-conformite-notice-reglement-machines-2027-devis-b2b
-description: "Vous vendez une machine ou un équipement à une entreprise, livraison début 2027. Quel texte s'applique, la directive 2006/42/CE ou le règlement (UE) 2023/1230 applicable le 14 janvier 2027 ? Quelle date compte, qui est le fabricant, quels documents remettre (déclaration UE de conformité, notice), ce que dit l'article L4311-5 du code du travail sur la résolution de la vente, un arrêt de la cour d'appel de Rennes de 2023, un exemple chiffré chez un constructeur de machines spéciales et un canevas de devis."
+description: "Vous vendez une machine ou un équipement à une entreprise, livraison début 2027. Quel texte s'applique, la directive 2006/42/CE ou le règlement (UE) 2023/1230 applicable le 20 janvier 2027 ? Quelle date compte, qui est le fabricant, quels documents remettre (déclaration UE de conformité, notice), ce que dit l'article L4311-5 du code du travail sur la résolution de la vente, un arrêt de la cour d'appel de Rennes de 2023, un exemple chiffré chez un constructeur de machines spéciales et un canevas de devis."
 canonical: /blog/machine-vendue-entreprise-marquage-ce-declaration-conformite-notice-reglement-machines-2027-devis-b2b
 locale: fr-FR
 word_count_target: 6500
 keywords:
   - règlement machines 2023/1230
-  - 14 janvier 2027 directive machines
+  - 20 janvier 2027 directive machines
   - marquage CE machine devis
   - déclaration UE de conformité machine
   - notice d'instructions machine
@@ -19,11 +19,11 @@ date: 2026-12-11
 updated: 2026-12-11
 ---
 
-# Machine ou équipement vendu à une entreprise : marquage CE, déclaration UE de conformité, notice et passage de la directive au règlement machines le 14 janvier 2027, ce que le fournisseur doit écrire dans son devis
+# Machine ou équipement vendu à une entreprise : marquage CE, déclaration UE de conformité, notice et passage de la directive au règlement machines le 20 janvier 2027, ce que le fournisseur doit écrire dans son devis
 
 Un atelier de construction de machines spéciales de 28 personnes, près d'Annecy, a signé le jeudi 19 novembre 2026 la vente d'une cellule de palettisation à une conserverie. Prix : 96 000 € HT. Livraison prévue le mercredi 13 janvier 2027, essais en usine le mercredi 16 décembre 2026. Tout le dossier technique de la machine a été préparé avec les documents habituels de l'atelier : analyse de risques, déclaration CE de conformité, notice. Le devis dit « machine livrée avec marquage CE et déclaration de conformité ». Rien de plus.
 
-Le mardi 8 décembre, le client appelle : les travaux de dalle sont en retard, il demande de reporter la livraison au vendredi 5 février 2027. Le responsable de l'atelier dit oui sans réfléchir, c'est trois semaines. Il n'a pas regardé le calendrier. Le jeudi 14 janvier 2027, la directive 2006/42/CE, sur laquelle tout son dossier est construit, est abrogée, et le règlement (UE) 2023/1230 s'applique. Sa machine, construite en 2026, sera mise sur le marché en 2027. Les documents ne seront plus les bons.
+Le mardi 8 décembre, le client appelle : les travaux de dalle sont en retard, il demande de reporter la livraison au vendredi 5 février 2027. Le responsable de l'atelier dit oui sans réfléchir, c'est trois semaines. Il n'a pas regardé le calendrier. Le mercredi 20 janvier 2027, la directive 2006/42/CE, sur laquelle tout son dossier est construit, est abrogée, et le règlement (UE) 2023/1230 s'applique. Sa machine, construite en 2026, sera mise sur le marché en 2027. Les documents ne seront plus les bons.
 
 Cet article explique comment on s'y retrouve quand on vend une machine, une quasi-machine ou un équipement à une entreprise, en France, autour de cette date. Il répond à des questions simples : quel texte s'applique à ma machine, qui est le fabricant, quels documents je remets avec la machine, que risque-t-on si le marquage CE manque, et surtout ce qu'il faut écrire dans le devis pour que le client et vous sachiez, avant de signer, de quoi on parle. On s'appuie sur le texte intégral du règlement (UE) 2023/1230, sur le code du travail (édition du 6 décembre 2026), sur le code civil et sur un arrêt de la cour d'appel de Rennes du 3 octobre 2023, lus le 11 décembre 2026.
 
@@ -31,16 +31,16 @@ Le premier moment où l'on parle de tout cela, c'est la demande de devis : si vo
 
 ## L'essentiel en dix points
 
-1. Le règlement (UE) 2023/1230 du 14 juin 2023 sur les machines s'applique à partir du 14 janvier 2027 (article 54). La directive 2006/42/CE est abrogée avec effet à la même date (article 51).
+1. Le règlement (UE) 2023/1230 du 14 juin 2023 sur les machines s'applique à partir du 20 janvier 2027 (article 54, date rectifiée par le JO L 169 du 4 juillet 2023). La directive 2006/42/CE est abrogée avec effet à la même date (article 51).
 2. Ce qui compte, c'est la date de mise sur le marché, c'est-à-dire la première mise à disposition de la machine sur le marché de l'Union (article 3, points 11 et 12), pas la date de la commande ni celle de la construction. Une machine construite en 2026 et livrée en février 2027 relève, à la lecture du texte, du règlement.
-3. Les produits mis sur le marché conformément à la directive avant le 14 janvier 2027 peuvent continuer à être mis à disposition : les États membres ne l'empêchent pas (article 52, paragraphe 1).
+3. Les produits mis sur le marché conformément à la directive avant le 20 janvier 2027 peuvent continuer à être mis à disposition : les États membres ne l'empêchent pas (article 52, paragraphe 1).
 4. Le fabricant, c'est celui qui fabrique ou fait concevoir et fabriquer la machine et la vend sous son nom ou sa marque (article 3, point 18). Un distributeur ou un importateur devient fabricant s'il vend sous son propre nom ou s'il modifie la machine (article 17). Quiconque apporte une modification substantielle devient fabricant (article 18).
 5. Avec la machine, le fabricant remet la déclaration UE de conformité (ou une adresse internet ou un code qui y mène) et la notice d'instructions. La notice peut être numérique, avec une version papier gratuite sur demande à l'achat, dans un délai d'un mois (article 10, paragraphes 7 et 8).
 6. Le fabricant garde la documentation technique et la déclaration UE de conformité au moins dix ans après la mise sur le marché, et la notice numérique doit rester accessible en ligne au moins dix ans (article 10).
 7. Une quasi-machine n'a pas le même dossier : déclaration UE d'incorporation et notice d'assemblage (articles 11 et 22), et elle ne doit pas être mise en service avant que la machine finale ait été déclarée conforme (annexe V, partie B).
 8. En France, l'acheteur d'un équipement de travail livré en méconnaissance des règles de conception et de sécurité peut demander la résolution de la vente dans l'année qui suit la livraison, « nonobstant toute clause contraire » (code du travail, article L4311-5). Une clause du devis ne l'écarte donc pas.
 9. La cour d'appel de Rennes (3 octobre 2023, n° 21/05027) a jugé forclose la demande de résolution fondée sur l'absence de marquage CE : le délai d'un an à compter de la livraison est impératif et l'assignation datait de plus de trois ans après la livraison. Le même arrêt a refusé de voir un vice dans une machine dont le devis annonçait le nombre de personnes nécessaires et dont le procès-verbal de réception avait été signé sans réserve.
-10. Le moment pour écrire tout cela, c'est le devis : quel régime, quelle date de mise sur le marché, qui est le fabricant, quels documents, quelle langue, et ce qui se passe si le client déplace la livraison de l'autre côté du 14 janvier.
+10. Le moment pour écrire tout cela, c'est le devis : quel régime, quelle date de mise sur le marché, qui est le fabricant, quels documents, quelle langue, et ce qui se passe si le client déplace la livraison de l'autre côté du 20 janvier.
 
 ## Ce que cet article couvre
 
@@ -56,7 +56,7 @@ On laisse de côté :
 - les produits régis par un texte plus spécifique (l'article 9 du règlement écarte le règlement dans la mesure où une législation plus spécifique couvre les mêmes risques), les équipements électriques de la liste de l'article 2, paragraphe 2, et les autres exclusions de cet article ;
 - la partie « organismes notifiés » en détail et les normes harmonisées : on dit où elles interviennent, on ne les décrit pas.
 
-Ici, la question est pratique : une machine va changer de mains autour du 14 janvier 2027. Quel texte l'accompagne, qui répond de quoi, et qu'écrit-on ?
+Ici, la question est pratique : une machine va changer de mains autour du 20 janvier 2027. Quel texte l'accompagne, qui répond de quoi, et qu'écrit-on ?
 
 ## Le vocabulaire, en une phrase chacun
 
@@ -77,15 +77,15 @@ Ici, la question est pratique : une machine va changer de mains autour du 14 jan
 
 ## Ce que disent les textes, en clair
 
-### Un règlement, pas une directive : la date du 14 janvier 2027
+### Un règlement, pas une directive : la date du 20 janvier 2027
 
-Le règlement (UE) 2023/1230 du Parlement européen et du Conseil du 14 juin 2023 « sur les machines » a été publié au Journal officiel de l'Union le 29 juin 2023 (L 165/1). Son article 54 dit qu'il est applicable à partir du 14 janvier 2027. Son article 51, paragraphe 2, dit que la directive 2006/42/CE est abrogée avec effet au 14 janvier 2027, et que les références à la directive s'entendent comme faites au règlement, selon le tableau de correspondance de l'annexe XII.
+Le règlement (UE) 2023/1230 du Parlement européen et du Conseil du 14 juin 2023 « sur les machines » a été publié au Journal officiel de l'Union le 29 juin 2023 (L 165/1). Son article 54 dit qu'il est applicable à partir du 20 janvier 2027. Son article 51, paragraphe 2, dit que la directive 2006/42/CE est abrogée avec effet au 20 janvier 2027, et que les références à la directive s'entendent comme faites au règlement, selon le tableau de correspondance de l'annexe XII. Le rectificatif du 4 juillet 2023 (JO L 169, p. 35) a fixé cette date d'application au 20 janvier 2027 aux articles 51, 52 et 54.
 
 Un règlement européen s'applique directement dans chaque État membre. Il n'y a pas, comme pour la directive de 2006, de décret français qui le recopie. Dans l'édition du code du travail lue le 11 décembre 2026 (mise à jour au 6 décembre 2026), les articles R4311-4 et suivants, qui définissent les machines, et R4313-1 et suivants, qui parlent du marquage CE et de la procédure de contrôle interne, ne mentionnent pas le règlement 2023/1230. Nous n'avons pas cherché si un texte français de coordination est annoncé : voir la section « Non lus ». Ce qu'on peut dire avec certitude, c'est que le texte européen est applicable à la date indiquée et que le fournisseur qui vend une machine en 2027 doit regarder celui-là.
 
 ### Quelle date compte : la mise sur le marché
 
-L'article 52, paragraphe 1, est la phrase à retenir : les États membres n'empêchent pas la mise à disposition sur le marché des produits « qui ont été mis sur le marché conformément à la directive 2006/42/CE avant le 14 janvier 2027 ». La date pertinente est donc celle de la mise sur le marché, définie comme la première mise à disposition du produit sur le marché de l'Union (article 3, point 12), et non la date de la commande, ni celle du début de fabrication, ni celle de la signature du devis.
+L'article 52, paragraphe 1, est la phrase à retenir : les États membres n'empêchent pas la mise à disposition sur le marché des produits « qui ont été mis sur le marché conformément à la directive 2006/42/CE avant le 20 janvier 2027 ». La date pertinente est donc celle de la mise sur le marché, définie comme la première mise à disposition du produit sur le marché de l'Union (article 3, point 12), et non la date de la commande, ni celle du début de fabrication, ni celle de la signature du devis.
 
 Une lecture simple du texte donne ceci. Le fabricant qui garde la machine dans son atelier ne l'a pas encore mise à disposition : il n'a rien « fourni » à personne. La machine est mise sur le marché lorsqu'elle est fournie une première fois pour être distribuée ou utilisée, par exemple en la livrant au client. Une machine construite en 2026, essayée en 2026, mais livrée le 5 février 2027 est donc, à la lecture des définitions, mise sur le marché en 2027, sous le règlement. C'est notre lecture des articles 3 et 52 : nous n'avons pas lu le guide d'application de la Commission européenne sur la question, ni de décision de justice qui l'applique (voir « Non lus »). Dans un devis, la prudence consiste à ne pas trancher à la place du texte : on écrit la date de première livraison prévue et le régime qu'on en déduit, et on dit ce qui se passe si la date change.
 
@@ -186,7 +186,7 @@ Machine, quasi-machine, ensemble de machines, équipement d'occasion, ou prestat
 
 ### 3. Le régime applicable et la date de référence
 
-« La machine sera mise sur le marché lors de sa première livraison au client, prévue le [date]. À cette date, le texte applicable est [la directive 2006/42/CE / le règlement (UE) 2023/1230]. » Et la phrase qui évite les mauvaises surprises : « Si la livraison a lieu à partir du 14 janvier 2027, quelle qu'en soit la cause, le dossier de conformité est établi selon le règlement (UE) 2023/1230. » Puis on dit qui supporte le surcoût, selon la cause. C'est la partie sur laquelle l'exemple chiffré revient plus bas.
+« La machine sera mise sur le marché lors de sa première livraison au client, prévue le [date]. À cette date, le texte applicable est [la directive 2006/42/CE / le règlement (UE) 2023/1230]. » Et la phrase qui évite les mauvaises surprises : « Si la livraison a lieu à partir du 20 janvier 2027, quelle qu'en soit la cause, le dossier de conformité est établi selon le règlement (UE) 2023/1230. » Puis on dit qui supporte le surcoût, selon la cause. C'est la partie sur laquelle l'exemple chiffré revient plus bas.
 
 ### 4. Les documents remis, par numéro et par langue
 
@@ -226,14 +226,14 @@ Dans le devis : « Date de livraison : jour de la remise de la machine au client
 
 Écarter L4311-5. Écarter l'obligation de remettre les documents. Faire dire au client qu'il a vu un document qui n'existe pas. Une clause de limitation de responsabilité (voir l'article sur la [limitation de responsabilité](https://www.quotebuilder.co/blog/clause-limitation-responsabilite-devis-b2b)) joue sur les dommages et intérêts, pas sur l'obligation de livrer une machine conforme.
 
-## L'exemple chiffré : une cellule de palettisation livrée de chaque côté du 14 janvier
+## L'exemple chiffré : une cellule de palettisation livrée de chaque côté du 20 janvier
 
 Ces chiffres sont des hypothèses d'exemple, pas des données de marché. L'atelier est le constructeur d'Annecy de l'introduction.
 
 ### La commande
 
 - Prix de la cellule : 96 000 € HT. Marge visée sur le contrat : 18 %, soit 17 280 € HT.
-- Devis du lundi 2 novembre 2026, commande signée le jeudi 19 novembre 2026. Essais en usine le mercredi 16 décembre 2026. Livraison prévue le mercredi 13 janvier 2027, la veille de l'application du règlement.
+- Devis du lundi 2 novembre 2026, commande signée le jeudi 19 novembre 2026. Essais en usine le mercredi 16 décembre 2026. Livraison prévue le mercredi 13 janvier 2027, sept jours avant l'application du règlement.
 - Paiement : 30 % à la commande, soit 28 800 €, 50 % à la livraison, soit 48 000 €, 20 % à la réception sans réserve, soit 19 200 €. Total : 96 000 € HT.
 - La cellule n'est dans aucune des catégories de l'annexe I : contrôle interne de la production (module A, article 25 paragraphe 4).
 
@@ -241,13 +241,13 @@ Le devis d'origine dit « livrée avec marquage CE et déclaration de conformit�
 
 ### Le report
 
-Le mardi 8 décembre 2026, le client demande de reporter la livraison au vendredi 5 février 2027. L'écart avec la date d'origine est de 23 jours. Le 5 février est postérieur de 22 jours au 14 janvier 2027. La machine, mise sur le marché le 5 février, le sera sous le règlement. L'atelier doit donc reprendre son dossier :
+Le mardi 8 décembre 2026, le client demande de reporter la livraison au vendredi 5 février 2027. L'écart avec la date d'origine est de 23 jours. Le 5 février est postérieur de 16 jours au 20 janvier 2027. La machine, mise sur le marché le 5 février, le sera sous le règlement. L'atelier doit donc reprendre son dossier :
 
 - documentation technique, analyse de risques, déclaration et notice remises à plat selon le règlement : 38 heures à 85 € l'heure, soit 3 230 € ;
 - revue du logiciel et des accès à distance au regard du point 1.1.9 de l'annexe III (identification des logiciels, preuve d'intervention, protection contre la corruption) : 14 heures à 110 € l'heure, soit 1 540 € ;
 - total : 3 230 + 1 540 = 4 770 € HT, soit 4,97 % du prix et 27,60 % de la marge de 17 280 €.
 
-Sans clause, le sujet se règle au téléphone. Avec une clause, il y a une phrase : « Si la livraison est reportée à la demande du client à une date postérieure au 13 janvier 2027, le surcoût de mise en conformité au texte applicable à cette date est facturé en supplément, sur justificatif d'heures. » Cette clause n'existait pas dans le devis d'origine, donc l'atelier propose un avenant : 4 770 € HT, payable à la signature de l'avenant. Le total du contrat devient 96 000 + 4 770 = 100 770 € HT. On peut le dire au client en trois lignes, avec les deux options.
+Sans clause, le sujet se règle au téléphone. Avec une clause, il y a une phrase : « Si la livraison est reportée à la demande du client à une date postérieure au 19 janvier 2027, le surcoût de mise en conformité au texte applicable à cette date est facturé en supplément, sur justificatif d'heures. » Cette clause n'existait pas dans le devis d'origine, donc l'atelier propose un avenant : 4 770 € HT, payable à la signature de l'avenant. Le total du contrat devient 96 000 + 4 770 = 100 770 € HT. On peut le dire au client en trois lignes, avec les deux options.
 
 ### Les deux options
 
@@ -260,7 +260,7 @@ Le client peut aussi refuser l'avenant. Le devis, à ce moment, doit dire ce qui
 
 ### Qui paie quand le report vient de l'atelier
 
-Variante (mêmes hypothèses d'exemple) : c'est l'atelier qui prend du retard, de 23 jours, du 13 janvier au 5 février, à cause d'un composant livré tard. Le devis prévoit des pénalités de retard de 1 % du prix HT par semaine entamée, plafonnées à 10 %. 23 jours font 4 semaines entamées (3,29 semaines, arrondies à 4), soit 4 % du prix : 4 × 960 = 3 840 €. S'y ajoute le surcoût de dossier de 4 770 € qui reste à la charge de l'atelier, puisque le retard vient de lui : 3 840 + 4 770 = 8 610 € HT, soit 8,97 % du prix. L'atelier aurait mieux fait de prévenir le client dès novembre, de lui proposer une livraison avant le 14 janvier avec une phase d'essais avancée, et de mettre dans le devis une clause sur les retards de composants.
+Variante (mêmes hypothèses d'exemple) : c'est l'atelier qui prend du retard, de 23 jours, du 13 janvier au 5 février, à cause d'un composant livré tard. Le devis prévoit des pénalités de retard de 1 % du prix HT par semaine entamée, plafonnées à 10 %. 23 jours font 4 semaines entamées (3,29 semaines, arrondies à 4), soit 4 % du prix : 4 × 960 = 3 840 €. S'y ajoute le surcoût de dossier de 4 770 € qui reste à la charge de l'atelier, puisque le retard vient de lui : 3 840 + 4 770 = 8 610 € HT, soit 8,97 % du prix. L'atelier aurait mieux fait de prévenir le client dès novembre, de lui proposer une livraison avant le 20 janvier avec une phase d'essais avancée, et de mettre dans le devis une clause sur les retards de composants.
 
 Pour retrouver ces chiffres avec vos propres données, l'outil [vérificateur du régime applicable à une machine](https://www.quotebuilder.co/outils/verificateur-regime-machine-directive-reglement-2027) fait le calcul de la date, des jours restants et des documents.
 
@@ -288,7 +288,7 @@ Une machine d'occasion vendue entre entreprises est un équipement d'occasion au
 
 1. Écrire « marquage CE et déclaration de conformité » sans écrire de quel texte ni à quelle date.
 2. Confondre la date de construction et la date de mise sur le marché. La machine construite en 2026 et livrée en 2027 n'est pas « de 2026 » pour le régime.
-3. Accepter le report d'une livraison de trois semaines sans regarder si le report franchit le 14 janvier 2027.
+3. Accepter le report d'une livraison de trois semaines sans regarder si le report franchit le 20 janvier 2027.
 4. Laisser dire à un sous-traitant qu'il est « fabricant » sans savoir qui établit le dossier technique.
 5. Promettre une notice « en anglais, la française suivra » : la langue de la notice est déterminée par l'État membre de destination.
 6. Hébergement de la notice numérique ou de la déclaration sur une adresse qui ne durera pas dix ans.
@@ -306,10 +306,10 @@ QuoteBuilder sert à recevoir et qualifier des demandes de devis B2B, par un fun
 **Ce qu'il fait.**
 
 - Il n'existe pas de template « machines spéciales ». Le plus simple est de partir du « Questionnaire générique », dans la famille « Sur mesure », ou du template « Aménagement industriel » (étape « Le site » avec le type de site, par exemple entrepôt, atelier de production, et une question « Contraintes »), et d'ajouter vos propres questions.
-- Vous pouvez ajouter une question de type Liste « Quel est l'objet de la demande ? » (Machine neuve, Machine d'occasion, Quasi-machine à intégrer, Modification d'une machine existante, Je ne sais pas encore), une question Liste « Où la machine sera-t-elle utilisée ? » (France, Autre pays de l'Union, Hors de l'Union), et une question Texte « Date de livraison ou de mise en service souhaitée, et ce qui la contraint ». Ces réponses vous disent, avant de chiffrer, quel régime regarder et si la date approche du 14 janvier 2027.
+- Vous pouvez ajouter une question de type Liste « Quel est l'objet de la demande ? » (Machine neuve, Machine d'occasion, Quasi-machine à intégrer, Modification d'une machine existante, Je ne sais pas encore), une question Liste « Où la machine sera-t-elle utilisée ? » (France, Autre pays de l'Union, Hors de l'Union), et une question Texte « Date de livraison ou de mise en service souhaitée, et ce qui la contraint ». Ces réponses vous disent, avant de chiffrer, quel régime regarder et si la date approche du 20 janvier 2027.
 - Côté prospect, la zone « Plan (PDF ou image) » de l'étape Personnalisation accepte un fichier PDF, JPEG, PNG ou WebP jusqu'à 10 Mo : le client peut y déposer le plan d'implantation ou le plan d'une machine existante à modifier. Le prospect peut aussi compléter sa demande plus tard depuis son [espace prospect](https://www.quotebuilder.co/fonctionnalites/espace-prospect), avec le bouton « Compléter la demande ».
 - Le score Hot, Warm ou Cold est calculé automatiquement selon une formule fixe. Il ne lit pas vos questions ajoutées : une demande de machine d'occasion destinée à l'export n'est pas notée différemment.
-- Les [notes internes](https://www.quotebuilder.co/blog/notes-internes-dossier-devis-equipe-b2b) gardent le contexte : « fabricant : nous ; régime : règlement si livraison à partir du 14 janvier 2027 ; organisme notifié : non ; documents : DUE et notice FR ». Ce sont des textes simples ajoutés par un membre de l'équipe, qu'on ne modifie pas après coup.
+- Les [notes internes](https://www.quotebuilder.co/blog/notes-internes-dossier-devis-equipe-b2b) gardent le contexte : « fabricant : nous ; régime : règlement si livraison à partir du 20 janvier 2027 ; organisme notifié : non ; documents : DUE et notice FR ». Ce sont des textes simples ajoutés par un membre de l'équipe, qu'on ne modifie pas après coup.
 - Les [statuts du dossier](https://www.quotebuilder.co/blog/statuts-pipeline-devis-b2b) sont fixes : Commencée, Nouveau, Contacté, En cours, Gagné, Perdu, En attente. « En attente » convient quand le client fixe sa date de livraison, « Gagné » quand l'offre est acceptée.
 - Les relances automatiques vous évitent d'oublier un client qui n'a pas répondu à l'offre.
 - Le catalogue garde vos références de machines avec une fourchette de prix indicative.
@@ -317,7 +317,7 @@ QuoteBuilder sert à recevoir et qualifier des demandes de devis B2B, par un fun
 **Ce qu'il ne fait pas.**
 
 - Il ne dit pas quel texte s'applique, ne vérifie ni un marquage CE, ni une déclaration, ni une notice, et ne classe pas une machine dans l'annexe I.
-- Il n'a pas de champ « régime applicable », « date de mise sur le marché », « fabricant » ou « organisme notifié » sur un dossier, ni de rappel daté à l'approche du 14 janvier 2027.
+- Il n'a pas de champ « régime applicable », « date de mise sur le marché », « fabricant » ou « organisme notifié » sur un dossier, ni de rappel daté à l'approche du 20 janvier 2027.
 - Il n'y a ni versions de devis, ni acceptation, ni signature en ligne : le devis avec ses clauses et l'avenant se signent en dehors de QuoteBuilder.
 - Le PDF récapitulatif ne porte aucune clause : son pied indique « Document indicatif, non contractuel. ». Il ne remplace pas votre devis et vous ne pouvez pas y taper la clause sur le régime applicable.
 - Il n'y a ni facture ni calcul de TVA : l'avenant et la facturation se font dans votre outil de facturation.
@@ -344,7 +344,7 @@ Avant d'envoyer un devis pour une machine, une quasi-machine ou un équipement :
 1. Qu'est-ce qu'on vend : machine, quasi-machine, ensemble, équipement d'occasion, modification d'une machine existante ?
 2. Qui est le fabricant au sens du règlement, et qui signe la déclaration ?
 3. Quelle est la date prévue de la première livraison au client, et le jour de la semaine ?
-4. Cette date est-elle avant ou à partir du 14 janvier 2027 ? Quel texte en découle ?
+4. Cette date est-elle avant ou à partir du 20 janvier 2027 ? Quel texte en découle ?
 5. Que se passe-t-il si le client déplace la livraison de l'autre côté de cette date ? Qui paie ?
 6. La machine est-elle dans l'annexe I, partie A ou B ? Faut-il un organisme notifié, et avec quel délai ?
 7. Qui paie le marquage, la documentation et la déclaration : c'est compris dans le prix ?
@@ -360,15 +360,15 @@ Avant d'envoyer un devis pour une machine, une quasi-machine ou un équipement :
 
 ### À partir de quand le règlement machines s'applique-t-il ?
 
-À partir du 14 janvier 2027 (règlement (UE) 2023/1230, article 54). La directive 2006/42/CE est abrogée avec effet à la même date (article 51, paragraphe 2). Des dispositions particulières s'appliquaient déjà à des dates antérieures, par exemple les articles 26 à 42 sur les organismes notifiés depuis le 14 janvier 2024, mais les obligations du fabricant s'appliquent au 14 janvier 2027.
+À partir du 20 janvier 2027 (règlement (UE) 2023/1230, article 54). La directive 2006/42/CE est abrogée avec effet à la même date (article 51, paragraphe 2). Le rectificatif du 4 juillet 2023 (JO L 169, p. 35) a fixé cette date au 20 janvier 2027. Des dispositions particulières s'appliquaient déjà à des dates antérieures, par exemple les articles 26 à 42 sur les organismes notifiés depuis le 20 janvier 2024, mais les obligations du fabricant s'appliquent au 20 janvier 2027.
 
 ### Ma machine est construite en 2026 et livrée en 2027 : quel texte s'applique ?
 
-Le texte de la date de mise sur le marché, c'est-à-dire de la première mise à disposition sur le marché de l'Union (article 3, point 12). À la lecture des définitions, une machine encore chez son fabricant au 14 janvier 2027 n'a pas été mise à disposition et relève du règlement lorsqu'elle sera livrée. C'est notre lecture du texte : le guide d'application de la Commission n'a pas été lu, et la prudence veut qu'on l'écrive dans le devis avec la date de livraison prévue.
+Le texte de la date de mise sur le marché, c'est-à-dire de la première mise à disposition sur le marché de l'Union (article 3, point 12). À la lecture des définitions, une machine encore chez son fabricant au 20 janvier 2027 n'a pas été mise à disposition et relève du règlement lorsqu'elle sera livrée. C'est notre lecture du texte : le guide d'application de la Commission n'a pas été lu, et la prudence veut qu'on l'écrive dans le devis avec la date de livraison prévue.
 
-### Une machine mise sur le marché avant le 14 janvier 2027 doit-elle être mise en conformité au nouveau texte ?
+### Une machine mise sur le marché avant le 20 janvier 2027 doit-elle être mise en conformité au nouveau texte ?
 
-L'article 52, paragraphe 1, dit que les États membres n'empêchent pas la mise à disposition des produits mis sur le marché conformément à la directive 2006/42/CE avant le 14 janvier 2027. La machine déjà vendue n'a donc pas à être refaite. Nous n'avons pas étudié en détail le sort des obligations après vente, des modifications ou de la revente d'occasion : voir « Non lus ».
+L'article 52, paragraphe 1, dit que les États membres n'empêchent pas la mise à disposition des produits mis sur le marché conformément à la directive 2006/42/CE avant le 20 janvier 2027. La machine déjà vendue n'a donc pas à être refaite. Nous n'avons pas étudié en détail le sort des obligations après vente, des modifications ou de la revente d'occasion : voir « Non lus ».
 
 ### Qui est le fabricant quand je fais fabriquer sous ma marque ?
 
@@ -403,6 +403,7 @@ Non. QuoteBuilder recueille la demande, pose vos questions (objet de la demande,
 Textes lus le 11 décembre 2026 :
 
 - Règlement (UE) 2023/1230 du Parlement européen et du Conseil du 14 juin 2023 sur les machines, JO L 165 du 29.6.2023, texte intégral en français (EUR-Lex, CELEX 32023R1230) : articles 2, 3, 4, 5, 6, 8 à 15, 17, 18, 21, 22, 24, 25, 51, 52, 54 ; annexe I (parties A et B), annexe III (points 1.1.9 et 1.7.4), annexe V (parties A et B). https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32023R1230
+- Rectificatif au règlement (UE) 2023/1230, JO L 169 du 4.7.2023, p. 35 : les dates des articles 51, paragraphe 2, 52, paragraphe 1, et 54 sont le 20 janvier 2027. https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32023R1230R(01)
 - Code du travail, articles L4311-1 à L4311-7, R4311-1 à R4311-4-4, R4313-3, R4313-17, R4313-20 et R4321-1, édition codes.droit.org (dernière modification indiquée : 2026-12-06). https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050
 - Code civil, articles 1103, 1104, 1112-1, 1217 et 1231-1, édition codes.droit.org (dernière modification indiquée : 2026-07-29). https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721
 - Cour d'appel de Rennes, 3e chambre commerciale, 3 octobre 2023, arrêt n° 416, n° RG 21/05027, texte intégral (repris par query-juriste ; la page LibreJustice a répondu 403). https://decisions.query-juriste.com/decisions/cour-d-appel-03-octobre-2023-21-05027-21-05027.html

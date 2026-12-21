@@ -3,7 +3,7 @@
 
 
   var SLUG = "verificateur-regime-machine-directive-reglement-2027";
-  var SEUIL = { y: 2027, m: 1, d: 14 };
+  var SEUIL = { y: 2027, m: 1, d: 20 };
   var LABEL_SETS = {
     objet: { machine: "Machine neuve", ensemble: "Ensemble de machines vendu comme un tout", quasi: "Quasi-machine à incorporer", occasion: "Machine d'occasion", modif: "Modification d'une machine existante" },
     role: { fabricant: "Fabricant", donneur: "Donneur d'ordre qui fait fabriquer et vend sous sa marque", importateur: "Importateur (produit hors de l'Union)", distributeur: "Distributeur (revente sous la marque du fabricant)", distributeur_marque: "Distributeur qui vend sous son propre nom", modificateur: "Prestataire qui modifie la machine d'un client" },
@@ -39,7 +39,7 @@
   function fromDay(n) { var t = new Date(n * 86400000); return { y: t.getUTCFullYear(), m: t.getUTCMonth() + 1, d: t.getUTCDate(), w: t.getUTCDay() }; }
   function fmtDate(n) { var x = fromDay(n); return JOURS[x.w] + " " + (x.d === 1 ? "1er" : x.d) + " " + MOIS_NOMS[x.m - 1] + " " + x.y; }
   function addYears(n, k) { var x = fromDay(n); var y = x.y + k; var d = Math.min(x.d, dim(y, x.m)); return Math.round(Date.UTC(y, x.m - 1, d) / 86400000); }
-  var SEUIL_DAY = toDay("2027-01-14");
+  var SEUIL_DAY = toDay("2027-01-20");
   function fmtInt(n) { var s = String(Math.abs(Math.round(n))); var o = ""; for (var i = 0; i < s.length; i++) { if (i > 0 && (s.length - i) % 3 === 0) o += "\u202f"; o += s[i]; } return (n < 0 ? "moins " : "") + o; }
   function fmtEur(n) { var v = round2(n); var neg = v < 0; v = Math.abs(v); var ip = Math.floor(v + 1e-9); var c = Math.round((v - ip) * 100); var out = fmtInt(ip) + "," + (c < 10 ? "0" : "") + c + " €"; return neg ? "moins " + out : out; }
   function fmtPct(n) { var v = round2(n); var s = String(Math.abs(v).toFixed(2)).replace(".", ","); return (v < 0 ? "moins " : "") + s + " %"; }
@@ -70,7 +70,7 @@
     if (!r.ok) { r.verdict = { niveau: "bad", texte: "Saisissez une date de livraison valide (aaaa-mm-jj)." }; return r; }
     var regime = liv >= SEUIL_DAY ? "reglement" : "directive";
     r.regime = regime;
-    r.regimeLabel = regime === "reglement" ? "Règlement (UE) 2023/1230" : "Directive 2006/42/CE (mise sur le marché avant le 14 janvier 2027)";
+    r.regimeLabel = regime === "reglement" ? "Règlement (UE) 2023/1230" : "Directive 2006/42/CE (mise sur le marché avant le 20 janvier 2027)";
     r.jourLivraison = fmtDate(liv);
     r.ecartSeuil = liv - SEUIL_DAY;
     var franchit = ini !== null && ini < SEUIL_DAY && liv >= SEUIL_DAY;
@@ -112,7 +112,7 @@
     // documents
     var docs = r.documents;
     if (regime === "directive") {
-      docs.push("Mise sur le marché avant le 14 janvier 2027 : les documents sont ceux de la directive 2006/42/CE et de ses textes français, que cet outil ne détaille pas. Écrivez-les dans le devis avec la date de livraison.");
+      docs.push("Mise sur le marché avant le 20 janvier 2027 : les documents sont ceux de la directive 2006/42/CE et de ses textes français, que cet outil ne détaille pas. Écrivez-les dans le devis avec la date de livraison.");
     } else if (o.objet === "quasi") {
       docs.push("Déclaration UE d'incorporation, modèle de l'annexe V partie B, en français.");
       docs.push("Notice d'assemblage de l'annexe XI.");
@@ -129,11 +129,11 @@
     // contrôles
     var C = r.controles;
     function add(id, label, statut, texte) { C.push({ id: id, label: label, statut: statut, texte: texte }); }
-    add("regime", "Texte applicable", "info", regime === "reglement" ? "Livraison le " + r.jourLivraison + " : à partir du 14 janvier 2027, le règlement (UE) 2023/1230 s'applique (article 54) et la directive est abrogée (article 51)." : "Livraison le " + r.jourLivraison + " : avant le 14 janvier 2027, la mise sur le marché relève de la directive 2006/42/CE (article 52, paragraphe 1).");
+    add("regime", "Texte applicable", "info", regime === "reglement" ? "Livraison le " + r.jourLivraison + " : à partir du 20 janvier 2027, le règlement (UE) 2023/1230 s'applique (article 54) et la directive est abrogée (article 51)." : "Livraison le " + r.jourLivraison + " : avant le 20 janvier 2027, la mise sur le marché relève de la directive 2006/42/CE (article 52, paragraphe 1).");
     if (ini === null) add("report", "Report de livraison", "info", "Pas de date d'origine saisie : le calcul ne vérifie pas de report.");
-    else if (franchit) add("report", "Report de livraison", "bad", "Le report de " + fmtJours(r.report) + " franchit le 14 janvier 2027 : la machine passe de la directive au règlement. Prévoyez un avenant et chiffrez le dossier.");
-    else if (inverse) add("report", "Report de livraison", "warn", "La livraison est avancée avant le 14 janvier 2027 : la directive s'applique à la nouvelle date. Vérifiez que le dossier est prêt à temps.");
-    else add("report", "Report de livraison", "ok", r.report === 0 ? "Pas de changement de date." : "Le changement de date ne franchit pas le 14 janvier 2027.");
+    else if (franchit) add("report", "Report de livraison", "bad", "Le report de " + fmtJours(r.report) + " franchit le 20 janvier 2027 : la machine passe de la directive au règlement. Prévoyez un avenant et chiffrez le dossier.");
+    else if (inverse) add("report", "Report de livraison", "warn", "La livraison est avancée avant le 20 janvier 2027 : la directive s'applique à la nouvelle date. Vérifiez que le dossier est prêt à temps.");
+    else add("report", "Report de livraison", "ok", r.report === 0 ? "Pas de changement de date." : "Le changement de date ne franchit pas le 20 janvier 2027.");
     var roleTxt = {
       fabricant: ["ok", "Vous êtes fabricant : documentation technique, procédure d'évaluation, déclaration et marquage vous reviennent (article 10)."],
       donneur: ["warn", "Vous faites fabriquer et vendez sous votre marque : vous êtes fabricant (article 3, point 18). Écrivez qui prépare le dossier chez le sous-traitant."],
@@ -151,11 +151,11 @@
     else if (o.annexe === "B") add("annexe", "Annexe I", "warn", "Partie B : vérifiez que les normes harmonisées couvrent toutes les exigences, sinon un organisme notifié intervient.");
     else add("annexe", "Annexe I", "ok", "Hors annexe I : contrôle interne de la production suffit.");
     add("l4311", "Résolution de la vente (L4311-5)", "info", "L'acheteur peut demander la résolution dans l'année à compter de la livraison, nonobstant toute clause contraire : jusqu'au " + r.l4311Label + " à partir de cette livraison.");
-    if (cmd !== null) add("commande", "Commande avant le 14 janvier 2027", cmd < SEUIL_DAY ? (regime === "reglement" ? "warn" : "ok") : "info", cmd < SEUIL_DAY ? (regime === "reglement" ? "Commandée " + fmtJours(r.cmdAvantSeuil) + " avant le 14 janvier 2027, mais livrée après : c'est la date de mise sur le marché qui compte, pas la commande." : "Commandée et livrée avant le 14 janvier 2027.") : "Commandée à partir du 14 janvier 2027.");
+    if (cmd !== null) add("commande", "Commande avant le 20 janvier 2027", cmd < SEUIL_DAY ? (regime === "reglement" ? "warn" : "ok") : "info", cmd < SEUIL_DAY ? (regime === "reglement" ? "Commandée " + fmtJours(r.cmdAvantSeuil) + " avant le 20 janvier 2027, mais livrée après : c'est la date de mise sur le marché qui compte, pas la commande." : "Commandée et livrée avant le 20 janvier 2027.") : "Commandée à partir du 20 janvier 2027.");
     // verdict
-    if (franchit) r.verdict = { niveau: "bad", texte: "Le report franchit le 14 janvier 2027 : règlement applicable. Surcoût de dossier : " + fmtEur(r.surcout) + " (" + fmtPct(r.pctPrix === null ? 0 : r.pctPrix) + " du prix)." };
-    else if (regime === "reglement") r.verdict = { niveau: "warn", texte: "Livraison à partir du 14 janvier 2027 : règlement applicable. Dossier, déclaration et notice à établir selon ce texte." };
-    else r.verdict = { niveau: "ok", texte: "Livraison avant le 14 janvier 2027 : directive applicable à la mise sur le marché. Gardez la date de livraison dans le procès-verbal." };
+    if (franchit) r.verdict = { niveau: "bad", texte: "Le report franchit le 20 janvier 2027 : règlement applicable. Surcoût de dossier : " + fmtEur(r.surcout) + " (" + fmtPct(r.pctPrix === null ? 0 : r.pctPrix) + " du prix)." };
+    else if (regime === "reglement") r.verdict = { niveau: "warn", texte: "Livraison à partir du 20 janvier 2027 : règlement applicable. Dossier, déclaration et notice à établir selon ce texte." };
+    else r.verdict = { niveau: "ok", texte: "Livraison avant le 20 janvier 2027 : directive applicable à la mise sur le marché. Gardez la date de livraison dans le procès-verbal." };
     r.clause = buildClause(r, o);
     r.message = buildMessage(r, o);
     r.recap = buildRecap(r, o);
@@ -166,22 +166,22 @@
     var l = [];
     l.push("Objet : " + LABEL_SETS.objet[o.objet].toLowerCase() + ". Fabricant au sens du règlement (UE) 2023/1230 : [raison sociale et adresse].");
     l.push("Date de première livraison prévue : " + r.jourLivraison + ". À cette date, le texte applicable est " + (r.regime === "reglement" ? "le règlement (UE) 2023/1230." : "la directive 2006/42/CE."));
-    l.push("Si la livraison a lieu à partir du 14 janvier 2027, quelle qu'en soit la cause, le dossier de conformité est établi selon le règlement (UE) 2023/1230.");
-    l.push("Si la livraison est reportée à la demande du client à une date postérieure au 13 janvier 2027, le surcoût de mise en conformité est facturé en supplément, sur justificatif d'heures.");
+    l.push("Si la livraison a lieu à partir du 20 janvier 2027, quelle qu'en soit la cause, le dossier de conformité est établi selon le règlement (UE) 2023/1230.");
+    l.push("Si la livraison est reportée à la demande du client à une date postérieure au 19 janvier 2027, le surcoût de mise en conformité est facturé en supplément, sur justificatif d'heures.");
     l.push("Documents remis à la livraison : " + (o.objet === "quasi" ? "déclaration UE d'incorporation et notice d'assemblage" : "déclaration UE de conformité et notice d'instructions") + " en français" + (o.notice === "numerique" && o.objet !== "quasi" ? " (notice numérique, version papier gratuite sur demande à l'achat, délai d'un mois)" : "") + ". La documentation technique est conservée au moins dix ans et tenue à la disposition des autorités.");
     l.push("Toute modification de la machine, de ses protections ou de son logiciel de sécurité par le client ou par un tiers relève de la responsabilité de celui qui la réalise.");
     l.push("La date de livraison est constatée au procès-verbal de réception.");
     return l.join("\n");
   }
   function buildMessage(r, o) {
-    if (r.franchit) return "Bonjour,\nVous demandez de reporter la livraison du " + r.iniLabel + " au " + r.jourLivraison + ". La nouvelle date tombe à partir du 14 janvier 2027 : le règlement (UE) 2023/1230 s'applique alors à la machine, à la place de la directive 2006/42/CE. Nous devons reprendre le dossier technique, la déclaration et la notice, pour " + fmtEur(r.surcout) + " HT (" + fmtEur(r.cout1) + " pour le dossier et " + fmtEur(r.cout2) + " pour la revue du logiciel). Deux options : tenir le " + r.iniLabel + " pour un surcoût de " + fmtEur(o.coutAvance) + " HT, ou livrer le " + r.jourLivraison + " avec un avenant de " + fmtEur(r.surcout) + " HT. Dites-nous votre choix.\nCordialement";
+    if (r.franchit) return "Bonjour,\nVous demandez de reporter la livraison du " + r.iniLabel + " au " + r.jourLivraison + ". La nouvelle date tombe à partir du 20 janvier 2027 : le règlement (UE) 2023/1230 s'applique alors à la machine, à la place de la directive 2006/42/CE. Nous devons reprendre le dossier technique, la déclaration et la notice, pour " + fmtEur(r.surcout) + " HT (" + fmtEur(r.cout1) + " pour le dossier et " + fmtEur(r.cout2) + " pour la revue du logiciel). Deux options : tenir le " + r.iniLabel + " pour un surcoût de " + fmtEur(o.coutAvance) + " HT, ou livrer le " + r.jourLivraison + " avec un avenant de " + fmtEur(r.surcout) + " HT. Dites-nous votre choix.\nCordialement";
     return "Bonjour,\nLa livraison est prévue le " + r.jourLivraison + ". À cette date, le texte applicable est " + (r.regime === "reglement" ? "le règlement (UE) 2023/1230" : "la directive 2006/42/CE") + ". Les documents remis sont ceux indiqués dans notre devis. Si la date change, nous vous préviendrons de l'effet éventuel sur le dossier.\nCordialement";
   }
   function buildRecap(r, o) {
     var l = [];
-    l.push("Livraison : " + r.jourLivraison + " (" + (r.ecartSeuil >= 0 ? fmtJours(r.ecartSeuil) + " après" : fmtJours(-r.ecartSeuil) + " avant") + " le 14 janvier 2027)");
+    l.push("Livraison : " + r.jourLivraison + " (" + (r.ecartSeuil >= 0 ? fmtJours(r.ecartSeuil) + " après" : fmtJours(-r.ecartSeuil) + " avant") + " le 20 janvier 2027)");
     l.push("Texte applicable : " + r.regimeLabel);
-    l.push("Report : " + (r.report === null ? "aucun" : fmtJours(r.report) + (r.franchit ? ", franchit le 14 janvier 2027" : ", ne franchit pas le 14 janvier 2027")));
+    l.push("Report : " + (r.report === null ? "aucun" : fmtJours(r.report) + (r.franchit ? ", franchit le 20 janvier 2027" : ", ne franchit pas le 20 janvier 2027")));
     l.push("Surcoût de dossier : " + fmtEur(r.surcout) + (r.pctPrix === null ? "" : " (" + fmtPct(r.pctPrix) + " du prix)"));
     l.push("Procédure : " + r.procedure);
     l.push("Fin du délai de l'article L4311-5 : " + r.l4311Label);

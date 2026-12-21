@@ -730,7 +730,7 @@ const TOOLS = [
     href: "/outils/verificateur-regime-machine-directive-reglement-2027",
     eyebrow: "Pilotage",
     title: "Vérificateur du régime applicable à une machine vendue : directive 2006/42/CE ou règlement (UE) 2023/1230, date de première livraison et documents à fournir",
-    text: "Date de première livraison, rôle et report : texte applicable, franchissement du 14 janvier 2027, surcoût de dossier, documents et clause du devis.",
+    text: "Date de première livraison, rôle et report : texte applicable, franchissement du 20 janvier 2027, surcoût de dossier, documents et clause du devis.",
   },
 ] as const;
 
