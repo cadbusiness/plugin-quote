@@ -59,7 +59,7 @@ const DAY_PATHS = [BLOG_CEE_PATH, BLOG_LOC_PATH, TOOL_PATH];
 const TOOL_TITLE = "Vérificateur de chronologie d'un devis avec prime CEE : dates, mention et montant estimé";
 const TOOL_TEXT =
   "Un devis avec prime CEE pour une entreprise : ordre des dates, mention, partenariat, signataire, délai de dépôt, estimation IND-UT-102 et courriel à l'acheteur.";
-const HUB_117 = "Cent vingt-cinq outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_117 = "Cent vingt-six outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_116 = "Cent seize outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { id: string; label: string; statut: string; texte: string };
@@ -98,8 +98,8 @@ function C(result: Resultat, id: string) {
 assert.equal(SLUG, "verificateur-chronologie-devis-prime-cee");
 assert.equal(BLOG_TOOL_CHRONOLOGIE_DEVIS_PRIME_CEE, TOOL_PATH);
 assert.equal(BLOG_TOOL_NOTATION_OFFRE_MARCHE_PUBLIC, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[12]?.slug, BLOG_CEE);
-assert.equal(BLOG_POSTS[13]?.slug, BLOG_LOC);
+assert.equal(BLOG_POSTS[13]?.slug, BLOG_CEE);
+assert.equal(BLOG_POSTS[14]?.slug, BLOG_LOC);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_CEE)?.tags, ["funnel", "relances"]);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_LOC)?.tags, ["funnel", "catalogue"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_CEE)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
@@ -169,10 +169,10 @@ assert.ok(outilsHub.includes("vérificateur de chronologie d'un devis avec prime
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 125);
-assert.equal(BLOG_POSTS.length, 142);
+assert.equal(BLOG_TOOLS.length, 126);
+assert.equal(BLOG_POSTS.length, 143);
 assert.equal(outilsHubIntro(), HUB_117);
-assert.equal(outilsHubIntro(125), outilsHubIntro());
+assert.equal(outilsHubIntro(126), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(116), HUB_116);
 

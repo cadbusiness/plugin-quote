@@ -200,6 +200,7 @@ export const BLOG_TOOL_COUT_ESSAI_PRET_MATERIEL = "/outils/calculateur-cout-essa
 export const BLOG_TOOL_PRIX_PLANCHER_ENCHERE_INVERSEE = "/outils/calculateur-prix-plancher-enchere-inversee-alignement";
 export const BLOG_TOOL_PLAN_PAIEMENT_ECHELONNE = "/outils/simulateur-plan-paiement-echelonne-client-en-retard";
 export const BLOG_TOOL_AVIS_PENALITE_LOGISTIQUE = "/outils/verificateur-avis-penalite-logistique-distributeur";
+export const BLOG_TOOL_PREUVE_FACTURE_NON_CONTESTEE = "/outils/verificateur-preuve-facture-non-contestee-silence-client";
 
 export type BlogTool = {
   href: string;
@@ -310,6 +311,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     123: "Cent vingt-trois",
     124: "Cent vingt-quatre",
     125: "Cent vingt-cinq",
+    126: "Cent vingt-six",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1066,9 +1068,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Valeur commandée, manquants, retards, dates et contenu de l'avis : plafond de 2 %, délai d'un an, montant défendable et dix contrôles.",
     tags: ["catalogue","relances"],
   },
+  {
+    href: BLOG_TOOL_PREUVE_FACTURE_NON_CONTESTEE,
+    title: "Vérificateur de preuve d'une facture non contestée : accord, supplément, livraison, clause de contestation, silence du client et pièces à retrouver avant de répondre",
+    text: "Devis, supplément, livraison, envoi de la facture, clause de contestation et comportement du client : parties bien prouvées, à l'appréciation du juge ou à prouver autrement, et dix contrôles.",
+    tags: ["funnel","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "facture-non-contestee-silence-du-client-acceptation-tacite-preuve-commande-livraison-devis-b2b",
+    path: "/blog/facture-non-contestee-silence-du-client-acceptation-tacite-preuve-commande-livraison-devis-b2b",
+    title: "Facture non contestée : le silence du client prouve-t-il la commande, la livraison et le prix ? Ce que disent l'article 1120 et la Cour de cassation, et les pièces à garder dès le devis pour ne pas dépendre du silence",
+    description: "Votre client reçoit la facture, ne dit rien, puis conteste huit semaines plus tard. Le silence vaut-il acceptation ? Ce que disent les articles 1120, 1353 et 1363 du code civil, ce que la Cour de cassation a jugé (1987, 1994, 1996, 1997, 2022), la clause de contestation des factures, la preuve de la livraison et du supplément, un exemple chiffré chez une entreprise de métallerie et un vérificateur gratuit.",
+    publishedAt: "2026-12-16",
+    readingMinutes: 39,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "penalites-logistiques-distributeur-article-l441-17-plafond-deduction-d-office-fournisseur-devis-b2b",
     path: "/blog/penalites-logistiques-distributeur-article-l441-17-plafond-deduction-d-office-fournisseur-devis-b2b",

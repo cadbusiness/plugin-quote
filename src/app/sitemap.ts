@@ -173,6 +173,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/penalites-logistiques-distributeur-article-l441-17-plafond-deduction-d-office-fournisseur-devis-b2b": "2026-12-16",
   "/blog/facture-impayee-entre-commercants-recouvrement-creances-commerciales-incontestees-ou-injonction-de-payer-devis-b2b": "2026-12-16",
   "/outils/verificateur-avis-penalite-logistique-distributeur": "2026-12-16",
+  "/blog/facture-non-contestee-silence-du-client-acceptation-tacite-preuve-commande-livraison-devis-b2b": "2026-12-16",
+  "/outils/verificateur-preuve-facture-non-contestee-silence-client": "2026-12-16",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

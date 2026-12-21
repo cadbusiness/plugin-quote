@@ -52,7 +52,7 @@ const TOOL_TITLE =
   "Calculateur de coût des garanties de restitution d'acompte et de bonne exécution : trimestres entamés, frais d'acte, dates d'expiration demandées ou négociées";
 const TOOL_TEXT =
   "Prix, acompte, bonne exécution, commission et dates d'expiration : trimestres entamés, coût demandé ou négocié, couverture du planning et clause du devis.";
-const HUB_121 = "Cent vingt-cinq outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_121 = "Cent vingt-six outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_120 = "Cent vingt outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { id: string; label: string; statut: string; texte: string };
@@ -99,8 +99,8 @@ function C(result: Resultat, id: string) {
 assert.equal(SLUG, "calculateur-garantie-restitution-acompte-bonne-execution");
 assert.equal(BLOG_TOOL_GARANTIE_RESTITUTION_ACOMPTE, TOOL_PATH);
 assert.equal(BLOG_TOOL_REGIME_MACHINE_2027, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[6]?.slug, BLOG_GARANTIES);
-assert.equal(BLOG_POSTS[7]?.slug, BLOG_AVANCE);
+assert.equal(BLOG_POSTS[7]?.slug, BLOG_GARANTIES);
+assert.equal(BLOG_POSTS[8]?.slug, BLOG_AVANCE);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_GARANTIES)?.tags, ["funnel", "relances"]);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_AVANCE)?.tags, ["funnel"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_GARANTIES)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
@@ -170,10 +170,10 @@ assert.ok(outilsHub.includes("calculateur de coût des garanties de restitution 
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 125);
-assert.equal(BLOG_POSTS.length, 142);
+assert.equal(BLOG_TOOLS.length, 126);
+assert.equal(BLOG_POSTS.length, 143);
 assert.equal(outilsHubIntro(), HUB_121);
-assert.equal(outilsHubIntro(125), outilsHubIntro());
+assert.equal(outilsHubIntro(126), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(120), HUB_120);
 
