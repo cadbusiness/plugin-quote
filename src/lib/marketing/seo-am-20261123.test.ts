@@ -127,10 +127,10 @@ assert.ok(secteursHub.includes(SECTOR_PATH));
 assert.ok(secteursHub.includes("Vitrerie et miroiterie"));
 assert.ok(secteursHub.indexOf(SECTOR_PATH) > secteursHub.indexOf(PRIOR_SECTOR));
 
-assert.equal(BLOG_TOOLS.length, 112);
-assert.equal(BLOG_POSTS.length, 122);
-assert.equal(outilsHubIntro(), "Cent douze outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
-assert.equal(outilsHubIntro(112), outilsHubIntro());
+assert.equal(BLOG_TOOLS.length, 113);
+assert.equal(BLOG_POSTS.length, 124);
+assert.equal(outilsHubIntro(), "Cent treize outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
+assert.equal(outilsHubIntro(113), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 
 function faqQuestionCount(body: string) {

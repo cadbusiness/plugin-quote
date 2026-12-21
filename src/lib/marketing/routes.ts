@@ -1523,6 +1523,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-07",
   },
+  {
+    path: "/blog/sous-traitance-rgpd-article-28-dpa-devis-prestation-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-08",
+  },
+  {
+    path: "/outils/verificateur-sous-traitance-rgpd-article-28",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-08",
+  },
+  {
+    path: "/blog/produits-defectueux-directive-2024-2853-logiciel-composant-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-08",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

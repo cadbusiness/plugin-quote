@@ -44,7 +44,7 @@ for (const item of BLOG_FAQ[BLOG_SLUG] ?? []) {
   assert.doesNotMatch(item.a, EN_DASH);
 }
 
-assert.equal(BLOG_TOOLS.length, 112);
+assert.equal(BLOG_TOOLS.length, 113);
 assert.ok(BLOG_TOOLS.some((tool) => tool.href === TOOL_PATH));
 assert.deepEqual(
   BLOG_TOOLS.find((tool) => tool.href === TOOL_PATH)?.tags,
@@ -52,9 +52,9 @@ assert.deepEqual(
 );
 assert.equal(
   outilsHubIntro(),
-  "Cent douze outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.",
+  "Cent treize outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.",
 );
-assert.equal(outilsHubIntro(112), outilsHubIntro());
+assert.equal(outilsHubIntro(113), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 
 const paths = MARKETING_ROUTES.map((route) => route.path);
