@@ -202,6 +202,7 @@ export const BLOG_TOOL_PLAN_PAIEMENT_ECHELONNE = "/outils/simulateur-plan-paieme
 export const BLOG_TOOL_AVIS_PENALITE_LOGISTIQUE = "/outils/verificateur-avis-penalite-logistique-distributeur";
 export const BLOG_TOOL_PREUVE_FACTURE_NON_CONTESTEE = "/outils/verificateur-preuve-facture-non-contestee-silence-client";
 export const BLOG_TOOL_PRESTATIONS_INCLUSES_EXCLUES = "/outils/verificateur-prestations-incluses-exclues-devis";
+export const BLOG_TOOL_LIVRAISON_FACTURATION_PARTIELLE = "/outils/calculateur-livraison-facturation-partielle-devis";
 
 export type BlogTool = {
   href: string;
@@ -314,6 +315,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     125: "Cent vingt-cinq",
     126: "Cent vingt-six",
     127: "Cent vingt-sept",
+    128: "Cent vingt-huit",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1082,9 +1084,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Jusqu'à dix postes, demande du client et mention du devis : classement des postes, montant exposé, clause de limites de fourniture et message au client.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_LIVRAISON_FACTURATION_PARTIELLE,
+    title: "Calculateur de livraison et facturation partielles d'un devis B2B : chiffrer l'échéancier, la trésorerie bloquée et générer la clause",
+    text: "Lots, acompte, délai de paiement et transport : échéancier de facturation partielle, trésorerie bloquée, surcoût de port, clause et message au client.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "livraison-partielle-facturation-partielle-devis-b2b",
+    path: "/blog/livraison-partielle-facturation-partielle-devis-b2b",
+    title: "Livraison partielle et facturation partielle dans un devis B2B : ce que disent l'article 1342-4 du code civil et les articles L. 441-9 et L. 441-10 du code de commerce, et comment encadrer les lots avant la commande",
+    description: "Un composant manque chez votre fabricant, vous voulez livrer 80 % de la commande et facturer ce premier lot. Le client peut-il refuser la livraison partielle ou bloquer la facture jusqu'au dernier colis ? Ce que disent le code civil, le code de commerce et le CGI, un exemple chiffré sur 36 000 € HT et un calculateur gratuit.",
+    publishedAt: "2026-12-17",
+    readingMinutes: 40,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "limites-de-fourniture-prestations-incluses-exclues-devis-b2b",
     path: "/blog/limites-de-fourniture-prestations-incluses-exclues-devis-b2b",

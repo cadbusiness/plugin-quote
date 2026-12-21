@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "livraison-partielle-facturation-partielle-devis-b2b": [
+  {
+    q: "Le client peut-il refuser une livraison partielle si le devis ne dit rien ?",
+    a: "Oui. L'article 1342-4 du code civil dispose que « Le créancier peut refuser un paiement partiel même si la prestation est divisible. » Comme le paiement désigne l'exécution de la prestation due (article 1342), le client peut exiger une livraison complète en une seule fois tant que le devis ou un accord écrit ultérieur n'autorise pas les livraisons partielles.",
+  },
+  {
+    q: "Si le client accepte la livraison partielle, puis-je facturer immédiatement ce premier lot ?",
+    a: "Si le devis autorise la livraison et la facturation partielles, oui : l'article L. 441-9 du code de commerce prévoit que la facture est délivrée dès la réalisation de la livraison. Si le devis était muet, mieux vaut obtenir l'accord écrit du client sur la facturation partielle avant de faire partir le camion, afin d'éviter que sa comptabilité bloque la facture en invoquant un paiement prévu « à livraison complète ».",
+  },
+  {
+    q: "Quand démarre le délai de paiement d'une facture partielle ?",
+    a: "Dans le cadre de l'article L. 441-10 du code de commerce, le délai convenu court à compter de la date d'émission de chaque facture partielle (plafond de 60 jours date de facture, ou 45 jours fin de mois si expressément stipulé sans abus manifeste). À défaut d'accord, le délai supplétif est de 30 jours après la réception des marchandises.",
+  },
+  {
+    q: "Peut-on regrouper plusieurs livraisons partielles du même mois sur une seule facture ?",
+    a: "Oui. Le 3 du I de l'article 289 du CGI autorise la facture périodique pour plusieurs livraisons distinctes réalisées au profit d'un même client au cours d'un même mois civil, établie au plus tard à la fin de ce mois. Attention toutefois : en cas de facture périodique, l'article L. 441-10 du code de commerce ramène le délai maximal de paiement convenu à 45 jours après la date d'émission de la facture.",
+  },
+  {
+    q: "Comment imputer un acompte global quand la commande est livrée en trois fois ?",
+    a: "La méthode la plus simple et la plus sûre consiste à écrire dans le devis que l'acompte s'impute au prorata de chaque facture partielle (par exemple 30 % déduits sur chaque lot livré). Cela évite de bloquer la trésorerie sur le premier lot et empêche que l'acompte dépasse le montant du dernier lot.",
+  },
+  {
+    q: "Le client peut-il bloquer le paiement d'un lot livré parce qu'il manque un autre lot ?",
+    a: "Tout dépend si le lot livré est utilisable seul et si la facturation partielle était convenue. En vertu de l'article 1219 du code civil, la suspension du paiement suppose une inexécution « suffisamment grave ». Si le lot livré est autonome et fonctionne normalement, bloquer son paiement est fragile ; si la pièce manquante empêche toute utilisation du lot livré, le client dispose d'un motif sérieux.",
+  },
+  {
+    q: "Un client peut-il m'interdire d'émettre ma facture tant que le dernier reliquat n'est pas arrivé ?",
+    a: "Si le contrat prévoit expressément une livraison unique et que vous n'avez pas d'accord pour la facturation partielle, le client s'appuie sur le contrat (articles 1103 et 1342-4). En revanche, lorsque des livraisons partielles distinctes sont convenues et réalisées, retarder artificiellement l'émission de la facture pour décaler le délai de paiement heurte l'article L. 441-9 et l'interdiction de l'article L. 441-16 sur les pratiques qui retardent abusivement le point de départ des délais de paiement.",
+  },
+  {
+    q: "Qui paie les frais de transport supplémentaires liés aux livraisons partielles ?",
+    a: "La règle dépend de l'origine du découpage, mais elle doit être écrite dans le devis. Si le fournisseur découpe la livraison à cause d'une rupture chez son fabricant, il assume en principe le surcoût de transport. Si le client demande plusieurs livraisons pour suivre l'avancement de son site, le devis doit prévoir la facturation des passages supplémentaires.",
+  },
+  {
+    q: "Les conditions générales de vente suffisent-elles pour autoriser la livraison partielle ?",
+    a: "Pas toujours, surtout si le devis lui-même comporte une mention contraire comme « livraison unique » ou « solde à réception complète ». L'article 1189 impose de lire toutes les clauses ensemble, et en cas de doute sur un document standard non négocié, l'article 1190 fait jouer le doute contre celui qui l'a proposé. Mieux vaut écrire la règle directement sur le devis quand plusieurs lots ou délais distincts sont prévisibles.",
+  },
+  {
+    q: "QuoteBuilder gère-t-il les livraisons partielles et les factures par lots ?",
+    a: "Non. QuoteBuilder sert à capter et qualifier les demandes de devis B2B en amont (questions sur les tranches souhaitées, dates, dépôt de planning sur la zone « Plan (PDF ou image) », notes internes et suivi de statut). Il ne gère ni les bons de livraison, ni les reliquats, ni la facturation, ni la TVA.",
+  },
+  ],
   "limites-de-fourniture-prestations-incluses-exclues-devis-b2b": [
   {
     q: "Un poste absent du devis est-il exclu ?",
