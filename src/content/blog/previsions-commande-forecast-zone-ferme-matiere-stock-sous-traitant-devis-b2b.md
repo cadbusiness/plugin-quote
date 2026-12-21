@@ -167,7 +167,7 @@ Le dernier point compte. Un client qui double les quantités du mois en cours vo
 
 ### La zone matière
 
-La zone matière couvre la période pendant laquelle vous devez acheter la matière pour pouvoir livrer à temps. Sa durée se déduit du délai d'approvisionnement de la matière ou du composant le plus long, moins la zone ferme. Si le laiton arrive huit semaines après la commande et que la zone ferme fait un mois, la zone matière doit couvrir au moins les deux mois suivants.
+La zone matière couvre la période pendant laquelle vous devez acheter la matière pour pouvoir livrer à temps. Sa durée se déduit du délai d'approvisionnement de la matière ou du composant le plus long, moins la zone ferme. Si le laiton arrive huit semaines après la commande et que la zone ferme fait un mois, la zone matière doit couvrir au moins le mois suivant.
 
 Ce qu'il faut écrire :
 
@@ -422,7 +422,7 @@ La zone ferme est la période, à partir de chaque prévision, où les quantité
 
 ### Combien de temps doit durer la zone matière ?
 
-Au moins le délai d'approvisionnement de la matière ou du composant le plus long, moins la zone ferme. Si la matière arrive huit semaines après la commande et que la zone ferme fait un mois, la zone matière doit couvrir au moins les deux mois suivants. Pour un composant à six mois de délai, il faut une zone plus longue ou un stock de sécurité accepté.
+Au moins le délai d'approvisionnement de la matière ou du composant le plus long, moins la zone ferme. Si la matière arrive huit semaines après la commande et que la zone ferme fait un mois, la zone matière doit couvrir au moins le mois suivant. Pour un composant à six mois de délai, il faut une zone plus longue ou un stock de sécurité accepté.
 
 ### Les pièces fabriquées d'avance sont-elles couvertes ?
 
