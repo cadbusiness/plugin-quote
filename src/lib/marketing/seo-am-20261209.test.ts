@@ -53,7 +53,7 @@ const DAY_PATHS = [BLOG_GTI_PATH, BLOG_REACH_PATH, TOOL_PATH];
 const TOOL_TITLE = "Calculateur GTI et GTR : délai d'intervention garanti et pénalités de maintenance";
 const TOOL_TEXT =
   "Un client demande une GTI et une GTR : heure limite, retard en heures ouvrées, pénalités, plafond du mois, comparaison avec la clause 24 h sur 24, clause du devis et courriel.";
-const HUB_115 = "Cent vingt outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_115 = "Cent vingt et un outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_114 = "Cent quatorze outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { id: string; label: string; statut: string; texte: string };
@@ -95,8 +95,8 @@ function C(result: Resultat, id: string) {
 assert.equal(SLUG, "calculateur-gti-gtr-penalites-maintenance");
 assert.equal(BLOG_TOOL_GTI_GTR_PENALITES_MAINTENANCE, TOOL_PATH);
 assert.equal(BLOG_TOOL_ANTICORRUPTION_FOURNISSEUR, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[7]?.slug, BLOG_GTI);
-assert.equal(BLOG_POSTS[8]?.slug, BLOG_REACH);
+assert.equal(BLOG_POSTS[9]?.slug, BLOG_GTI);
+assert.equal(BLOG_POSTS[10]?.slug, BLOG_REACH);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_GTI)?.tags, ["funnel", "catalogue"]);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_REACH)?.tags, ["funnel", "relances"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_GTI)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
@@ -166,10 +166,10 @@ assert.ok(outilsHub.includes("calculateur GTI et GTR"));
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 120);
-assert.equal(BLOG_POSTS.length, 134);
+assert.equal(BLOG_TOOLS.length, 121);
+assert.equal(BLOG_POSTS.length, 136);
 assert.equal(outilsHubIntro(), HUB_115);
-assert.equal(outilsHubIntro(120), outilsHubIntro());
+assert.equal(outilsHubIntro(121), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(114), HUB_114);
 

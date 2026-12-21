@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "garantie-restitution-acompte-bonne-execution-premiere-demande-fournisseur-devis-b2b": [
+  {
+    q: "Quelle est la différence entre une garantie de restitution d'acompte et une garantie de bonne exécution ?",
+    a: "La première garantit le remboursement de l'acompte si le fournisseur ne livre pas ou si le contrat est résolu ; son montant suit l'acompte et elle n'a plus d'objet une fois l'acompte absorbé par la livraison. La seconde garantit les manquements du fournisseur dans l'exécution ; son montant est un pourcentage du prix et elle court pendant la fabrication ou la période de garantie. Le juge vérifie que l'appel correspond à l'objet de la garantie (Cass. com., 1er avril 2026, n° 24-13.364).",
+  },
+  {
+    q: "Une garantie à première demande, est-ce la même chose qu'une caution bancaire ?",
+    a: "Non, même si le langage courant mélange les deux. La garantie à première demande est une garantie autonome : le garant ne peut opposer aucune exception tenant à l'obligation garantie (article 2321 du code civil). La caution, elle, peut opposer au créancier toutes les exceptions qui appartiennent au débiteur (article 2298). C'est le contenu de l'engagement qui décide, pas son titre.",
+  },
+  {
+    q: "Le client peut-il appeler la garantie alors que j'ai bien livré ?",
+    a: "Il peut l'appeler, et la banque paiera si l'appel est conforme au texte, sauf abus ou fraude manifestes ou appel en dehors de l'objet de la garantie. Si l'abus se voit sur pièces, par exemple un bon de livraison signé pour une garantie de restitution d'acompte qui expirait à la livraison, vous pouvez demander au juge en urgence d'interdire le paiement. Un simple désaccord sur l'exécution ne suffit pas (Cass. com., 19 février 1991, n° 89-19.637).",
+  },
+  {
+    q: "Qu'est-ce qu'un appel manifestement abusif ?",
+    a: "C'est un appel dont l'absence de droit se voit sans avoir à juger le fond du contrat. La Cour de cassation a jugé en 1987 qu'un appel manifestement abusif peut être bloqué même sans manœuvre frauduleuse (n° 85-14.898). En 2026, elle a précisé qu'un manquement contesté devant le juge compétent, dont l'imputation au débiteur n'est pas dépourvue de tout fondement, ne rend pas l'appel manifestement abusif (n° 24-13.364).",
+  },
+  {
+    q: "Combien coûte une garantie bancaire ?",
+    a: "Les conditions ne sont pas publiques et dépendent de votre banque et de votre situation. En général, la banque facture une commission proportionnelle au montant garanti et à la durée, souvent par trimestre, plus des frais d'acte, et parfois des frais de prorogation. Dans notre exemple (hypothèses : 0,45 % par trimestre entamé, 180 € par acte), les deux garanties demandées coûtaient 1 602 € pour une affaire de 184 000 € HT. Demandez les conditions avant de chiffrer.",
+  },
+  {
+    q: "Quelle date d'expiration accepter ?",
+    a: "Une date liée à un événement (livraison constatée, fin de la période de garantie) avec une date butoir qui laisse une marge réaliste par rapport au planning. Une date trop courte oblige à proroger dans l'urgence ; une date ronde lointaine fait payer des trimestres inutiles. Pour les marchés publics, le code prévoit une libération un mois au plus tard après l'expiration du délai de garantie (article R2191-42), une référence utile entre entreprises.",
+  },
+  {
+    q: "Le client me demande de proroger la garantie ou il l'appelle. Que faire ?",
+    a: "C'est une demande légitime si la livraison n'a pas eu lieu et que la garantie va expirer. Vérifiez qui a causé le décalage, proposez une prorogation pour une durée égale au décalage, et réglez qui paie les frais. Dans l'affaire jugée en 2015, la banque avait prorogé à la demande du client ; c'est ensuite la forme de l'appel suivant qui a posé problème (Cass. com., 10 février 2015, n° 12-26.580).",
+  },
+  {
+    q: "La banque peut-elle refuser de payer un appel ?",
+    a: "Oui, si l'appel n'est pas conforme au texte de la garantie : mauvaise forme, documents manquants, signataire sans pouvoir, arrivée après l'expiration. Dans l'arrêt de 2015, la banque a valablement refusé de payer une garantie de restitution d'acompte de 108 000 €, parce que l'avocat du client n'avait pas joint de pouvoir spécial à l'appel et que la garantie avait expiré. Elle peut aussi refuser en cas d'abus ou de fraude manifestes (article 2321).",
+  },
+  {
+    q: "Dans un marché public, l'acheteur peut-il exiger une garantie à première demande ?",
+    a: "Seulement dans les cas prévus : pour l'avance, les collectivités territoriales et leurs établissements peuvent conditionner son versement à une garantie à première demande (article R2191-7), et tout acheteur peut le faire pour la part d'avance au-delà de 30 % (article R2191-8) ; le titulaire peut remplacer la retenue de garantie par une garantie à première demande (article R2191-36) ; et le marché peut prévoir d'autres garanties pour un engagement particulier (article R2191-43).",
+  },
+  {
+    q: "QuoteBuilder peut-il suivre mes garanties bancaires ?",
+    a: "Non. QuoteBuilder recueille la demande, pose vos questions (garantie exigée, montant, date de fin), garde vos notes internes et suit les statuts du dossier. Il n'a pas de champ pour une garantie, ne calcule pas son coût, ne rappelle pas l'expiration et ne stocke pas l'acte émis par la banque. Le suivi des garanties reste chez votre banque et dans vos outils.",
+  },
+  ],
+  "avance-marche-public-montant-remboursement-garantie-premiere-demande-titulaire-devis-b2b": [
+  {
+    q: "À partir de quel montant l'avance est-elle obligatoire dans un marché public ?",
+    a: "Quand le montant initial du marché dépasse 50 000 € HT et que le délai d'exécution dépasse deux mois (article R2191-3 du code de la commande publique). Les deux conditions sont cumulatives. En dessous, l'acheteur peut prévoir une avance (article R2191-4), sans y être obligé.",
+  },
+  {
+    q: "Comment calcule-t-on le montant de l'avance ?",
+    a: "Entre 5 % et 30 % du montant initial TTC pour un marché de douze mois ou moins, et entre 5 % et 30 % de douze fois le montant initial TTC divisé par la durée en mois pour un marché plus long (article R2191-7). Le taux exact est fixé par les clauses du marché (article R2191-10). La part sous-traitée en paiement direct est retirée du montant (article R2191-6).",
+  },
+  {
+    q: "Quel est le taux minimal de l'avance pour une PME ?",
+    a: "30 % pour les marchés de l'État ; 10 % pour les marchés des établissements publics administratifs de l'État (hors établissements de santé) et des collectivités territoriales, de leurs établissements et groupements, dont les charges ou dépenses réelles de fonctionnement dépassent 60 millions d'euros (article R2191-7, modifié par le décret n° 2024-1251 du 30 décembre 2024). La PME s'entend au sens de l'article R2151-13.",
+  },
+  {
+    q: "Puis-je refuser l'avance ?",
+    a: "Oui. L'article R2191-5 dit que « le titulaire du marché peut refuser le versement de l'avance ». Cela peut se justifier si la garantie exigée coûte plus que ce que l'avance vous évite d'emprunter, ou si votre ligne de cautions est pleine.",
+  },
+  {
+    q: "L'acheteur peut-il exiger une garantie à première demande pour l'avance ?",
+    a: "Les collectivités territoriales, leurs établissements publics et leurs groupements le peuvent, sur tout ou partie de l'avance (article R2191-7). Tout acheteur le peut s'il porte l'avance au-delà de 30 % du montant calculé (article R2191-8). Dans les deux cas, les parties peuvent s'accorder sur une caution personnelle et solidaire à la place, et la garantie ne peut pas être exigée d'une personne publique titulaire.",
+  },
+  {
+    q: "Quand l'avance est-elle versée ?",
+    a: "Le délai de paiement court à compter de la notification du marché, ou de l'acte qui emporte commencement d'exécution si le marché le prévoit (article R2192-24). Mais si une garantie ou une caution est exigée, il ne peut courir avant sa réception (article R2192-25). Remettez la garantie le plus tôt possible.",
+  },
+  {
+    q: "Quand commence le remboursement de l'avance ?",
+    a: "Selon les clauses du marché. Dans leur silence, pour une avance de 30 % ou moins du montant TTC du marché, quand les prestations exécutées par le titulaire atteignent 65 % du montant TTC de sa part ; pour une avance de plus de 30 %, dès la première demande de paiement (article R2191-11, dans sa rédaction issue du décret n° 2025-1383 du 29 décembre 2025).",
+  },
+  {
+    q: "Une avance de 40 % est-elle remboursée dès le premier acompte ?",
+    a: "Pas forcément. Le seuil de 30 % qui avance le remboursement se compare au montant TTC du marché entier. Pour un marché de plus de douze mois, une avance de 40 % de la base de douze mois peut représenter moins de 30 % du marché : dans notre exemple de dix-huit mois, 26,67 %. Le remboursement commence alors, dans le silence du marché, à 65 %.",
+  },
+  {
+    q: "La révision des prix modifie-t-elle l'avance ?",
+    a: "Non. Le montant de l'avance ne peut être affecté par la mise en œuvre d'une clause de variation de prix (article R2191-9). En revanche, le précompte qui rembourse l'avance s'applique après la révision du montant de l'acompte ou du solde (article R2191-29).",
+  },
+  {
+    q: "QuoteBuilder calcule-t-il l'avance d'un marché public ?",
+    a: "Non. QuoteBuilder recueille les demandes de devis, pose vos questions (type d'acheteur, montant, durée), garde vos notes internes et suit les statuts. Il n'a pas de champ pour l'avance, ne calcule pas de précompte et ne gère pas la garantie. Ces calculs se font dans votre tableau de suivi ou avec votre expert-comptable.",
+  },
+  ],
   "machine-vendue-entreprise-marquage-ce-declaration-conformite-notice-reglement-machines-2027-devis-b2b": [
   {
     q: "À partir de quand le règlement machines s'applique-t-il ?",

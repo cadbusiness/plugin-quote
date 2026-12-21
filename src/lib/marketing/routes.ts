@@ -1643,6 +1643,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-11",
   },
+  {
+    path: "/blog/garantie-restitution-acompte-bonne-execution-premiere-demande-fournisseur-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-14",
+  },
+  {
+    path: "/blog/avance-marche-public-montant-remboursement-garantie-premiere-demande-titulaire-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-14",
+  },
+  {
+    path: "/outils/calculateur-garantie-restitution-acompte-bonne-execution",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-14",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];
