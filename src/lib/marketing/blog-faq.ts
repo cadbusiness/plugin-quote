@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "plan-de-paiement-echelonne-delai-de-grace-client-en-retard-reconnaissance-de-dette-devis-b2b": [
+  {
+    q: "Un client peut-il m'imposer un délai de paiement ?",
+    a: "Non, pas par lui-même. Il peut vous le demander, et il peut demander au juge de reporter ou d'échelonner le paiement dans la limite de deux années (article 1343-5). Le juge décide en tenant compte de la situation du débiteur et des besoins du créancier. Le texte précise que sa décision suspend les procédures d'exécution engagées et que les pénalités ne sont pas encourues pendant le délai qu'il fixe.",
+  },
+  {
+    q: "Puis-je écrire dans mes conditions que le client renonce aux délais de grâce ?",
+    a: "Cela ne protégerait pas : l'article 1343-5 déclare réputée non écrite toute stipulation contraire. Vous pouvez en revanche écrire vos pénalités, l'indemnité de 40 € et une clause de déchéance du terme dans vos conditions et dans chaque plan.",
+  },
+  {
+    q: "Un acompte du client vaut-il reconnaissance de dette ?",
+    a: "Pas automatiquement. L'article 2240 fait de la reconnaissance du droit du créancier par le débiteur une cause d'interruption, et la Cour de cassation a rappelé qu'une reconnaissance même partielle a un effet interruptif pour la totalité de la créance (3e civ., 14 mai 2020, n° 19-16.210). Mais le 18 novembre 2020, elle a approuvé une cour d'appel qui n'avait pas vu dans la mention « acompte » portée par une comptable, dont le pouvoir n'était pas établi, l'expression non équivoque d'une reconnaissance de la totalité de la facture. Rattachez donc chaque paiement à la facture par écrit.",
+  },
+  {
+    q: "Qui doit signer le plan de paiement ?",
+    a: "Une personne qui peut engager le client. La chambre commerciale a cassé le 27 mars 2024 un arrêt qui retenait un e-mail du gestionnaire du débiteur comme reconnaissance sans rechercher s'il avait un pouvoir de représentation. Demandez un extrait de registre ou une délégation, et faites écrire que le signataire a le pouvoir.",
+  },
+  {
+    q: "Que faire si le client paie une échéance en retard ?",
+    a: "Ce que votre plan dit. Si vous avez écrit une déchéance du terme avec un délai de grâce et une mise en demeure, appliquez-la sans improviser. Si vous acceptez le retard une fois, écrivez-le : sinon, le client en tirera un usage. Une échéance payée en retard est aussi une information sur sa trésorerie.",
+  },
+  {
+    q: "Dois-je abandonner les pénalités pour que le client signe ?",
+    a: "Non, ce n'est pas obligatoire. C'est une concession, et elle a un prix : dans l'exemple, 1 945,20 € de pénalités sur la durée du plan. Un abandon conditionnel à la tenue du plan garde au client une raison de payer à l'heure. Les pénalités sont exigibles sans rappel (article L441-10, II), mais rien ne vous interdit d'y renoncer par écrit.",
+  },
+  {
+    q: "Le plan de paiement fait-il repartir la prescription ?",
+    a: "Un plan signé par le client, qui reconnaît la dette, interrompt le délai de prescription (article 2240). La reconnaissance doit intervenir avant l'expiration du délai (Cass. com., 27 mars 2024, n° 22-19.635). Notre article sur la [prescription d'une facture impayée](https://www.quotebuilder.co/blog/prescription-facture-impayee-devis-b2b) détaille le calcul, avec un [calculateur](https://www.quotebuilder.co/outils/calculateur-prescription-facture-impayee).",
+  },
+  {
+    q: "Que faire si le client annonce une conciliation ?",
+    a: "Demandez le nom du conciliateur et ne signez pas à l'aveugle. L'article L611-7 permet au juge de reporter ou d'échelonner les créances non échues, dans la limite de la durée de la mission du conciliateur, à la demande du débiteur. Parlez-en à votre conseil avant de signer ou de refuser.",
+  },
+  {
+    q: "Le plan peut-il aller au-delà de deux ans ?",
+    a: "À l'amiable, rien ne limite la durée : c'est un contrat. Les deux ans de l'article 1343-5 sont la limite du juge. Mais un plan qui dépasse deux ans vous coûte plus que ce que le juge pourrait accorder, et il expose votre créance plus longtemps au risque d'une défaillance : dans l'exemple, 24 échéances égales coûtent 4 471,99 € de portage, contre 1 134,70 € pour le plan proposé.",
+  },
+  {
+    q: "QuoteBuilder peut-il suivre mon plan de paiement ou me rappeler les échéances ?",
+    a: "Non. QuoteBuilder suit des demandes de devis, pas des factures : il ne calcule pas d'échéancier, n'envoie pas de relance de paiement et ne se déclenche pas sur une date. Vous pouvez poser des questions sur les habitudes de paiement dès la demande de devis et noter dans le dossier une règle de livraison pour une nouvelle commande d'un client en retard. Le plan et les échéances se gèrent dans votre comptabilité.",
+  },
+  ],
   "enchere-inversee-electronique-article-l442-8-prix-plancher-fournisseur-devis-b2b": [
   {
     q: "Peut-on refuser de participer à une enchère inversée ?",

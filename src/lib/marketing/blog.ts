@@ -198,6 +198,7 @@ export const BLOG_TOOL_REGIME_MACHINE_2027 = "/outils/verificateur-regime-machin
 export const BLOG_TOOL_GARANTIE_RESTITUTION_ACOMPTE = "/outils/calculateur-garantie-restitution-acompte-bonne-execution";
 export const BLOG_TOOL_COUT_ESSAI_PRET_MATERIEL = "/outils/calculateur-cout-essai-pret-materiel-demonstration";
 export const BLOG_TOOL_PRIX_PLANCHER_ENCHERE_INVERSEE = "/outils/calculateur-prix-plancher-enchere-inversee-alignement";
+export const BLOG_TOOL_PLAN_PAIEMENT_ECHELONNE = "/outils/simulateur-plan-paiement-echelonne-client-en-retard";
 
 export type BlogTool = {
   href: string;
@@ -306,6 +307,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     121: "Cent vingt et un",
     122: "Cent vingt-deux",
     123: "Cent vingt-trois",
+    124: "Cent vingt-quatre",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1050,9 +1052,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Coût variable, frais fixes, marge minimale, prix de départ, pas et prix demandé : prix plancher, nombre de pas, marge, remise sur le passé et hausse de la matière.",
     tags: ["funnel","relances"],
   },
+  {
+    href: BLOG_TOOL_PLAN_PAIEMENT_ECHELONNE,
+    title: "Simulateur de plan de paiement échelonné pour un client en retard : échéancier daté, pénalités, coût de portage, comparaison avec le plan du client et points à écrire avant de signer",
+    text: "Facture, dates, acompte, échéances et taux : échéancier daté, pénalités, coût de portage, comparaison avec le plan du client et 24 échéances.",
+    tags: ["funnel","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "plan-de-paiement-echelonne-delai-de-grace-client-en-retard-reconnaissance-de-dette-devis-b2b",
+    path: "/blog/plan-de-paiement-echelonne-delai-de-grace-client-en-retard-reconnaissance-de-dette-devis-b2b",
+    title: "Délai de paiement, échelonnement et délai de grâce demandés par un client en retard : ce que dit l'article 1343-5, ce que le plan doit contenir pour valoir reconnaissance de dette et ce que le fournisseur peut accepter sans y perdre",
+    description: "Votre client ne paie pas à l'échéance et demande d'étaler. Ce que dit l'article 1343-5 du code civil (le juge peut reporter ou échelonner sur deux ans), ce que le fournisseur peut accepter à l'amiable, ce que doit contenir un plan de paiement pour valoir reconnaissance de dette (article 2240, arrêts de 2020 et 2024), le sort des pénalités et de l'indemnité de 40 euros, la déchéance du terme, la conciliation, un exemple chiffré chez un atelier d'agencement et un simulateur gratuit.",
+    publishedAt: "2026-12-15",
+    readingMinutes: 37,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "enchere-inversee-electronique-article-l442-8-prix-plancher-fournisseur-devis-b2b",
     path: "/blog/enchere-inversee-electronique-article-l442-8-prix-plancher-fournisseur-devis-b2b",
