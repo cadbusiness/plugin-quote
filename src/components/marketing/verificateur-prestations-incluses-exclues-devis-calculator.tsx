@@ -38,7 +38,7 @@ export function VerificateurPrestationsInclusesExcluesDevisCalculator() {
         <h2 className="text-base font-semibold">Le devis</h2>
         <div className="mt-4 grid gap-4">
           <NumberField id="montant" label="Montant du devis (€ HT)" min="0" max="100000000" step="any" value={values.montant} onChange={setValue} />
-          <SelectField id="contrat" label="Type de contrat" value={values.contrat} options={CONTRAT} onChange={setValue} />
+          <RadioGroup id="contrat" label="Type de contrat" value={values.contrat} options={CONTRAT} onChange={setValue} />
         </div>
         <p className="mt-3 text-[13px] leading-5 text-mk-faint">{"Valeurs par défaut : hypothèses d'exemple, pas un dossier réel."}</p>
         <h2 className="mt-6 text-base font-semibold">Les postes</h2>
@@ -59,42 +59,8 @@ export function VerificateurPrestationsInclusesExcluesDevisCalculator() {
                   onChange={(event) => setValue("nom" + i, event.target.value)}
                 />
                 <div className="mt-3 grid gap-3">
-                  <div>
-                    <label htmlFor={"dem" + i} className="text-sm font-medium">
-                      Le client
-                    </label>
-                    <select
-                      id={"dem" + i}
-                      aria-label={"Demande du client, poste " + i}
-                      className={fieldClass}
-                      value={values["dem" + i]}
-                      onChange={(event) => setValue("dem" + i, event.target.value)}
-                    >
-                      {Object.entries(DEMANDE).map(([optionValue, optionLabel]) => (
-                        <option key={optionValue} value={optionValue}>
-                          {optionLabel}
-                        </option>
-                      ))}
-                    </select>
-                  </div>
-                  <div>
-                    <label htmlFor={"etat" + i} className="text-sm font-medium">
-                      Le devis
-                    </label>
-                    <select
-                      id={"etat" + i}
-                      aria-label={"Ce que dit le devis, poste " + i}
-                      className={fieldClass}
-                      value={values["etat" + i]}
-                      onChange={(event) => setValue("etat" + i, event.target.value)}
-                    >
-                      {Object.entries(ETAT).map(([optionValue, optionLabel]) => (
-                        <option key={optionValue} value={optionValue}>
-                          {optionLabel}
-                        </option>
-                      ))}
-                    </select>
-                  </div>
+                  <RadioGroup id={"dem" + i} label="Le client" value={values["dem" + i] ?? ""} options={DEMANDE} onChange={setValue} />
+                  <RadioGroup id={"etat" + i} label="Le devis" value={values["etat" + i] ?? ""} options={ETAT} onChange={setValue} />
                   <div>
                     <label htmlFor={"cout" + i} className="text-sm font-medium">
                       Coût estimé (€ HT)
@@ -223,7 +189,7 @@ export function VerificateurPrestationsInclusesExcluesDevisCalculator() {
   );
 }
 
-function SelectField({
+function RadioGroup({
   id,
   label,
   value,
@@ -237,18 +203,25 @@ function SelectField({
   onChange: (id: string, value: string) => void;
 }) {
   return (
-    <div>
-      <label htmlFor={id} className="text-sm font-medium">
-        {label}
-      </label>
-      <select id={id} className={fieldClass} value={value} onChange={(event) => onChange(id, event.target.value)}>
+    <fieldset>
+      <legend className="text-sm font-medium">{label}</legend>
+      <div className="mt-2 space-y-2">
         {Object.entries(options).map(([optionValue, optionLabel]) => (
-          <option key={optionValue} value={optionValue}>
-            {optionLabel}
-          </option>
+          <label key={optionValue} className="flex items-start gap-2 text-sm leading-5">
+            <input
+              id={id + "-" + optionValue}
+              type="radio"
+              name={id}
+              value={optionValue}
+              checked={value === optionValue}
+              onChange={() => onChange(id, optionValue)}
+              className="mt-1"
+            />
+            <span>{optionLabel}</span>
+          </label>
         ))}
-      </select>
-    </div>
+      </div>
+    </fieldset>
   );
 }
 

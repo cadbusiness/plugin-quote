@@ -291,7 +291,7 @@ assert.ok(pageSrc.includes("WebApplication"));
 assert.ok(pageSrc.includes(TOOL_PATH));
 assert.equal(pageSrc.includes("new Date("), false);
 assert.equal((componentSrc.match(/<NumberField/g) ?? []).length, 1);
-assert.equal((componentSrc.match(/<SelectField/g) ?? []).length, 1);
+assert.equal((componentSrc.match(/<RadioGroup/g) ?? []).length, 3);
 assert.equal((componentSrc.match(/<CopyButton /g) ?? []).length, 3);
 assert.equal((componentSrc.match(/<Metric/g) ?? []).length, 3);
 for (const href of [
@@ -311,6 +311,8 @@ for (const href of [
 assert.ok(componentSrc.includes("Textes lus le 17 décembre 2026"));
 assert.ok(componentSrc.includes("Montant du devis (€ HT)"));
 assert.ok(componentSrc.includes("Type de contrat"));
+assert.ok(componentSrc.includes("options={ETAT}"));
+assert.ok(componentSrc.includes("options={CONTRAT}"));
 assert.ok(componentSrc.includes("Les postes"));
 assert.ok(componentSrc.includes("Le résultat"));
 assert.ok(componentSrc.includes("Montant exposé (risque fort et moyen)"));
