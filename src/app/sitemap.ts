@@ -163,6 +163,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/garantie-restitution-acompte-bonne-execution-premiere-demande-fournisseur-devis-b2b": "2026-12-14",
   "/blog/avance-marche-public-montant-remboursement-garantie-premiere-demande-titulaire-devis-b2b": "2026-12-14",
   "/outils/calculateur-garantie-restitution-acompte-bonne-execution": "2026-12-14",
+  "/blog/pret-materiel-essai-demonstration-vente-a-l-essai-pret-a-usage-devis-b2b": "2026-12-14",
+  "/outils/calculateur-cout-essai-pret-materiel-demonstration": "2026-12-14",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

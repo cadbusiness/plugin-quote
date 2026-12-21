@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "pret-materiel-essai-demonstration-vente-a-l-essai-pret-a-usage-devis-b2b": [
+  {
+    q: "Prêter une machine gratuitement à un prospect, c'est quel contrat ?",
+    a: "En principe un prêt à usage (articles 1875 à 1891 du code civil) : vous livrez la machine pour que le client s'en serve, il doit la rendre, et le prêt est essentiellement gratuit (article 1876). Vous restez propriétaire (article 1877). Si le client paie un loyer, on se rapproche de la location (article 1709) ; si un prix de vente est convenu en cas d'essai satisfaisant, de la vente à l'essai (article 1588).",
+  },
+  {
+    q: "Qui paie si la machine est cassée pendant l'essai ?",
+    a: "Cela dépend du régime et de la fiche. En prêt, l'emprunteur répond d'un défaut de garde (article 1880), mais pas de l'usure normale (article 1884) ; la perte par cas fortuit est pour lui si la chose a été estimée (article 1883), s'il l'a gardée trop longtemps ou utilisée à un autre usage (article 1881). En vente à l'essai, la chose reste aux risques du vendeur jusqu'à la condition (article 1304-6). Le plus sûr est de l'écrire dans la fiche d'essai.",
+  },
+  {
+    q: "Le client ne répond pas à la fin de l'essai. A-t-il acheté ?",
+    a: "En vente à l'essai, la Cour de cassation a jugé que la vente devient parfaite si, à l'expiration du délai d'essai, l'acheteur n'a pas manifesté sa volonté de ne pas conserver le bien (Cass. 1re civ., 13 octobre 1998, n° 96-19.611). En prêt ou en location, non : il n'y a pas de vente sans accord sur la chose et le prix (article 1583), le client doit seulement rendre la machine.",
+  },
+  {
+    q: "Faut-il un prix pour parler de vente à l'essai ?",
+    a: "Oui. Le prix doit être déterminé et désigné par les parties (article 1591). Dans l'affaire de la moissonneuse-batteuse détruite, la Cour de cassation a reproché aux juges de ne pas avoir recherché si l'utilisateur avait accepté de payer un prix déterminé en cas d'essai satisfaisant (Cass. 1re civ., 8 juillet 1994, n° 92-17.718).",
+  },
+  {
+    q: "Le client peut-il refuser avant même d'avoir essayé ?",
+    a: "Si le contrat lie la renonciation au résultat de l'essai, un refus notifié avant que l'essai ait pu avoir lieu a été jugé sans effet (Cass. com., 22 mai 1991, n° 89-13.817 : refus le 11 octobre 1984, dernière livraison le 12). La solution dépend de la clause ; écrivez ce que l'essai doit vérifier.",
+  },
+  {
+    q: "Le client garde la machine après l'essai. Que puis-je réclamer ?",
+    a: "La restitution, et une somme pour l'utilisation. Si la fiche prévoit un loyer par semaine entamée, la base est écrite. Sinon, un juge peut fixer un loyer en tenant compte de la dépréciation et d'un taux d'intérêt sur la valeur, comme dans l'arrêt du 12 novembre 1996 (n° 94-19.766), après une expertise. Le client ne peut pas garder la machine en compensation d'une somme que vous lui devez (article 1885).",
+  },
+  {
+    q: "Puis-je reprendre la machine avant la fin de l'essai ?",
+    a: "En prêt, seulement après le terme convenu, ou, sans terme, après qu'elle a servi à l'usage prévu (article 1888) ; en cas de besoin pressant et imprévu, le juge peut obliger le client à la rendre (article 1889). Si vous voulez pouvoir la reprendre plus tôt, écrivez-le dans la fiche.",
+  },
+  {
+    q: "Comment chiffrer le coût d'un essai ?",
+    a: "Additionnez le transport, les heures de mise en service et de suivi, l'usure de la machine et les consommables, retirez ce que le client paie, puis divisez le coût attendu par votre taux de transformation des essais. Dans notre exemple (hypothèses d'exemple), un essai gratuit pèse 10 755 € par commande gagnée, un essai à 590 € par semaine avec déduction 4 265 €. Le [calculateur](https://www.quotebuilder.co/outils/calculateur-cout-essai-pret-materiel-demonstration) fait le calcul avec vos chiffres.",
+  },
+  {
+    q: "Faut-il faire signer quelque chose pour une démonstration d'une journée ?",
+    a: "Si la machine reste chez le client sans votre technicien, oui, au moins un bon de remise avec la date de retour, la valeur et l'état. Entre commerçants, la preuve est libre (article L110-3 du code de commerce), mais celui qui réclame doit prouver (article 1353 du code civil).",
+  },
+  {
+    q: "QuoteBuilder peut-il suivre mes machines de démonstration ?",
+    a: "Non. Il peut faire remonter dans la demande de devis le souhait d'essai, le site et la durée, et garder dans les notes internes les dates et la valeur, en texte simple. Il n'a pas de champ « machine prêtée » ni de rappel daté, ne génère pas de fiche d'essai et ne facture pas de loyer.",
+  },
+  ],
   "garantie-restitution-acompte-bonne-execution-premiere-demande-fournisseur-devis-b2b": [
   {
     q: "Quelle est la différence entre une garantie de restitution d'acompte et une garantie de bonne exécution ?",

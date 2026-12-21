@@ -196,6 +196,7 @@ export const BLOG_TOOL_EXPOSITION_PREVISIONS_COMMANDE = "/outils/calculateur-exp
 export const BLOG_TOOL_ECHEANCIER_ESSAIS_RECEPTION_EQUIPEMENT = "/outils/calculateur-echeancier-essais-reception-equipement";
 export const BLOG_TOOL_REGIME_MACHINE_2027 = "/outils/verificateur-regime-machine-directive-reglement-2027";
 export const BLOG_TOOL_GARANTIE_RESTITUTION_ACOMPTE = "/outils/calculateur-garantie-restitution-acompte-bonne-execution";
+export const BLOG_TOOL_COUT_ESSAI_PRET_MATERIEL = "/outils/calculateur-cout-essai-pret-materiel-demonstration";
 
 export type BlogTool = {
   href: string;
@@ -302,6 +303,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     119: "Cent dix-neuf",
     120: "Cent vingt",
     121: "Cent vingt et un",
+    122: "Cent vingt-deux",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1034,9 +1036,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Prix, acompte, bonne exécution, commission et dates d'expiration : trimestres entamés, coût demandé ou négocié, couverture du planning et clause du devis.",
     tags: ["funnel","relances"],
   },
+  {
+    href: BLOG_TOOL_COUT_ESSAI_PRET_MATERIEL,
+    title: "Calculateur du coût d'un essai de matériel avant commande : prêt, location d'essai ou vente à l'essai, coût par commande gagnée et points à écrire",
+    text: "Prix, marge, machine de démonstration, transport, heures, usure, loyer et transformation : coût par commande gagnée, dates, régime, casse, assurance et clause du devis.",
+    tags: ["funnel","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "pret-materiel-essai-demonstration-vente-a-l-essai-pret-a-usage-devis-b2b",
+    path: "/blog/pret-materiel-essai-demonstration-vente-a-l-essai-pret-a-usage-devis-b2b",
+    title: "Prêter une machine à l'essai avant la commande : prêt à usage, location d'essai ou vente à l'essai, durée, casse, usure, assurance et coût, ce que le fournisseur doit écrire dans son devis",
+    description: "Votre prospect veut essayer la machine quelques semaines avant de commander. Prêt à usage gratuit (articles 1875 à 1891 du code civil), location d'essai ou vente à l'essai (article 1588) : ce que chaque régime change pour le prix, la casse, l'usure, le retour et la réponse du client, ce qu'ont jugé quatre arrêts de la Cour de cassation (1991, 1994, 1996, 1998), ce que coûte un essai par commande gagnée, un exemple chiffré chez un fabricant d'autolaveuses et un canevas de fiche d'essai.",
+    publishedAt: "2026-12-14",
+    readingMinutes: 45,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "garantie-restitution-acompte-bonne-execution-premiere-demande-fournisseur-devis-b2b",
     path: "/blog/garantie-restitution-acompte-bonne-execution-premiere-demande-fournisseur-devis-b2b",
