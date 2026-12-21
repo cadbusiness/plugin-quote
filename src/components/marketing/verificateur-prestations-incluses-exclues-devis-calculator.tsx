@@ -36,7 +36,7 @@ export function VerificateurPrestationsInclusesExcluesDevisCalculator() {
     <div className="mx-auto max-w-3xl space-y-4">
       <form className="rounded-2xl bg-white p-5 ring-1 ring-mk-border sm:p-6" onSubmit={(event) => event.preventDefault()}>
         <h2 className="text-base font-semibold">Le devis</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        <div className="mt-4 grid gap-4">
           <NumberField id="montant" label="Montant du devis (€ HT)" min="0" max="100000000" step="any" value={values.montant} onChange={setValue} />
           <SelectField id="contrat" label="Type de contrat" value={values.contrat} options={CONTRAT} onChange={setValue} />
         </div>
@@ -50,15 +50,15 @@ export function VerificateurPrestationsInclusesExcluesDevisCalculator() {
                 <label htmlFor={"nom" + i} className="text-sm font-medium">
                   Poste {i}
                 </label>
-                <input
+                <textarea
                   id={"nom" + i}
-                  type="text"
+                  rows={2}
                   aria-label={"Nom du poste " + i}
-                  className={fieldClass}
+                  className={fieldClass + " resize-y"}
                   value={values["nom" + i] ?? ""}
                   onChange={(event) => setValue("nom" + i, event.target.value)}
                 />
-                <div className="mt-3 grid gap-3 sm:grid-cols-3">
+                <div className="mt-3 grid gap-3">
                   <div>
                     <label htmlFor={"dem" + i} className="text-sm font-medium">
                       Le client
@@ -160,7 +160,7 @@ export function VerificateurPrestationsInclusesExcluesDevisCalculator() {
                       <td className="border-t border-mk-border py-2 pr-2 align-top">{DEMANDE[row.dem]}</td>
                       <td className="border-t border-mk-border py-2 pr-2 align-top">{ETAT[row.etat]}</td>
                       <td className="border-t border-mk-border py-2 pr-2 align-top">{CAT_LABELS[row.cat]}</td>
-                      <td className="border-t border-mk-border py-2 pr-2 align-top">{row.cat === "inclus" || row.cat === "exclu" ? "" : eur(row.coutC)}</td>
+                      <td className="border-t border-mk-border py-2 pr-2 align-top whitespace-nowrap">{row.cat === "inclus" || row.cat === "exclu" ? "" : eur(row.coutC)}</td>
                       <td className="border-t border-mk-border py-2 pr-2 align-top">{row.note}</td>
                     </tr>
                   ))}
