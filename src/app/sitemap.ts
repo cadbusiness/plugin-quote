@@ -153,6 +153,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/prime-cee-devis-entreprise-role-actif-incitatif-date-engagement-b2b": "2026-12-10",
   "/blog/location-financiere-credit-bail-client-devis-fournisseur-pv-livraison-b2b": "2026-12-10",
   "/outils/verificateur-chronologie-devis-prime-cee": "2026-12-10",
+  "/blog/previsions-commande-forecast-zone-ferme-matiere-stock-sous-traitant-devis-b2b": "2026-12-10",
+  "/outils/calculateur-exposition-previsions-commande": "2026-12-10",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

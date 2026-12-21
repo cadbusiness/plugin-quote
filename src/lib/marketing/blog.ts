@@ -192,6 +192,7 @@ export const BLOG_TOOL_ANTICORRUPTION_FOURNISSEUR = "/outils/verificateur-questi
 export const BLOG_TOOL_GTI_GTR_PENALITES_MAINTENANCE = "/outils/calculateur-gti-gtr-penalites-maintenance";
 export const BLOG_TOOL_NOTATION_OFFRE_MARCHE_PUBLIC = "/outils/simulateur-notation-offre-marche-public";
 export const BLOG_TOOL_CHRONOLOGIE_DEVIS_PRIME_CEE = "/outils/verificateur-chronologie-devis-prime-cee";
+export const BLOG_TOOL_EXPOSITION_PREVISIONS_COMMANDE = "/outils/calculateur-exposition-previsions-commande";
 
 export type BlogTool = {
   href: string;
@@ -294,6 +295,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     115: "Cent quinze",
     116: "Cent seize",
     117: "Cent dix-sept",
+    118: "Cent dix-huit",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1002,9 +1004,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Un devis avec prime CEE pour une entreprise : ordre des dates, mention, partenariat, signataire, délai de dépôt, estimation IND-UT-102 et courriel à l'acheteur.",
     tags: ["funnel","relances"],
   },
+  {
+    href: BLOG_TOOL_EXPOSITION_PREVISIONS_COMMANDE,
+    title: "Calculateur d'exposition sur les prévisions de commande : matière engagée, pièces finies et part couverte par votre devis",
+    text: "Votre client baisse ses prévisions : stock sans emploi, part couverte par ce qui est écrit, reste à votre charge, clause du devis et courriel.",
+    tags: ["funnel","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "previsions-commande-forecast-zone-ferme-matiere-stock-sous-traitant-devis-b2b",
+    path: "/blog/previsions-commande-forecast-zone-ferme-matiere-stock-sous-traitant-devis-b2b",
+    title: "Prévisions de commande du client : zone ferme, zone matière, stock d'attente et baisse de volumes, ce que le sous-traitant doit écrire dans son devis",
+    description: "Votre client vous envoie des prévisions (forecast) et vous achetez la matière sur cette base. S'il baisse ses volumes, qui paie la matière et les pièces déjà faites ? Ce que jugent la Cour de cassation (2014, 2022) et la cour d'appel de Paris (2021), ce que change depuis le 20 août 2026 l'article L442-1 sur la baisse des volumes pendant une négociation, comment écrire une zone ferme, une zone matière et une clause de reprise dans le devis, un exemple chiffré chez un décolleteur et un canevas.",
+    publishedAt: "2026-12-10",
+    readingMinutes: 42,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "prime-cee-devis-entreprise-role-actif-incitatif-date-engagement-b2b",
     path: "/blog/prime-cee-devis-entreprise-role-actif-incitatif-date-engagement-b2b",

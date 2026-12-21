@@ -346,6 +346,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Prime CEE sur un devis pour une entreprise : rôle actif et incitatif, date d'engagement, mention dans le devis, ce que l'installateur doit écrire avant la signature : https://www.quotebuilder.co/blog/prime-cee-devis-entreprise-role-actif-incitatif-date-engagement-b2b
 - Le client veut financer votre matériel par location financière ou crédit-bail : devis, accord du loueur, procès-verbal de livraison et contrats liés, ce que le fournisseur doit savoir avant de chiffrer : https://www.quotebuilder.co/blog/location-financiere-credit-bail-client-devis-fournisseur-pv-livraison-b2b
 - Vérificateur de chronologie d'un devis avec prime CEE : dates, mention et montant estimé : https://www.quotebuilder.co/outils/verificateur-chronologie-devis-prime-cee
+- Prévisions de commande du client : zone ferme, zone matière, stock d'attente et baisse de volumes, ce que le sous-traitant doit écrire dans son devis : https://www.quotebuilder.co/blog/previsions-commande-forecast-zone-ferme-matiere-stock-sous-traitant-devis-b2b
+- Calculateur d'exposition sur les prévisions de commande : matière engagée, pièces finies et part couverte par votre devis : https://www.quotebuilder.co/outils/calculateur-exposition-previsions-commande
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 
