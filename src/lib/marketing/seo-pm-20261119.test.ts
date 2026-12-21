@@ -102,13 +102,13 @@ assert.ok(outilsHub.includes(TOOL_TEXT));
 }
 assert.match(outilsHub, /vérificateur de clause d'exclusivité/);
 
-assert.equal(BLOG_TOOLS.length, 123);
-assert.equal(BLOG_POSTS.length, 139);
-assert.equal(outilsHubIntro(), "Cent vingt-trois outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
-assert.equal(outilsHubIntro(123), outilsHubIntro());
+assert.equal(BLOG_TOOLS.length, 124);
+assert.equal(BLOG_POSTS.length, 140);
+assert.equal(outilsHubIntro(), "Cent vingt-quatre outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
+assert.equal(outilsHubIntro(124), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(filterBlogPosts(BLOG_POSTS, { tag: "catalogue" }).length, 78);
-assert.equal(filterBlogPosts(BLOG_POSTS, { tag: "relances" }).length, 87);
+assert.equal(filterBlogPosts(BLOG_POSTS, { tag: "relances" }).length, 88);
 
 function faqQuestionCount(body: string) {
   const marker = "\n## FAQ\n";

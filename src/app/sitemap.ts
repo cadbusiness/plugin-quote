@@ -168,6 +168,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/enchere-inversee-electronique-article-l442-8-prix-plancher-fournisseur-devis-b2b": "2026-12-15",
   "/blog/clause-client-le-plus-favorise-alignement-remise-retroactive-article-l442-3-devis-b2b": "2026-12-15",
   "/outils/calculateur-prix-plancher-enchere-inversee-alignement": "2026-12-15",
+  "/blog/plan-de-paiement-echelonne-delai-de-grace-client-en-retard-reconnaissance-de-dette-devis-b2b": "2026-12-15",
+  "/outils/simulateur-plan-paiement-echelonne-client-en-retard": "2026-12-15",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",
