@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "previsions-commande-forecast-zone-ferme-matiere-stock-sous-traitant-devis-b2b": [
+  {
+    q: "Une prévision de commande engage-t-elle le client ?",
+    a: "En principe non. Une prévision informe, elle ne commande pas. Elle n'engage le client que si un texte qu'il a accepté le dit, par exemple une zone ferme où les quantités valent commande ou une zone matière où il s'engage à reprendre la matière. La Cour de cassation a jugé en 2014 que des tableaux prévisionnels indicatifs ne suffisaient pas à obliger le client à racheter un stock (Cass. com., 4 novembre 2014, n° 13-22.202).",
+  },
+  {
+    q: "Qui paie la matière achetée sur la base des prévisions si le client baisse ?",
+    a: "Sans clause, c'est en principe le fournisseur, sauf accord amiable. Avec une zone matière écrite et acceptée, le client reprend la matière achetée pour cette période au prix d'achat justifié, déduction faite de ce qui peut être réemployé. La cour d'appel de Paris a rejeté en 2021 la demande d'un équipementier qui avait un stock de plus de 71 000 pièces sans contrat qui prévoyait la reprise.",
+  },
+  {
+    q: "Qu'est-ce qu'une zone ferme et une zone matière ?",
+    a: "La zone ferme est la période, à partir de chaque prévision, où les quantités valent commande et ne bougent plus. La zone matière est la période suivante, où le client autorise l'achat de la matière et s'engage à la reprendre s'il réduit les quantités. Au-delà, les prévisions sont indicatives. Leur durée se déduit du cycle de fabrication et du délai d'approvisionnement.",
+  },
+  {
+    q: "Combien de temps doit durer la zone matière ?",
+    a: "Au moins le délai d'approvisionnement de la matière ou du composant le plus long, moins la zone ferme. Si la matière arrive huit semaines après la commande et que la zone ferme fait un mois, la zone matière doit couvrir au moins le mois suivant. Pour un composant à six mois de délai, il faut une zone plus longue ou un stock de sécurité accepté.",
+  },
+  {
+    q: "Les pièces fabriquées d'avance sont-elles couvertes ?",
+    a: "Pas par la zone matière, qui porte sur la matière achetée. Les pièces finies fabriquées d'avance, pour lisser la charge, restent à votre risque, sauf stock de sécurité demandé et accepté par écrit par le client, avec une quantité et une reprise prévue en cas d'arrêt.",
+  },
+  {
+    q: "Une forte baisse des commandes est-elle une rupture brutale ?",
+    a: "Elle peut l'être, comme rupture partielle, si la relation est établie et qu'il n'y a pas eu de préavis écrit suffisant. Tout dépend de l'ampleur, de la durée et de la cause : une baisse subie par le client sur son propre marché est plus difficile à lui reprocher qu'une baisse choisie. En 2022, la Cour de cassation a approuvé une rupture partielle retenue contre un client qui avait poussé son sous-traitant à investir, puis réduit volontairement ses commandes de près de 50 % (n° 21-17.653).",
+  },
+  {
+    q: "Qu'a changé la loi du 18 août 2026 ?",
+    a: "Elle a ajouté à l'article L442-1 II du code de commerce un alinéa sur la réduction substantielle des volumes de commandes dans le cadre de la négociation d'un contrat, même temporaire, si elle est de nature à compromettre l'équilibre d'une relation commerciale établie. Le texte est en vigueur depuis le 20 août 2026. Il vise la baisse utilisée comme moyen de pression pendant une renégociation. Nous n'avons pas trouvé de décision publiée qui l'applique au 10 décembre 2026.",
+  },
+  {
+    q: "Le client peut-il réduire une commande dans la zone ferme ?",
+    a: "Pas sans votre accord. Une commande ferme acceptée est un contrat (article 1103 du code civil). Vous pouvez livrer et facturer, ou accepter la réduction contre une compensation. Répondez toujours par écrit, et ne laissez pas une modification passer par un simple accord oral.",
+  },
+  {
+    q: "Peut-on prévoir une pénalité si le client ne commande pas les quantités prévues ?",
+    a: "On peut, si le client s'engage sur un volume. Mais une somme forfaitaire due en cas de manquement est une clause pénale : le juge peut la réduire si elle est manifestement excessive (article 1231-5 du code civil). Une reprise de la matière au prix d'achat justifié est plus simple à défendre. Pour les engagements de volume et les remises, voyez l'article sur le contrat-cadre.",
+  },
+  {
+    q: "QuoteBuilder gère-t-il les prévisions et le stock ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis B2B et vous aide à les suivre en équipe. Vous pouvez demander dans votre funnel le rythme de commande et les quantités estimées, garder les zones proposées dans les notes internes et suivre le dossier par ses statuts. Il ne reçoit pas les prévisions, ne gère pas de stock, ne calcule pas de zones, ne fait pas signer et ne produit pas de facture.",
+  },
+  ],
   "prime-cee-devis-entreprise-role-actif-incitatif-date-engagement-b2b": [
   {
     q: "Qu'est-ce que le rôle actif et incitatif dans les CEE ?",
