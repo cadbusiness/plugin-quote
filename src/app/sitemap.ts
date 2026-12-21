@@ -148,6 +148,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/delai-intervention-garanti-gti-gtr-penalites-contrat-maintenance-devis-b2b": "2026-12-09",
   "/blog/declaration-reach-svhc-rohs-scip-fournisseur-devis-b2b": "2026-12-09",
   "/outils/calculateur-gti-gtr-penalites-maintenance": "2026-12-09",
+  "/blog/repondre-marche-public-procedure-adaptee-criteres-notation-prix-memoire-technique-b2b": "2026-12-09",
+  "/outils/simulateur-notation-offre-marche-public": "2026-12-09",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",
