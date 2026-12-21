@@ -199,6 +199,7 @@ export const BLOG_TOOL_GARANTIE_RESTITUTION_ACOMPTE = "/outils/calculateur-garan
 export const BLOG_TOOL_COUT_ESSAI_PRET_MATERIEL = "/outils/calculateur-cout-essai-pret-materiel-demonstration";
 export const BLOG_TOOL_PRIX_PLANCHER_ENCHERE_INVERSEE = "/outils/calculateur-prix-plancher-enchere-inversee-alignement";
 export const BLOG_TOOL_PLAN_PAIEMENT_ECHELONNE = "/outils/simulateur-plan-paiement-echelonne-client-en-retard";
+export const BLOG_TOOL_AVIS_PENALITE_LOGISTIQUE = "/outils/verificateur-avis-penalite-logistique-distributeur";
 
 export type BlogTool = {
   href: string;
@@ -308,6 +309,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     122: "Cent vingt-deux",
     123: "Cent vingt-trois",
     124: "Cent vingt-quatre",
+    125: "Cent vingt-cinq",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1058,9 +1060,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Facture, dates, acompte, échéances et taux : échéancier daté, pénalités, coût de portage, comparaison avec le plan du client et 24 échéances.",
     tags: ["funnel","relances"],
   },
+  {
+    href: BLOG_TOOL_AVIS_PENALITE_LOGISTIQUE,
+    title: "Vérificateur d'avis de pénalité logistique : plafond de 2 %, délai d'un an, preuves, rupture de stock, déduction d'office et réponse au distributeur",
+    text: "Valeur commandée, manquants, retards, dates et contenu de l'avis : plafond de 2 %, délai d'un an, montant défendable et dix contrôles.",
+    tags: ["catalogue","relances"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "penalites-logistiques-distributeur-article-l441-17-plafond-deduction-d-office-fournisseur-devis-b2b",
+    path: "/blog/penalites-logistiques-distributeur-article-l441-17-plafond-deduction-d-office-fournisseur-devis-b2b",
+    title: "Pénalités logistiques d'un distributeur : ce que dit l'article L441-17 (plafond de 2 %, preuve, délai d'un an, déduction d'office interdite) et ce que le fournisseur doit écrire avant de signer",
+    description: "Un distributeur vous envoie un avis de pénalité logistique, ou retient directement une somme sur votre facture. Ce que dit l'article L441-17 du code de commerce (plafond de 2 % de la catégorie, preuve du manquement et du préjudice, rupture de stock, délai d'un an, déduction d'office interdite, délai de paiement), la décision du Conseil constitutionnel du 30 avril 2024 sur la marge d'erreur, le guide de la CEPC, un exemple chiffré chez un fabricant de peintures et un vérificateur gratuit.",
+    publishedAt: "2026-12-16",
+    readingMinutes: 34,
+    tags: ["catalogue","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "facture-impayee-entre-commercants-recouvrement-creances-commerciales-incontestees-ou-injonction-de-payer-devis-b2b",
+    path: "/blog/facture-impayee-entre-commercants-recouvrement-creances-commerciales-incontestees-ou-injonction-de-payer-devis-b2b",
+    title: "Facture impayée entre commerçants en 2027 : la nouvelle procédure de recouvrement des créances commerciales incontestées ou l'injonction de payer, avec le calendrier, les coûts connus et le dossier de preuve à préparer dès le devis",
+    description: "Un client commerçant ne paie pas votre facture et ne conteste rien. Ce que change la loi du 23 avril 2026 (commandement de payer signifié par un commissaire de justice, un mois pour payer ou contester, procès-verbal de non-contestation rendu exécutoire par le greffier), ce qui reste de l'injonction de payer depuis le 1er septembre 2026 (signification en trois mois, titre exécutoire après deux mois), pourquoi les petites créances ne sont plus ouvertes entre commerçants, un calendrier comparé sur une facture de 7 344 € et le dossier à préparer dès le devis.",
+    publishedAt: "2026-12-16",
+    readingMinutes: 32,
+    tags: ["funnel","relances"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisListe,
+    pinned: false,
+  },
   {
     slug: "plan-de-paiement-echelonne-delai-de-grace-client-en-retard-reconnaissance-de-dette-devis-b2b",
     path: "/blog/plan-de-paiement-echelonne-delai-de-grace-client-en-retard-reconnaissance-de-dette-devis-b2b",

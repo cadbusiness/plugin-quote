@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "penalites-logistiques-distributeur-article-l441-17-plafond-deduction-d-office-fournisseur-devis-b2b": [
+  {
+    q: "Le plafond de 2 % se calcule sur quoi exactement ?",
+    a: "Sur la valeur des produits commandés relevant de la catégorie où le manquement a été constaté. Pas sur la valeur livrée, et pas sur tout votre chiffre avec le client. La loi ne dit pas sur quelle période : écrivez-le dans la convention, le mois étant le plus courant.",
+  },
+  {
+    q: "Le distributeur peut-il retenir la pénalité sur ma facture ?",
+    a: "Non. L'article L441-17 interdit de déduire d'office les pénalités du montant de votre facture. Après accord, une compensation reste possible si la créance est certaine, liquide et exigible. Une pénalité que vous contestez ne l'est pas.",
+  },
+  {
+    q: "Que faire si l'avis ne contient aucun détail ?",
+    a: "Contestez par écrit en rappelant que la preuve du manquement et celle du préjudice doivent être apportées en même temps que l'avis, et demandez les éléments de la liste de la CEPC : commandes, dates, codes GTIN, quantités, créneaux.",
+  },
+  {
+    q: "Un retard de livraison justifie-t-il une pénalité ?",
+    a: "Seulement s'il a entraîné une rupture de stock, ou si le distributeur démontre et documente par écrit un préjudice. Un retard au quai sans conséquence en rayon ne suffit pas.",
+  },
+  {
+    q: "Mon client peut-il me réclamer un incident de l'an dernier ?",
+    a: "Pas s'il est survenu plus d'un an avant. Comptez l'année à partir de la date de l'avis : dans notre exemple, avant le mercredi 3 décembre 2025, plus rien.",
+  },
+  {
+    q: "Quel délai ai-je pour contester ?",
+    a: "La loi parle d'un délai raisonnable. La convention fixe souvent un nombre de jours. Pour une PME, la CEPC recommande des délais plus longs. Répondez dans le délai, par écrit, même si c'est pour demander les pièces.",
+  },
+  {
+    q: "Mon client est un grossiste : l'article L441-17 s'applique-t-il ?",
+    a: "Non, il exclut les grossistes au sens du II de l'article L441-4, qui renvoie à la définition de l'article L441-1-2. La pénalité reste soumise à l'article 1231-5 du code civil : le juge peut la réduire si elle est manifestement excessive.",
+  },
+  {
+    q: "Puis-je moi aussi pénaliser le distributeur ?",
+    a: "Oui, l'article L441-18 le prévoit : pénalités proportionnées au préjudice, dans la limite de 2 % de la valeur, au sein de la commande, de la catégorie concernée. La preuve est à votre charge.",
+  },
+  {
+    q: "Que se passe-t-il si le distributeur ne respecte pas ces règles ?",
+    a: "Il engage sa responsabilité (article L442-1, I, 3°) et doit réparer votre préjudice. Le ministre ou le ministère public peuvent demander une amende civile (article L442-4). Vous seul pouvez demander la nullité de la clause et la restitution.",
+  },
+  {
+    q: "QuoteBuilder peut-il suivre mes avis de pénalité ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis, avant la vente. Il ne reçoit pas les avis, ne calcule pas de plafond et ne suit pas les factures. Il permet de demander dès la demande de devis le type de client et les exigences logistiques, puis de garder ces réponses en notes internes.",
+  },
+  ],
+  "facture-impayee-entre-commercants-recouvrement-creances-commerciales-incontestees-ou-injonction-de-payer-devis-b2b": [
+  {
+    q: "La nouvelle procédure est-elle déjà ouverte ?",
+    a: "Selon la CNCJ, elle entre en vigueur à la date fixée par un arrêté du ministre de la Justice, et au plus tard le 31 décembre 2026. Nous n'avons pas lu cet arrêté. Demandez au commissaire de justice avant de lancer un dossier.",
+  },
+  {
+    q: "Faut-il passer devant un juge ?",
+    a: "Non, pas au départ. Le commissaire de justice signifie le commandement, constate l'absence de paiement et de contestation, et le greffier du tribunal de commerce rend le procès-verbal exécutoire après avoir vérifié la procédure. Le juge n'intervient que si le débiteur forme opposition, ou si le créancier agit en justice après une contestation.",
+  },
+  {
+    q: "Qui paie les frais ?",
+    a: "La loi met les frais de la nouvelle procédure à la charge du débiteur (article L126-5). Le montant des actes dépend d'un arrêté tarifaire que nous n'avons pas lu. Pour l'injonction de payer devant le tribunal de commerce, les frais de greffe sont de 33,47 €, plus le coût de la signification.",
+  },
+  {
+    q: "Y a-t-il un montant minimum ou maximum ?",
+    a: "La CNCJ indique qu'aucun plafond de montant n'est prévu pour la nouvelle procédure. Les textes lus ne fixent pas non plus de minimum.",
+  },
+  {
+    q: "Mon client est un artisan en nom propre : puis-je l'utiliser ?",
+    a: "Seulement s'il a aussi la qualité de commerçant, selon la CNCJ. Les deux parties doivent être commerçantes. Sinon, utilisez l'injonction de payer, et la procédure des petites créances si la créance ne dépasse pas 5 000 €.",
+  },
+  {
+    q: "Que se passe-t-il si le client conteste ?",
+    a: "Une contestation dans le mois du commandement met fin à la procédure. Vous gardez le droit d'agir en justice, par exemple par une injonction de payer ou une assignation.",
+  },
+  {
+    q: "Puis-je encore utiliser les petites créances entre commerçants ?",
+    a: "Non. L'article L125-1 exclut désormais les créances ayant fait l'objet d'une facturation entre commerçants, même sous 5 000 €.",
+  },
+  {
+    q: "Combien de temps ai-je pour faire signifier une injonction de payer ?",
+    a: "Trois mois à compter de la date de l'ordonnance, depuis le 1er septembre 2026 (article 1411). Avant, c'était six mois. Passé ce délai, l'ordonnance est non avenue.",
+  },
+  {
+    q: "Le commandement de payer interrompt-il la prescription ?",
+    a: "Les textes que nous avons lus ne le disent pas. Ne laissez pas une facture approcher des cinq ans de l'article L110-4 en comptant sur lui.",
+  },
+  {
+    q: "QuoteBuilder peut-il relancer mes factures impayées ?",
+    a: "Non. QuoteBuilder reçoit et qualifie les demandes de devis, avant la vente. Il n'y a ni facture, ni relance de paiement, ni suivi d'échéance. Il permet de demander dès le devis la société, sa forme et la personne qui valide, et de garder ces informations en notes internes.",
+  },
+  ],
   "plan-de-paiement-echelonne-delai-de-grace-client-en-retard-reconnaissance-de-dette-devis-b2b": [
   {
     q: "Un client peut-il m'imposer un délai de paiement ?",
