@@ -1793,6 +1793,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-18",
   },
+  {
+    path: "/blog/montage-installation-mise-en-service-frais-attente-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-21",
+  },
+  {
+    path: "/blog/intervention-nuit-week-end-jour-ferie-majoration-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-21",
+  },
+  {
+    path: "/outils/calculateur-montage-installation-frais-attente-devis",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-21",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "montage-installation-mise-en-service-frais-attente-devis-b2b": [
+  {
+    q: "Faut-il obligatoirement séparer la fourniture et le montage sur un devis B2B ?",
+    a: "La loi n'interdit pas un prix global, mais l'article L. 441-9 du code de commerce exige une facturation précise des produits vendus et des services rendus. En pratique, séparer la fourniture de la pose protège votre trésorerie si le chantier est décalé après livraison et rend les aléas de site beaucoup plus faciles à justifier.",
+  },
+  {
+    q: "Peut-on facturer des heures d'attente si l'équipe est bloquée à l'entrée du site client ?",
+    a: "Oui, à condition que le tarif horaire d'attente d'équipe ait été annoncé dans le devis accepté (article 1103 du code civil) et que vous puissiez prouver le blocage (fiche d'attente signée sur place, mail horodaté envoyé le jour même, photos).",
+  },
+  {
+    q: "L'équipe peut-elle repartir si le chantier n'est pas prêt ?",
+    a: "Oui, si le manquement du client est suffisamment grave pour empêcher une pose conforme ou sûre (absence de plan de prévention requis, zone occupée, absence d'énergie indispensable). L'article 1219 du code civil autorise à suspendre l'exécution dans ce cas, à condition d'en laisser une trace écrite claire et d'agir de bonne foi (article 1104).",
+  },
+  {
+    q: "Quel délai de prévenance prévoir pour un report sans frais ?",
+    a: "Un délai de 5 jours ouvrés avant la date prévue est un bon standard en B2B industriel. Il laisse assez de marge pour réaffecter deux techniciens sur un autre dossier et annuler une nacelle ou un hôtel sans frais. Sur des chantiers lourds (grue, équipe de 4 personnes), 10 jours ouvrés sont plus réalistes.",
+  },
+  {
+    q: "Quand le plan de prévention écrit est-il obligatoire avant la pose ?",
+    a: "Selon l'article R. 4512-7 du code du travail, le plan de prévention doit être établi par écrit avant le début des travaux dès que l'opération représente au moins 400 heures prévisibles sur 12 mois, ou quelle que soit la durée lorsque les travaux figurent sur la liste des travaux dangereux fixée par arrêté. Dans tous les cas de risques d'interférence, une inspection commune préalable et une analyse des risques s'imposent (article R. 4512-6).",
+  },
+  {
+    q: "Les frais d'attente et le forfait de replanification sont-ils soumis à la TVA ?",
+    a: "Oui. Lorsqu'ils sont facturés en exécution des conditions prévues au devis en contrepartie de la mobilisation ou du deuxième déplacement de votre équipe, ils entrent dans la base d'imposition à la TVA (articles 256 et 266 du code général des impôts), au taux normal de 20 % (article 278) dans le cas général en France métropolitaine.",
+  },
+  {
+    q: "Quelle différence entre la fin du montage et la mise en service ?",
+    a: "Le montage couvre l'assemblage mécanique, la fixation et le raccordement prévus. La mise en service couvre la mise sous tension, les réglages, les tests fonctionnels (à vide ou en charge selon le devis) et la vérification que l'équipement fonctionne comme convenu avant remise des clés. Décrire les deux étapes évite d'interminables demandes de réglages gratuits après départ.",
+  },
+  {
+    q: "Que faire si le client refuse de signer le procès-verbal de mise en service sans motif sérieux ?",
+    a: "Notez les essais réalisés, la date et le fait que l'équipement est opérationnel, puis envoyez le procès-verbal par mail le jour même en laissant un délai court (par exemple 5 jours ouvrés) pour formuler des réserves écrites précises. Au-delà, la mise en exploitation effective du matériel par le client constitue un élément factuel utile en cas de contestation.",
+  },
+  {
+    q: "Comment facturer si le client demande sur place une tâche non prévue au devis ?",
+    a: "Ne faites pas exécuter de travaux hors périmètre « pour rendre service » sans trace écrite. Faites valider par mail ou sur bon de régie signé le nombre d'heures estimé et le taux horaire avant d'engager la tâche, afin d'éviter toute contestation au moment de la facture.",
+  },
+  {
+    q: "QuoteBuilder permet-il de signer le procès-verbal de mise en service ou de facturer l'attente ?",
+    a: "Non. QuoteBuilder ne gère ni versions de devis, ni signature en ligne, ni facturation, ni PV de chantier. Son rôle se situe avant le devis contractuel : collecter les plans, les dimensions et les contraintes d'accès via votre formulaire public, puis organiser le suivi commercial de la demande.",
+  },
+  ],
+  "intervention-nuit-week-end-jour-ferie-majoration-devis-b2b": [
+  {
+    q: "Existe-t-il un taux légal obligatoire de majoration à facturer au client B2B de nuit ou le dimanche ?",
+    a: "Non. En France, le code du travail encadre les contreparties dues aux salariés, pas le prix de vente facturé à un client professionnel. Entre entreprises, le taux de majoration est librement fixé dans le devis accepté (article 1103 du code civil).",
+  },
+  {
+    q: "Quelle plage horaire utiliser sur un devis pour définir le « travail de nuit » ?",
+    a: "Appuyez-vous sur le repère clair de l'article L. 3122-2 du code du travail (période d'au moins neuf heures consécutives incluant minuit à 5 heures, comprise entre 21 heures et 7 heures). Indiquer « de 21 h 00 à 6 h 00 » sur votre devis est simple, lisible et aligné avec les usages industriels.",
+  },
+  {
+    q: "Faut-il appliquer la majoration sur les pièces de rechange posées de nuit ?",
+    a: "Non, c'est fortement déconseillé. Une pièce prise sur votre stock ne vous coûte pas 50 % plus cher à 22 h. Limiter la majoration à la main-d'œuvre rend votre devis crédible et réduit fortement les discussions avec les acheteurs.",
+  },
+  {
+    q: "Peut-on cumuler majoration de nuit et majoration de dimanche ?",
+    a: "Sur un devis B2B, évitez le cumul automatique qui donne des taux de +150 % difficiles à faire accepter. Indiquez plutôt dans votre clause que les paliers ne se cumulent pas et que le taux le plus élevé s'applique (+100 % sur toute la plage dimanche et jours fériés).",
+  },
+  {
+    q: "Comment facturer un dépannage urgent qui n'a duré que 40 minutes un dimanche soir ?",
+    a: "Prévoyez une tranche minimale facturée (2 ou 3 heures) plus un forfait de déclenchement. Sans cette règle écrite, mobiliser un technicien d'astreinte pour moins d'une heure sur place est systématiquement déficitaire.",
+  },
+  {
+    q: "Que faire si le client a appelé en urgence sans avoir signé le barème majoré au préalable ?",
+    a: "L'article 1165 du code civil vous permet, dans un contrat de prestation de services sans accord préalable sur le prix, de fixer le montant en le motivant de manière raisonnable en cas de contestation. Néanmoins, envoyer un court mail ou SMS d'accord avant de prendre la route reste le meilleur réflexe pour sécuriser le paiement.",
+  },
+  {
+    q: "Comment présenter les heures majorées sur la facture pour être conforme ?",
+    a: "Séparez sur des lignes distinctes les heures normales, les heures majorées (avec le nombre d'heures et le prix unitaire HT), le forfait de déclenchement éventuel et les pièces, conformément aux mentions exigées par l'article L. 441-9 du code de commerce.",
+  },
+  {
+    q: "Les majorations de nuit et les forfaits d'astreinte sont-ils soumis à la TVA ?",
+    a: "Oui. Ils font partie intégrante de la contrepartie de la prestation de services (articles 256 et 266 du code général des impôts) et suivent le taux normal de TVA de 20 % (article 278) dans le cas général B2B en France métropolitaine.",
+  },
+  {
+    q: "Le client peut-il imposer une intervention de nuit après signature d'un devis chiffré en journée ?",
+    a: "Non, pas au même prix. Le devis signé fixe les conditions convenues (article 1103 du code civil). Si le client demande ensuite de passer hors heures ouvrées, cela constitue une modification du contrat qui suppose votre accord et la validation écrite du surcoût.",
+  },
+  {
+    q: "QuoteBuilder calcule-t-il automatiquement les majorations de nuit ou de week-end ?",
+    a: "Non. QuoteBuilder ne dispose pas de moteur de majoration horaire automatique ni de calcul de TVA. Il vous permet en revanche de capter la contrainte horaire du prospect dès le formulaire public, d'alerter votre équipe dès la soumission et de préparer un devis contractuel juste du premier coup.",
+  },
+  ],
   "frais-de-port-franco-emballage-transfert-risques-devis-b2b": [
   {
     q: "Le franco de port transfère-t-il automatiquement les risques du transport au vendeur ?",

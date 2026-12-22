@@ -378,6 +378,9 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Calculateur d'échantillon, maquette ou prototype payant déductible sur devis B2B : https://www.quotebuilder.co/outils/calculateur-echantillon-prototype-deductible-devis
 - Frais de port, franco de port, emballage et transfert des risques dans un devis B2B : ce que disent le code de commerce, le code civil et l'article 267 du CGI : https://www.quotebuilder.co/blog/frais-de-port-franco-emballage-transfert-risques-devis-b2b
 - Calculateur de franco de port, frais d'emballage et TVA sur devis B2B : https://www.quotebuilder.co/outils/calculateur-franco-frais-port-emballage-devis
+- Montage, installation sur site et mise en service sur un devis B2B : accès, frais d'attente et décalage : https://www.quotebuilder.co/blog/montage-installation-mise-en-service-frais-attente-devis-b2b
+- Intervention de nuit, le week-end ou un jour férié sur un devis B2B : majorations, astreinte et déplacement : https://www.quotebuilder.co/blog/intervention-nuit-week-end-jour-ferie-majoration-devis-b2b
+- Calculateur de montage, mise en service et frais d'attente sur site (devis B2B) : https://www.quotebuilder.co/outils/calculateur-montage-installation-frais-attente-devis
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 
