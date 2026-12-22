@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "echantillon-prototype-maquette-payants-avant-commande-devis-b2b": [
+  {
+    q: "Peut-on facturer un échantillon ou un prototype avant la commande ?",
+    a: "Oui. Entre professionnels, rien n'impose d'offrir un échantillon sur mesure, une maquette ou un prototype. Il suffit d'annoncer le prix avant de fabriquer et de faire accepter un devis dédié (articles 1103 et 1113 du code civil), puis d'émettre la facture dès la livraison du prototype (article L. 441-9 du code de commerce).",
+  },
+  {
+    q: "Comment déduire le prix du prototype sur la commande finale sans erreur de TVA ?",
+    a: "Le prototype livré est facturé normalement avec la TVA applicable. Lorsque la commande ferme intervient dans les conditions écrites (seuil et délai respectés), la réduction convenue apparaît sur la facture de la commande finale en diminution de la base hors taxes (la TVA est alors calculée sur le net HT facturé, conformément à la réduction de prix directement liée à l'opération visée à l'article L. 441-9 du code de commerce). En cas de doute sur l'écriture comptable ou un changement de taux de TVA, validez le schéma avec votre expert-comptable.",
+  },
+  {
+    q: "Que se passe-t-il si le prospect valide le prototype mais ne passe jamais commande ?",
+    a: "Si le prototype a fait l'objet d'un devis accepté et facturé, le montant payé vous reste acquis. En revanche, vous ne pouvez pas forcer le prospect à commander la série ni réclamer la marge perdue sur la série, car les négociations précontractuelles restent libres (article 1112 du code civil).",
+  },
+  {
+    q: "Combien d'allers-retours de retouches faut-il inclure dans le prix ?",
+    a: "En pratique, prévoir un seul aller-retour d'ajustement mineur (petite reprise de cote ou de perçage sans changement de matière ni d'outillage) rassure le prospect sans ouvrir un puits sans fond. Toute modification majeure ou deuxième itération doit passer par un devis complémentaire.",
+  },
+  {
+    q: "Le prototype payé par le prospect lui donne-t-il droit aux plans et aux fichiers machine ?",
+    a: "Non, pas automatiquement pour les fichiers de fabrication et les outillages, à condition de préciser ce point clairement. Payer un exemplaire physique pour essai n'équivaut pas à acheter l'ingénierie, les programmes FAO ou le gabarit. Écrivez expressément dans le devis que seuls les exemplaires livrés sont cédés et que les fichiers et outillages restent votre propriété sauf cession facturée à part.",
+  },
+  {
+    q: "Que faire si le prospect montre mon prototype à un concurrent pour faire baisser les prix ?",
+    a: "L'article 1112-2 du code civil engage la responsabilité de celui qui utilise ou divulgue sans autorisation une information confidentielle obtenue pendant les négociations. Pour pouvoir agir utilement, il faut pouvoir prouver ce qui a été transmis et son caractère confidentiel : d'où l'intérêt de la mention sur le devis, sur les plans remis et sur le bon de livraison, voire d'un NDA dédié pour les pièces stratégiques.",
+  },
+  {
+    q: "Quelle différence entre un prototype payant et une vente à l'essai ?",
+    a: "Dans une vente à l'essai (article 1588 du code civil), la vente globale est présumée conclue sous condition suspensive : si l'essai ne convient pas, la vente n'a pas lieu. Séparer un devis ferme de prototype (dû quel que soit le résultat commercial) et une commande de série ultérieure évite toute ambiguïté sur le paiement de la phase de mise au point.",
+  },
+  {
+    q: "Faut-il facturer le prototype au coût de revient exact, en dessous ou avec marge ?",
+    a: "Les trois options se défendent selon votre marché. Facturer au-dessus du coût de revient protège entièrement votre atelier et filtre fortement les demandes peu mûres. Facturer légèrement en dessous (par exemple 75 % à 80 % du coût de revient) tout en le rendant déductible au-dessus d'un seuil de série facilite souvent l'accord commercial tout en coupant l'essentiel de la perte annuelle sur les dossiers non transformés.",
+  },
+  {
+    q: "Que prévoir si le prospect fournit la matière première du prototype ?",
+    a: "Appuyez-vous sur la distinction de l'article 1787 du code civil et écrivez dans le devis la quantité de matière à livrer (incluant une marge pour essais et chutes), la date de réception attendue et la règle sur les rebuts de mise au point, afin que la casse normale d'essai ne soit pas contestée.",
+  },
+  {
+    q: "QuoteBuilder peut-il facturer le prototype ou calculer sa déduction ?",
+    a: "Non. QuoteBuilder ne génère ni facture, ni calcul de TVA, ni déduction automatique entre deux devis. Il vous sert en amont à recueillir les plans, les volumes de série visés et le besoin de prototype dès la demande entrante, puis à suivre le dossier en équipe (statuts, notes internes, relances).",
+  },
+  ],
+  "materiel-occasion-reconditionne-reprise-ancien-materiel-devis-b2b": [
+  {
+    q: "La garantie des vices cachés s'applique-t-elle au matériel d'occasion en B2B ?",
+    a: "Oui. L'article 1641 du code civil ne distingue pas entre matériel neuf et matériel d'occasion. Un défaut caché, antérieur à la vente, qui rend la machine impropre à l'usage attendu (au-delà de l'usure normale d'un matériel de cet âge et de ce prix) ouvre en principe l'action en garantie dans un délai de deux ans à compter de la découverte du vice (article 1648).",
+  },
+  {
+    q: "Une clause « vendu en l'état, sans garantie » protège-t-elle un vendeur professionnel ?",
+    a: "Rarement seule, et pas face à n'importe quel acheteur. D'après l'article 1602 du code civil, une clause vague ou ambiguë s'interprète contre le vendeur. De plus, l'article 1643 ne permet d'écarter la garantie des vices cachés que si le vendeur ignorait le vice : en pratique, une clause d'exclusion entre professionnels n'est généralement admise que si l'acheteur est un professionnel de même spécialité technique. Mieux vaut rédiger une fiche d'état détaillée et une garantie contractuelle claire.",
+  },
+  {
+    q: "Peut-on déduire le montant de la reprise directement sur la facture de vente pour simplifier ?",
+    a: "Non. L'article 266 (1, a) du code général des impôts inclut dans la base d'imposition TVA toutes les sommes, valeurs et biens reçus en contrepartie de la vente. Réduire le HT de la vente du montant de la reprise minore la TVA collectée sur la vente et prive le client de sa facture de cession (article L. 441-9 du code de commerce). Il faut deux factures séparées, même si le paiement final ne porte que sur la différence TTC.",
+  },
+  {
+    q: "Qui doit émettre la facture pour l'ancien matériel repris ?",
+    a: "C'est le client qui vous vend son ancien matériel qui doit émettre la facture de cession (articles L. 441-9 du code de commerce et 289 du CGI), puisqu'il cède un bien dans le cadre de son activité professionnelle. Vous êtes tenu de la réclamer. Si le client n'est pas assujetti à la TVA ou relève d'un cas particulier, vérifiez le justificatif comptable et le régime TVA avec votre expert-comptable.",
+  },
+  {
+    q: "Quelle différence écrire entre « occasion », « occasion révisée » et « reconditionné » ?",
+    a: "« Occasion » décrit simplement un bien de seconde main. « Occasion révisée » implique un contrôle fonctionnel et un entretien courant. « Reconditionné » renvoie à une remise en état plus poussée avec contrôle complet et remplacement de pièces usées. Dans tous les cas, ne laissez pas le mot seul : listez précisément sur le devis les opérations effectuées et les éléments non remplacés.",
+  },
+  {
+    q: "Que faire si l'ancien matériel est abîmé entre la signature du devis et l'enlèvement ?",
+    a: "Si votre devis contient une clause subordonnant la valeur de reprise à l'état constaté lors de l'enlèvement (appuyée sur des photos et un relevé d'heures datés de la visite), vous pouvez ajuster le prix de reprise à hauteur du coût de remise en état ou annuler la reprise sans annuler la vente principale. Sans clause écrite, la renégociation est beaucoup plus difficile (article 1193 du code civil).",
+  },
+  {
+    q: "Comment éviter de reprendre un matériel encore en crédit-bail ou gagé ?",
+    a: "Insérez dans le devis une déclaration par laquelle le client certifie être propriétaire exclusif du matériel repris, libre de tout gage, crédit-bail en cours ou réserve de propriété, et demandez avant l'enlèvement une copie de la facture d'achat initiale ou de l'attestation de fin de financement.",
+  },
+  {
+    q: "Un défaut visible à la livraison peut-il être réclamé plus tard comme vice caché ?",
+    a: "Non, d'après l'article 1642 du code civil, le vendeur n'est pas tenu des vices apparents dont l'acheteur a pu se convaincre lui-même. Faire signer un procès-verbal de livraison contradictoire avec essai rapide et relevé des éventuelles traces d'usage protège les deux parties.",
+  },
+  {
+    q: "Faut-il indiquer la TVA sur la reprise si mon client est une entreprise ?",
+    a: "Si votre client est un assujetti à la TVA qui cède une immobilisation ayant ouvert droit à déduction (cas courant d'un chariot élévateur ou d'une machine-outil en entreprise), sa facture de cession porte la TVA au taux normal (20 %). D'autres cas existent (véhicule de tourisme sans droit à déduction, vendeur en franchise en base, régime de la marge) : vérifiez toujours le régime avec votre expert-comptable avant d'arrêter le montant TTC de la soulte.",
+  },
+  {
+    q: "QuoteBuilder gère-t-il les deux factures vente et reprise ou le calcul de la TVA ?",
+    a: "Non. QuoteBuilder ne génère ni facture ni calcul de TVA. Il vous aide en amont à recueillir dans le formulaire de demande de devis les caractéristiques du matériel souhaité, l'année, le compteur d'heures et une photo de l'ancien matériel à reprendre, puis à suivre le dossier en équipe.",
+  },
+  ],
   "livraison-partielle-facturation-partielle-devis-b2b": [
   {
     q: "Le client peut-il refuser une livraison partielle si le devis ne dit rien ?",
