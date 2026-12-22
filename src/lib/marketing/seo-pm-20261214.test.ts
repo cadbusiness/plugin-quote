@@ -51,7 +51,7 @@ const TOOL_TITLE =
   "Calculateur du coût d'un essai de matériel avant commande : prêt, location d'essai ou vente à l'essai, coût par commande gagnée et points à écrire";
 const TOOL_TEXT =
   "Prix, marge, machine de démonstration, transport, heures, usure, loyer et transformation : coût par commande gagnée, dates, régime, casse, assurance et clause du devis.";
-const HUB_122 = "Cent trente-deux outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_122 = "Cent trente-trois outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_121 = "Cent vingt et un outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { label: string; statut: string; texte: string };
@@ -99,7 +99,7 @@ function C(result: Resultat, label: string) {
 assert.equal(SLUG, "calculateur-cout-essai-pret-materiel-demonstration");
 assert.equal(BLOG_TOOL_COUT_ESSAI_PRET_MATERIEL, TOOL_PATH);
 assert.equal(BLOG_TOOL_GARANTIE_RESTITUTION_ACOMPTE, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[15]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[17]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["funnel", "relances"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisDetail);
@@ -155,10 +155,10 @@ assert.ok(outilsHub.includes("calculateur du coût d'un essai de matériel avant
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 132);
-assert.equal(BLOG_POSTS.length, 152);
+assert.equal(BLOG_TOOLS.length, 133);
+assert.equal(BLOG_POSTS.length, 154);
 assert.equal(outilsHubIntro(), HUB_122);
-assert.equal(outilsHubIntro(132), outilsHubIntro());
+assert.equal(outilsHubIntro(133), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(121), HUB_121);
 

@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "eco-participation-rep-deee-pmcb-mention-devis-b2b": [
+  {
+    q: "L'éco-participation doit-elle apparaître sur un devis B2B ?",
+    a: "Pour les EEE ménagers, l'article L. 541-10-20 I impose de faire apparaître le coût unitaire sur les factures, en sus du prix unitaire. Le devis n'est pas une facture, mais la même présentation évite les écarts.",
+  },
+  {
+    q: "Peut-on accorder une remise sur l'éco-participation ?",
+    a: "Pour les EEE ménagers, non : le coût « ne peut faire l'objet de réfaction ». Pour l'ameublement, l'obligation de l'article L. 541-10-21 a pris fin au 1er janvier 2026. Pour les PMCB, cela dépend du contrat type et des CGV (R. 543-290-3).",
+  },
+  {
+    q: "La règle d'affichage séparé vaut-elle pour les EEE professionnels ?",
+    a: "L'article L. 541-10-20 I vise les EEE ménagers. Les EEE professionnels relèvent de la filière (L. 541-10-1 5°), mais pas de cette obligation d'affichage. Les afficher à part reste une bonne pratique.",
+  },
+  {
+    q: "L'éco-participation est-elle soumise à la TVA ?",
+    a: "Oui. Elle fait partie des sommes reçues en contrepartie, et l'article 267 I 1° du CGI inclut dans la base les impôts, taxes, droits et prélèvements de toute nature. Taux normal de 20 % (article 278), sauf régime particulier.",
+  },
+  {
+    q: "Qu'est-ce que l'identifiant unique ?",
+    a: "C'est l'identifiant délivré par l'autorité administrative aux producteurs soumis à la REP qui s'enregistrent auprès d'elle (article L. 541-10-13). La liste des producteurs enregistrés est publiée.",
+  },
+  {
+    q: "Qui paie l'éco-participation dans une chaîne de revente ?",
+    a: "Le producteur au sens de la REP verse la contribution à son éco-organisme. Pour les EEE ménagers, les acheteurs successifs la répercutent à l'identique jusqu'au client final.",
+  },
+  {
+    q: "La reprise des anciens équipements est-elle gratuite ?",
+    a: "L'article L. 541-10-8 I prévoit une reprise sans frais, dans la limite de la quantité et du type de produit vendu, lorsque l'obligation s'applique. La dépose au-delà peut être chiffrée à part.",
+  },
+  {
+    q: "Faut-il informer le client des modalités de reprise ?",
+    a: "Oui, lorsque l'obligation s'applique : l'utilisateur final est informé lors de sa commande (L. 541-10-8 I), avant la conclusion de la vente, y compris à distance (R. 541-163).",
+  },
+  {
+    q: "L'éco-participation ameublement doit-elle encore être affichée séparément ?",
+    a: "L'article L. 541-10-21 s'appliquait « Jusqu'au 1er janvier 2026 ». Depuis, cet article n'impose plus l'affichage séparé pour les éléments d'ameublement.",
+  },
+  {
+    q: "QuoteBuilder calcule-t-il l'éco-participation ou la TVA ?",
+    a: "Non. Il n'y a ni facture ni calcul de TVA dans QuoteBuilder, ni gestion des filières REP. Il sert à recueillir les demandes, les quantités et les pièces jointes avant le devis final.",
+  },
+  ],
+  "consigne-palettes-emballages-reutilisables-restitution-devis-b2b": [
+  {
+    q: "La consigne des palettes doit-elle apparaître sur un devis B2B ?",
+    a: "Ce n'est pas une mention imposée par les textes cités ici, mais c'est utile. Si la consigne représente une somme importante, le client doit la connaître avant d'accepter, et l'article 1112-1 du Code civil vise les informations déterminantes pour le consentement.",
+  },
+  {
+    q: "La consigne est-elle soumise à la TVA ?",
+    a: "Au départ, elle peut être exclue de la base d'imposition, à condition que la TVA ne soit pas facturée dessus (article 267 III du CGI). Si les emballages ne sont pas rendus au terme du délai, elle doit être incorporée dans la base.",
+  },
+  {
+    q: "Quel délai de restitution faut-il prévoir ?",
+    a: "L'article 267 III renvoie aux délais en usage dans la profession, sans fixer de nombre de jours. Écrivez un délai précis dans le devis ou les conditions générales, cohérent avec les usages de votre secteur.",
+  },
+  {
+    q: "Que se passe-t-il si le client ne rend pas les palettes ?",
+    a: "Le fournisseur peut garder la consigne correspondante, qui devient alors soumise à la TVA. Si la consigne ne couvre pas le préjudice, l'article 1231-1 du Code civil permet, s'il y a lieu, des dommages et intérêts pour inexécution ou retard.",
+  },
+  {
+    q: "Une palette usée normalement peut-elle entraîner la retenue de la consigne ?",
+    a: "Si le support est seulement mis à disposition, l'article 1884 du Code civil prévoit que l'emprunteur n'est pas tenu de la détérioration due au seul usage prévu, sans faute de sa part. Une casse due à une mauvaise utilisation est différente. Le devis doit dire quels défauts sont acceptés.",
+  },
+  {
+    q: "Qui est propriétaire des palettes consignées ?",
+    a: "Si les palettes sont prêtées, le fournisseur en reste propriétaire selon l'article 1877 du Code civil. Si elles sont vendues avec la marchandise, la propriété passe au client. Le devis doit préciser la situation.",
+  },
+  {
+    q: "Comment rembourser la consigne ?",
+    a: "Par avoir de déconsignation, par déduction sur une facture suivante ou par remboursement. Le mode de remboursement doit être indiqué au devis, avec la pièce justificative attendue, en général le bon de reprise signé.",
+  },
+  {
+    q: "La consigne peut-elle être remisée ?",
+    a: "La consigne n'est pas un prix de vente au départ, puisqu'elle doit être rendue avec le support. Il vaut mieux préciser qu'elle est hors remise, pour éviter un écart au moment de la déconsignation.",
+  },
+  {
+    q: "Quelle différence entre consigne d'emballage et stock en consignation ?",
+    a: "La consigne d'emballage concerne un support réutilisable livré avec la marchandise et rendu ensuite. Le stock en consignation concerne des marchandises déposées chez le client et facturées selon leur utilisation. Les deux sujets ont des règles de suivi différentes.",
+  },
+  {
+    q: "QuoteBuilder suit-il les palettes consignées ou les avoirs de déconsignation ?",
+    a: "Non. QuoteBuilder sert à recueillir et qualifier les demandes de devis. Il n'y a ni facture ni calcul de TVA, ni suivi natif des supports consignés ou des bons de reprise. Ces éléments restent gérés dans votre outil habituel.",
+  },
+  ],
   "location-materiel-professionnel-depot-garantie-bris-machine-devis-b2b": [
   {
     q: "1. Le dépôt de garantie sur une location de matériel professionnel est-il soumis à la TVA ?",

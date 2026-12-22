@@ -207,6 +207,7 @@ export const BLOG_TOOL_ECHANTILLON_PROTOTYPE_DEDUCTIBLE = "/outils/calculateur-e
 export const BLOG_TOOL_FRANCO_FRAIS_PORT_EMBALLAGE = "/outils/calculateur-franco-frais-port-emballage-devis";
 export const BLOG_TOOL_MONTAGE_INSTALLATION_ATTENTE = "/outils/calculateur-montage-installation-frais-attente-devis";
 export const BLOG_TOOL_LOCATION_MATERIEL_PROFESSIONNEL = "/outils/calculateur-devis-location-materiel-professionnel";
+export const BLOG_TOOL_ECO_PARTICIPATION_REP = "/outils/calculateur-eco-participation-deee-pmcb-devis";
 
 export type BlogTool = {
   href: string;
@@ -324,6 +325,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     130: "Cent trente",
     131: "Cent trente et un",
     132: "Cent trente-deux",
+    133: "Cent trente-trois",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1122,9 +1124,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Chiffrez un devis de location courte ou moyenne durée (loyer net, contribution bris de machine, transport, TVA, dépôt de garantie hors TVA), simulez un retour avec retard ou heures supplémentaires et copiez votre clause prête à l'emploi.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_ECO_PARTICIPATION_REP,
+    title: "Calculateur d'éco-participation DEEE et PMCB sur devis B2B",
+    text: "Présentez l'éco-participation séparément du prix des produits, appliquez une remise sur le prix produit uniquement, mesurez l'écart si la remise touche l'éco-participation et estimez ce qu'une éco-participation oubliée coûte sur une année. Les montants unitaires sont des hypothèses d'exemple, pas des barèmes officiels.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "eco-participation-rep-deee-pmcb-mention-devis-b2b",
+    path: "/blog/eco-participation-rep-deee-pmcb-mention-devis-b2b",
+    title: "Éco-participation REP sur un devis B2B : DEEE, PMCB, ameublement et mention à afficher",
+    description: "Comment présenter l'éco-participation REP (DEEE, PMCB, ameublement) sur un devis B2B : affichage séparé, réfaction interdite pour les EEE ménagers, fin de l'obligation ameublement au 1er janvier 2026, TVA et reprise 1 pour 1, avec un exemple chiffré et un calculateur gratuit.",
+    publishedAt: "2026-12-22",
+    readingMinutes: 22,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "consigne-palettes-emballages-reutilisables-restitution-devis-b2b",
+    path: "/blog/consigne-palettes-emballages-reutilisables-restitution-devis-b2b",
+    title: "Consigne des palettes et emballages réutilisables sur un devis B2B : restitution, délai et non-restitution",
+    description: "Comment présenter la consigne des palettes et emballages réutilisables sur un devis B2B : montant par support, délai de restitution, TVA exclue puis réintégrée si les emballages ne sont pas rendus, avoir de déconsignation, avec un exemple chiffré et des canevas.",
+    publishedAt: "2026-12-22",
+    readingMinutes: 22,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "location-materiel-professionnel-depot-garantie-bris-machine-devis-b2b",
     path: "/blog/location-materiel-professionnel-depot-garantie-bris-machine-devis-b2b",
