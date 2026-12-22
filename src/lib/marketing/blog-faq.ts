@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "location-materiel-professionnel-depot-garantie-bris-machine-devis-b2b": [
+  {
+    q: "1. Le dépôt de garantie sur une location de matériel professionnel est-il soumis à la TVA ?",
+    a: "Non lors de sa remise, tant qu'il conserve sa nature de sûreté destinée à être restituée au locataire en fin de contrat. Il ne constitue pas la contrepartie d'une prestation de services au sens des articles 256 et 266 du CGI. Il doit donc figurer sur une ligne distincte hors TVA, sous le total TTC du devis. En revanche, si une partie du dépôt est finalement affectée au paiement d'un loyer impayé, d'heures supplémentaires ou d'un forfait de nettoyage, la facture émise pour ces prestations reste soumise à la TVA au taux applicable.",
+  },
+  {
+    q: "2. Quelle est la différence entre un dépôt de garantie et un acompte sur un devis de location ?",
+    a: "L'acompte paie d'avance une fraction du loyer convenu : il s'impute sur la facture de location et déclenche l'exigibilité de la TVA dès son encaissement (article 269 du CGI pour les prestations de services). Le dépôt de garantie garantit la restitution du matériel en bon état et l'exécution du contrat : il n'est pas un paiement de loyer et a vocation à revenir intégralement au client si tout se passe bien.",
+  },
+  {
+    q: "3. Que se passe-t-il si le client abîme la machine pendant la location et refuse de payer ?",
+    a: "L'article 1732 du code civil pose une règle claire : le preneur « répond des dégradations ou des pertes qui arrivent pendant sa jouissance, à moins qu'il ne prouve qu'elles ont eu lieu sans sa faute. » Pour faire jouer cette règle efficacement, le loueur doit toutefois démontrer l'état du matériel au départ (d'où l'importance d'un procès-verbal contradictoire avec photos et relevé d'horamètre) et chiffrer le coût réel de remise en état (devis atelier ou constructeur).",
+  },
+  {
+    q: "4. Peut-on facturer une contribution bris de machine obligatoire sur le devis ?",
+    a: "La contribution bris de machine (renonciation à recours avec franchise) peut être proposée par défaut sur le devis, à condition d'être clairement chiffrée (taux, montant HT, franchise et exclusions) et de laisser au client professionnel la possibilité d'y renoncer s'il fournit avant le départ une attestation d'assurance « matériel loué » couvrant la valeur à neuf de la machine. L'important est la transparence avant signature (article 1112-1 du code civil).",
+  },
+  {
+    q: "5. Comment compter les jours de location : jours ouvrés ou jours calendaires ?",
+    a: "La loi ne fixe pas d'unité obligatoire en B2B : c'est votre devis qui décide. Dans le BTP et l'industrie, le standard est souvent le jour ouvré (5 jours par semaine, lundi au vendredi, avec forfait 8 heures/jour), sauf utilisation confirmée le week-end. Dans l'événementiel, la tarification se fait souvent au forfait week-end ou à la journée calendaire. L'erreur consiste à écrire « 1 semaine » sans préciser le nombre de jours ni le plafond d'heures.",
+  },
+  {
+    q: "6. Un client garde le matériel au-delà de la date prévue sans prévenir : est-ce une prolongation automatique ?",
+    a: "Selon l'article 1737 du code civil, le bail écrit cesse de plein droit au terme fixé. Mais l'article 1738 prévoit que si le preneur reste en possession et que le bailleur le laisse faire sans réagir, un nouveau bail sans écrit peut naître. Pour éviter cette zone grise, écrivez sur le devis que toute prolongation suppose un accord écrit préalable, envoyez immédiatement un email de rappel dès le premier jour de retard, et appliquez le tarif de retard prévu au contrat.",
+  },
+  {
+    q: "7. Que faire si le matériel tombe en panne sur le chantier du client ?",
+    a: "Si la panne provient d'un défaut interne ou d'une usure normale, l'article 1720 du code civil laisse la réparation à la charge du loueur, qui doit assurer la jouissance paisible (article 1719). En pratique, le devis prévoit un délai d'intervention ou de remplacement (par exemple 24 h ouvrées) et une suspension du loyer au-delà. Si le diagnostic atelier démontre en revanche une mauvaise utilisation (carburant inadapté, choc, surcharge), les frais de dépannage et de réparation reviennent au locataire.",
+  },
+  {
+    q: "8. Comment facturer le transport et le nettoyage vis-à-vis de la TVA ?",
+    a: "En application de l'article 267 (I, 2°) du CGI, les frais accessoires facturés au client en complément de la location (livraison, reprise, contribution bris de machine, forfait de nettoyage, refacturation de carburant) entrent dans la base d'imposition à la TVA et suivent le taux applicable à la prestation principale (20 % en France métropolitaine).",
+  },
+  {
+    q: "9. Faut-il un contrat de location séparé ou le devis signé suffit-il ?",
+    a: "Un devis détaillé, signé par une personne habilitée du client et accompagné de vos conditions générales de location (remises et acceptées avant la signature), forme un contrat valable au sens de l'article 1103 du code civil. Pour des engins de forte valeur ou des locations longues, un contrat dédié complété par le procès-verbal contradictoire de mise à disposition offre une sécurité documentaire encore plus lisible.",
+  },
+  {
+    q: "10. Quelle différence entre la location de matériel courte durée et la location financière ?",
+    a: "En location courte ou moyenne durée, vous louez votre propre parc pour un besoin temporaire et récupérez la machine au bout de quelques jours ou semaines. En location financière (ou crédit-bail), un établissement financier achète le matériel neuf à un fournisseur et le loue au client sur 24 à 60 mois dans une logique de financement d'équipement. Les flux de facturation, le PV de livraison et les risques de défaillance sont traités dans notre guide sur la [location financière et le crédit-bail](/blog/location-financiere-credit-bail-client-devis-fournisseur-pv-livraison-b2b).",
+  },
+  ],
   "montage-installation-mise-en-service-frais-attente-devis-b2b": [
   {
     q: "Faut-il obligatoirement séparer la fourniture et le montage sur un devis B2B ?",

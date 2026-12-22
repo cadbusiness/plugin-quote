@@ -1811,6 +1811,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-21",
   },
+  {
+    path: "/blog/location-materiel-professionnel-depot-garantie-bris-machine-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-21",
+  },
+  {
+    path: "/outils/calculateur-devis-location-materiel-professionnel",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-21",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];
