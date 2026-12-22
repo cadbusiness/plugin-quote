@@ -111,7 +111,7 @@ export function fmtEur(c: number) {
   const euros = Math.floor(abs / 100);
   const cents = abs % 100;
   const sEuros = String(euros).replace(/\B(?=(\d{3})+(?!\d))/g, " ");
-  return (neg ? "- " : "") + sEuros + "," + String(cents).padStart(2, "0") + " €";
+  return (neg ? "-" : "") + sEuros + "," + String(cents).padStart(2, "0") + " €";
 }
 
 export function fmtPct(x: number) {
@@ -239,22 +239,21 @@ export function compute(raw: FrancoInput): FrancoResult {
   const clauses: string[] = [];
   if (seuilFrancoC > 0) {
     clauses.push(
-      "Frais de port et d'emballage : franco de port pour toute commande unique expédiée en une fois d'un montant égal ou supérieur à " +
+      "Frais de port : franco de port pour toute commande unique expédiée en une fois d'un montant égal ou supérieur à " +
         fmtEur(seuilFrancoC) +
         " HT en France métropolitaine (hors Corse et accès restreint). En dessous de ce seuil, une participation forfaitaire de " +
         fmtEur(portFactureSousFrancoC) +
-        " HT est facturée" +
-        (embFactureC > 0 ? ", complétée par " + fmtEur(embFactureC) + " HT au titre de l'emballage" : "") +
-        ".",
+        " HT est facturée.",
     );
   } else {
     clauses.push(
-      "Frais de port et d'emballage : participation forfaitaire de " +
+      "Frais de port : aucun seuil de franco n'est prévu. Une participation forfaitaire de " +
         fmtEur(portFactureSousFrancoC) +
-        " HT" +
-        (embFactureC > 0 ? " et " + fmtEur(embFactureC) + " HT d'emballage" : "") +
-        ".",
+        " HT est facturée sur chaque commande.",
     );
+  }
+  if (embFactureC > 0) {
+    clauses.push("Dans tous les cas, l'emballage est facturé à part pour " + fmtEur(embFactureC) + " HT.");
   }
 
   if (regimePort === "accessoire") {
@@ -281,7 +280,7 @@ export function compute(raw: FrancoInput): FrancoResult {
     );
   } else {
     clauses.push(
-      "Transfert des risques : par dérogation expresse à l'article L. 132-7 du code de commerce, le vendeur conserve les risques du transport jusqu'à la remise des marchandises au quai du client. Le client s'engage à vérifier les colis à réception et à adresser toute réserve motivée dans les trois jours non fériés (article L. 133-3 du code de commerce) avec copie au vendeur.",
+      "Transfert des risques : par dérogation expresse à l'article L. 132-7 du code de commerce, le vendeur conserve les risques du transport jusqu'à la remise des marchandises au quai du client. Le client s'engage à vérifier les colis à réception et à adresser sa protestation motivée au transporteur dans les trois jours non fériés (article L. 133-3 du code de commerce), avec copie au vendeur.",
     );
   }
 
