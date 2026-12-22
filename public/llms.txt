@@ -373,6 +373,9 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Vérificateur des prestations incluses et exclues d'un devis : repérer les postes flous, chiffrer ce qui est en jeu et préparer la liste des limites de fourniture : https://www.quotebuilder.co/outils/verificateur-prestations-incluses-exclues-devis
 - Livraison partielle et facturation partielle dans un devis B2B : ce que disent l'article 1342-4 du code civil et les articles L. 441-9 et L. 441-10 du code de commerce, et comment encadrer les lots avant la commande : https://www.quotebuilder.co/blog/livraison-partielle-facturation-partielle-devis-b2b
 - Calculateur de livraison et facturation partielles d'un devis B2B : chiffrer l'échéancier, la trésorerie bloquée et générer la clause : https://www.quotebuilder.co/outils/calculateur-livraison-facturation-partielle-devis
+- Échantillon, prototype et maquette payants avant commande B2B : comment les chiffrer, encadrer la déduction, les allers-retours et la confidentialité sur le devis : https://www.quotebuilder.co/blog/echantillon-prototype-maquette-payants-avant-commande-devis-b2b
+- Matériel d'occasion, reconditionné et reprise d'ancien matériel sur un devis B2B : état, garantie des vices cachés, TVA et séparation des factures : https://www.quotebuilder.co/blog/materiel-occasion-reconditionne-reprise-ancien-materiel-devis-b2b
+- Calculateur d'échantillon, maquette ou prototype payant déductible sur devis B2B : https://www.quotebuilder.co/outils/calculateur-echantillon-prototype-deductible-devis
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 

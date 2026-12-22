@@ -203,6 +203,7 @@ export const BLOG_TOOL_AVIS_PENALITE_LOGISTIQUE = "/outils/verificateur-avis-pen
 export const BLOG_TOOL_PREUVE_FACTURE_NON_CONTESTEE = "/outils/verificateur-preuve-facture-non-contestee-silence-client";
 export const BLOG_TOOL_PRESTATIONS_INCLUSES_EXCLUES = "/outils/verificateur-prestations-incluses-exclues-devis";
 export const BLOG_TOOL_LIVRAISON_FACTURATION_PARTIELLE = "/outils/calculateur-livraison-facturation-partielle-devis";
+export const BLOG_TOOL_ECHANTILLON_PROTOTYPE_DEDUCTIBLE = "/outils/calculateur-echantillon-prototype-deductible-devis";
 
 export type BlogTool = {
   href: string;
@@ -316,6 +317,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     126: "Cent vingt-six",
     127: "Cent vingt-sept",
     128: "Cent vingt-huit",
+    129: "Cent vingt-neuf",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1090,9 +1092,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Lots, acompte, délai de paiement et transport : échéancier de facturation partielle, trésorerie bloquée, surcoût de port, clause et message au client.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_ECHANTILLON_PROTOTYPE_DEDUCTIBLE,
+    title: "Calculateur d'échantillon, maquette ou prototype payant déductible sur devis B2B",
+    text: "Coût de revient, prix facturé, règle de déduction et volume annuel : reste à charge, montant déductible, net de commande, impact annuel et mention à copier.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "echantillon-prototype-maquette-payants-avant-commande-devis-b2b",
+    path: "/blog/echantillon-prototype-maquette-payants-avant-commande-devis-b2b",
+    title: "Échantillon, prototype et maquette payants avant commande B2B : comment les chiffrer, encadrer la déduction, les allers-retours et la confidentialité sur le devis",
+    description: "Un prospect demande un prototype ou un échantillon sur mesure avant de signer. Ce que disent le code civil (articles 1103, 1112 à 1112-2, 1588, 1787) et le code de commerce (L. 441-1, L. 441-9), comment chiffrer et déduire ou non le prototype de la commande finale, un exemple chiffré et un calculateur gratuit.",
+    publishedAt: "2026-12-18",
+    readingMinutes: 41,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "materiel-occasion-reconditionne-reprise-ancien-materiel-devis-b2b",
+    path: "/blog/materiel-occasion-reconditionne-reprise-ancien-materiel-devis-b2b",
+    title: "Matériel d'occasion, reconditionné et reprise d'ancien matériel sur un devis B2B : état, garantie des vices cachés, TVA et séparation des factures",
+    description: "Vendre une machine d'occasion ou reconditionnée avec reprise de l'ancien matériel expose à deux risques : un litige sur l'état ou la garantie, et une erreur de TVA par compensation sur une seule facture. Ce que disent le code civil (1602 à 1648), le CGI (266, 289) et le code de commerce (L. 441-9), avec un exemple chiffré.",
+    publishedAt: "2026-12-18",
+    readingMinutes: 40,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "livraison-partielle-facturation-partielle-devis-b2b",
     path: "/blog/livraison-partielle-facturation-partielle-devis-b2b",
