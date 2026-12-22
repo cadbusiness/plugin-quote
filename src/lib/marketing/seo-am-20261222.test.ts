@@ -230,6 +230,8 @@ assertBlog(BLOG_CONSIGNE, [
   "11 100,00",
   "189,60",
   "3 792,00",
+  "jeudi 14 janvier 2027",
+  "[14 janvier 2027]",
   "hypothèses d'exemple",
   "/blog/eco-participation-rep-deee-pmcb-mention-devis-b2b",
   "/signup?plan=free",
@@ -378,7 +380,17 @@ function assertBlocMatches(result: ReturnType<typeof compute>, input: Record<str
   assert.ok(mention.includes("soit " + fmtEur(result.ecoDeeeHt) + " HT"), label);
   assert.ok(mention.includes("PMCB " + fmtEur(Number(String(input.ecoPmcb ?? DEFAULTS.ecoPmcb).replace(",", "."))) + " HT par m²"), label);
   assert.ok(mention.includes("soit " + fmtEur(result.ecoPmcbHt) + " HT"), label);
-  assert.ok(mention.includes("Total HT : " + fmtEur(result.totalRemiseHt) + ", soit " + fmtEur(result.totalRemiseTtc) + " TTC après remise."), label);
+  const remisePct = Number(String(input.remisePct ?? DEFAULTS.remisePct).replace(",", "."));
+  const totalLine =
+    "Total HT : " +
+    fmtEur(result.totalRemiseHt) +
+    ", soit " +
+    fmtEur(result.totalRemiseTtc) +
+    " TTC" +
+    (remisePct > 0 ? " après remise" : "") +
+    ".";
+  assert.ok(mention.includes(totalLine), label);
+  if (!(remisePct > 0)) assert.equal(mention.includes("après remise"), false, label);
   if (result.menager) {
     assert.ok(mention.includes("répercutée à l'identique"), label);
   } else {
@@ -473,6 +485,8 @@ assert.equal(zeroRemise.ecartHt, 0);
 assert.equal(zeroRemise.refactionDeeeHt, 0);
 assert.ok((zeroRemise.clause ?? "").includes("7 951,00 €"));
 assert.ok((zeroRemise.clause ?? "").includes("9 541,20 €"));
+assert.ok((zeroRemise.clause ?? "").includes("Total HT : 7 951,00 €, soit 9 541,20 € TTC."));
+assert.equal((zeroRemise.clause ?? "").includes("après remise"), false);
 assertBlocMatches(zeroRemise, { ...DEFAULTS, remisePct: "0" }, "remise 0");
 
 const zeroEco = run({ ecoDeee: "0", ecoPmcb: "0" });
@@ -489,6 +503,8 @@ const zeroEcoZeroRemise = run({ ecoDeee: "0", ecoPmcb: "0", remisePct: "0" });
 assert.equal(zeroEcoZeroRemise.ok, true);
 assert.equal(zeroEcoZeroRemise.totalRemiseHt, 7900);
 assert.equal(zeroEcoZeroRemise.ecartHt, 0);
+assert.ok((zeroEcoZeroRemise.clause ?? "").includes("Total HT : 7 900,00 €, soit 9 480,00 € TTC."));
+assert.equal((zeroEcoZeroRemise.clause ?? "").includes("après remise"), false);
 assertBlocMatches(zeroEcoZeroRemise, { ...DEFAULTS, ecoDeee: "0", ecoPmcb: "0", remisePct: "0" }, "eco 0 remise 0");
 
 const pro = run({ typeDeee: "pro" });

@@ -211,7 +211,13 @@ export function buildBloc(p: EcoInput, r: EcoComputed) {
       : "L'éco-participation DEEE des équipements professionnels est présentée séparément.",
     "Toute remise porte uniquement sur le prix des produits hors éco-participation.",
     "L'éco-participation est incluse dans la base de calcul de la TVA.",
-    "Total HT : " + fmtEur(r.totalRemiseHt) + ", soit " + fmtEur(r.totalRemiseTtc) + " TTC après remise.",
+    "Total HT : " +
+      fmtEur(r.totalRemiseHt) +
+      ", soit " +
+      fmtEur(r.totalRemiseTtc) +
+      " TTC" +
+      (Math.min(num(p.remisePct), 100) > 0 ? " après remise" : "") +
+      ".",
     "Reprise : reprise sans frais des équipements usagés de même type, dans la limite de la quantité vendue, au point de livraison, sur demande lors de la commande.",
   ];
   return lines.join("\n");

@@ -110,7 +110,7 @@ Prenons un cas concret. Un négociant en matériaux livre un client professionne
 
 ### Calendrier et hypothèses d'exemple
 
-Selon nos **hypothèses d'exemple**, le client envoie sa demande le **mardi 8 décembre 2026**, reçoit le devis avec la consigne détaillée le **jeudi 10 décembre 2026** et l'accepte le **lundi 14 décembre 2026**. La livraison a lieu le **mardi 15 décembre 2026**, avec 40 palettes Europe et 12 caisses réutilisables. Le délai de restitution prévu au devis est de 30 jours, soit jusqu'au **mercredi 13 janvier 2027**. Les montants de consigne ci-dessous sont des hypothèses d'exemple, pas des tarifs de marché.
+Selon nos **hypothèses d'exemple**, le client envoie sa demande le **mardi 8 décembre 2026**, reçoit le devis avec la consigne détaillée le **jeudi 10 décembre 2026** et l'accepte le **lundi 14 décembre 2026**. La livraison a lieu le **mardi 15 décembre 2026**, avec 40 palettes Europe et 12 caisses réutilisables. Le délai de restitution prévu au devis est de 30 jours, soit jusqu'au **jeudi 14 janvier 2027**. Les montants de consigne ci-dessous sont des hypothèses d'exemple, pas des tarifs de marché.
 
 ### Chiffrage de base
 
@@ -132,7 +132,7 @@ Le client rend les 40 palettes et les 12 caisses en bon état le **vendredi 8 ja
 
 ### Variante 2 : 6 palettes et 2 caisses ne sont pas rendues
 
-À la fin du délai, le **mercredi 13 janvier 2027**, il manque 6 palettes et 2 caisses. La consigne gardée vaut 6 × 18,00 + 2 × 25,00 = 108,00 + 50,00 = **158,00 € HT**. Cette somme est incorporée dans la base d'imposition : TVA 20 %, soit **31,60 €**. Le fournisseur facture donc **189,60 € TTC** au titre des supports non rendus et rend le reste de la consigne, soit 1 020,00 - 158,00 = **862,00 €**. Le client aura finalement supporté 10 080,00 + 189,60 = **10 269,60 €**.
+À la fin du délai, le **jeudi 14 janvier 2027**, il manque 6 palettes et 2 caisses. La consigne gardée vaut 6 × 18,00 + 2 × 25,00 = 108,00 + 50,00 = **158,00 € HT**. Cette somme est incorporée dans la base d'imposition : TVA 20 %, soit **31,60 €**. Le fournisseur facture donc **189,60 € TTC** au titre des supports non rendus et rend le reste de la consigne, soit 1 020,00 - 158,00 = **862,00 €**. Le client aura finalement supporté 10 080,00 + 189,60 = **10 269,60 €**.
 
 ### Variante 3 : restitution après le délai, avec 4 palettes endommagées
 
@@ -196,7 +196,7 @@ Les limites à connaître : le funnel suit un ordre fixe sans branchement condit
 >
 > Bonjour,
 >
-> Sauf erreur de notre part, les [40] palettes Europe et [12] caisses réutilisables de la livraison du [15 décembre 2026] ne nous ont pas encore été rendues. Le délai de restitution prévu au devis se termine le [13 janvier 2027].
+> Sauf erreur de notre part, les [40] palettes Europe et [12] caisses réutilisables de la livraison du [15 décembre 2026] ne nous ont pas encore été rendues. Le délai de restitution prévu au devis se termine le [14 janvier 2027].
 >
 > Merci de nous indiquer une date de reprise. La consigne de [1 020,00] € vous sera rendue après reprise des supports en bon état.
 >
