@@ -1781,6 +1781,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-18",
   },
+  {
+    path: "/blog/frais-de-port-franco-emballage-transfert-risques-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-18",
+  },
+  {
+    path: "/outils/calculateur-franco-frais-port-emballage-devis",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-18",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

@@ -54,7 +54,7 @@ const DAY_PATHS = [BLOG_PATH, TOOL_PATH];
 const TOOL_TITLE = "Simulateur de notation d'une offre de marché public : prix, valeur technique et critère environnemental";
 const TOOL_TEXT =
   "Une consultation note le prix, la valeur technique et l'environnement : rang, prix seuil, valeur d'un point, quatre méthodes, plan du mémoire et courriel de motifs de rejet.";
-const HUB_116 = "Cent vingt-neuf outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_116 = "Cent trente outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_115 = "Cent quinze outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { id: string; label: string; statut: string; texte: string };
@@ -108,7 +108,7 @@ function C(result: Resultat, id: string) {
 assert.equal(SLUG, "simulateur-notation-offre-marche-public");
 assert.equal(BLOG_TOOL_NOTATION_OFFRE_MARCHE_PUBLIC, TOOL_PATH);
 assert.equal(BLOG_TOOL_GTI_GTR_PENALITES_MAINTENANCE, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[20]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[21]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["funnel", "relances"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisDetail);
@@ -164,10 +164,10 @@ assert.ok(outilsHub.includes("simulateur de notation d'une offre de marché publ
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 129);
-assert.equal(BLOG_POSTS.length, 148);
+assert.equal(BLOG_TOOLS.length, 130);
+assert.equal(BLOG_POSTS.length, 149);
 assert.equal(outilsHubIntro(), HUB_116);
-assert.equal(outilsHubIntro(129), outilsHubIntro());
+assert.equal(outilsHubIntro(130), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(115), HUB_115);
 
