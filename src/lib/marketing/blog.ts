@@ -206,6 +206,7 @@ export const BLOG_TOOL_LIVRAISON_FACTURATION_PARTIELLE = "/outils/calculateur-li
 export const BLOG_TOOL_ECHANTILLON_PROTOTYPE_DEDUCTIBLE = "/outils/calculateur-echantillon-prototype-deductible-devis";
 export const BLOG_TOOL_FRANCO_FRAIS_PORT_EMBALLAGE = "/outils/calculateur-franco-frais-port-emballage-devis";
 export const BLOG_TOOL_MONTAGE_INSTALLATION_ATTENTE = "/outils/calculateur-montage-installation-frais-attente-devis";
+export const BLOG_TOOL_LOCATION_MATERIEL_PROFESSIONNEL = "/outils/calculateur-devis-location-materiel-professionnel";
 
 export type BlogTool = {
   href: string;
@@ -322,6 +323,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     129: "Cent vingt-neuf",
     130: "Cent trente",
     131: "Cent trente et un",
+    132: "Cent trente-deux",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1114,9 +1116,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Chiffrez le montage sur site et la mise en service sur un devis B2B, calculez les frais d'attente d'équipe, un deuxième déplacement en cas de report ou une majoration hors heures ouvrées, et générez la clause à copier.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_LOCATION_MATERIEL_PROFESSIONNEL,
+    title: "Calculateur de devis de location de matériel professionnel B2B",
+    text: "Chiffrez un devis de location courte ou moyenne durée (loyer net, contribution bris de machine, transport, TVA, dépôt de garantie hors TVA), simulez un retour avec retard ou heures supplémentaires et copiez votre clause prête à l'emploi.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "location-materiel-professionnel-depot-garantie-bris-machine-devis-b2b",
+    path: "/blog/location-materiel-professionnel-depot-garantie-bris-machine-devis-b2b",
+    title: "Location de matériel professionnel sur un devis B2B : dépôt de garantie, bris de machine et restitution",
+    description: "Comment rédiger un devis de location de matériel professionnel B2B solide : dépôt de garantie hors TVA, contribution bris de machine, décompte des jours et heures, état contradictoire (articles 1709 à 1738 du code civil) et exemple chiffré.",
+    publishedAt: "2026-12-21",
+    readingMinutes: 40,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "montage-installation-mise-en-service-frais-attente-devis-b2b",
     path: "/blog/montage-installation-mise-en-service-frais-attente-devis-b2b",

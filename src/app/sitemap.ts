@@ -188,6 +188,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/montage-installation-mise-en-service-frais-attente-devis-b2b": "2026-12-21",
   "/blog/intervention-nuit-week-end-jour-ferie-majoration-devis-b2b": "2026-12-21",
   "/outils/calculateur-montage-installation-frais-attente-devis": "2026-12-21",
+  "/blog/location-materiel-professionnel-depot-garantie-bris-machine-devis-b2b": "2026-12-21",
+  "/outils/calculateur-devis-location-materiel-professionnel": "2026-12-21",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

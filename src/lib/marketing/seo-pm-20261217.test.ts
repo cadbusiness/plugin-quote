@@ -49,7 +49,7 @@ const TOOL_TITLE =
   "Calculateur de livraison et facturation partielles d'un devis B2B : chiffrer l'échéancier, la trésorerie bloquée et générer la clause";
 const TOOL_TEXT =
   "Lots, acompte, délai de paiement et transport : échéancier de facturation partielle, trésorerie bloquée, surcoût de port, clause et message au client.";
-const HUB_128 = "Cent trente et un outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_128 = "Cent trente-deux outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_127 = "Cent vingt-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 const run = (overrides: Record<string, string> = {}) => compute({ ...DEFAULTS, ...overrides });
@@ -57,7 +57,7 @@ const run = (overrides: Record<string, string> = {}) => compute({ ...DEFAULTS, .
 assert.equal(SLUG, "calculateur-livraison-facturation-partielle-devis");
 assert.equal(BLOG_TOOL_LIVRAISON_FACTURATION_PARTIELLE, TOOL_PATH);
 assert.equal(BLOG_TOOL_PRESTATIONS_INCLUSES_EXCLUES, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[5]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[6]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["catalogue", "funnel"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisDetail);
@@ -113,10 +113,10 @@ assert.ok(outilsHub.includes("calculateur de livraison et facturation partielles
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 131);
-assert.equal(BLOG_POSTS.length, 151);
+assert.equal(BLOG_TOOLS.length, 132);
+assert.equal(BLOG_POSTS.length, 152);
 assert.equal(outilsHubIntro(), HUB_128);
-assert.equal(outilsHubIntro(131), outilsHubIntro());
+assert.equal(outilsHubIntro(132), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(127), HUB_127);
 
