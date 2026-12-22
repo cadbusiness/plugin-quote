@@ -133,6 +133,12 @@ export function fmtEur(n: number) {
   return fmtNum(n) + " €";
 }
 
+export function fmtDays(n: number) {
+  const rounded = round2(n);
+  if (Number.isInteger(rounded)) return String(rounded);
+  return String(rounded).replace(".", ",");
+}
+
 export const eur = fmtEur;
 export const pct = (n: number) => fmtNum(n) + " %";
 
@@ -219,7 +225,7 @@ export function compute(raw: MontageInput): MontageResult {
     verdict = {
       niveau: "warn",
       texte:
-        "Sans clause d'attente facturée, vos blocages de chantier représentent " +
+        "Si l'attente n'était pas facturée, vos blocages de chantier représentent " +
         fmtEur(perteAnnuelleAttente) +
         " HT par an, soit " +
         fmtNum(pctCaExpose) +
@@ -245,14 +251,14 @@ export function compute(raw: MontageInput): MontageResult {
     " technicien" +
     (nbTechniciens > 1 ? "s" : "") +
     " pendant " +
-    fmtNum(joursPrevus) +
+    fmtDays(joursPrevus) +
     " jour" +
     (joursPrevus > 1 ? "s" : "") +
     ", hors TVA). " +
     "Prérequis à la charge du client avant l'arrivée de l'équipe : accès dégagé, zone libre, alimentations disponibles et plan de prévention arrêté si requis (article R. 4512-6 du code du travail). " +
     "En cas de site non prêt à l'arrivée, les heures d'attente d'équipe sont facturées " +
     fmtEur(tauxAttenteEquipe) +
-    " HT par heure commencée ; l'équipe peut suspendre l'intervention en cas d'obstacle grave (article 1219 du code civil). " +
+    " HT par heure d'attente (au prorata) ; l'équipe peut suspendre l'intervention en cas d'obstacle grave (article 1219 du code civil). " +
     "Tout report demandé par le client à moins de " +
     delaiPrevenance +
     " jours ouvrés de la date convenue donne lieu à un forfait de replanification de " +

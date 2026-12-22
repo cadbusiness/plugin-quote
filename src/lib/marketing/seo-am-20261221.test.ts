@@ -26,6 +26,7 @@ import {
   SLUG,
   compute,
   eur,
+  fmtDays,
   fmtEur,
   fmtNum,
   pct,
@@ -368,6 +369,10 @@ assert.equal(fmtEur(-105), "-105,00 €");
 assert.equal(fmtEur(-105).includes("- "), false);
 assert.equal(fmtEur(-105).includes("\u2212"), false);
 assert.equal(fmtNum(6.61), "6,61");
+assert.equal(fmtDays(3), "3");
+assert.equal(fmtDays(1), "1");
+assert.equal(fmtDays(1.5), "1,5");
+assert.equal(fmtDays(3.5), "3,5");
 assert.equal(pct(50), "50,00 %");
 assert.equal(pct(6.61).includes("."), false);
 
@@ -377,7 +382,8 @@ function assertClauseMatches(result: ReturnType<typeof compute>, label: string) 
   const v = result.v;
   assert.ok(v, label);
   assert.ok(mention.includes(fmtEur(result.coutBaseHt ?? 0) + " HT"), label);
-  assert.ok(mention.includes(fmtEur(v.tauxAttenteEquipe) + " HT par heure commencée"), label);
+  assert.ok(mention.includes(fmtEur(v.tauxAttenteEquipe) + " HT par heure d'attente (au prorata)"), label);
+  assert.equal(mention.includes("par heure commencée"), false, label);
   assert.ok(mention.includes("forfait de replanification de " + fmtEur(v.forfaitReplanif) + " HT"), label);
   assert.ok(mention.includes("majoration de " + fmtNum(v.pctMajoration) + " %"), label);
   assert.ok(mention.includes(String(v.delaiPrevenance) + " jours ouvrés"), label);
@@ -408,6 +414,12 @@ assert.equal(d.caAnnuelBase, 136250);
 assert.equal(d.perteAnnuelleAttente, 9000);
 assert.equal(d.pctCaExpose, 6.61);
 assert.equal(d.verdict?.niveau, "warn");
+assert.ok((d.verdict?.texte ?? "").includes("Si l'attente n'était pas facturée"));
+assert.equal((d.verdict?.texte ?? "").includes("Sans clause d'attente facturée"), false);
+assert.ok((d.mention ?? "").includes("pendant 3 jours"));
+assert.equal((d.mention ?? "").includes("3,00 jours"), false);
+assert.ok((d.mention ?? "").includes("par heure d'attente (au prorata)"));
+assert.equal((d.mention ?? "").includes("par heure commencée"), false);
 assert.ok((d.mention ?? "").includes("5 450,00 € HT"));
 assert.ok((d.mention ?? "").includes("150,00 € HT"));
 assert.ok((d.mention ?? "").includes("680,00 € HT"));
@@ -471,15 +483,41 @@ const rComma = run({ joursPrevus: "3,5", pctMajoration: "12,5" });
 assert.equal(rComma.ok, true);
 assert.equal(rComma.v?.joursPrevus, 3.5);
 assert.equal(rComma.v?.pctMajoration, 12.5);
-assert.ok((rComma.mention ?? "").includes("3,50 jours"));
+assert.ok((rComma.mention ?? "").includes("3,5 jours"));
+assert.equal((rComma.mention ?? "").includes("3,50 jours"), false);
 assert.ok((rComma.mention ?? "").includes("12,50 %"));
 assert.equal((rComma.mention ?? "").includes("12.5"), false);
 assertClauseMatches(rComma, "comma");
 
 const rOne = run({ nbTechniciens: "1", joursPrevus: "1", heuresAttente: "0" });
 assert.equal(rOne.ok, true);
-assert.ok((rOne.mention ?? "").includes("1 technicien pendant 1,00 jour"));
+assert.ok((rOne.mention ?? "").includes("1 technicien pendant 1 jour"));
+assert.equal((rOne.mention ?? "").includes("1,00 jour"), false);
 assert.equal((rOne.mention ?? "").includes("1 techniciens"), false);
 assertClauseMatches(rOne, "singular");
+
+const rHalfDay = run({ joursPrevus: "1,5" });
+assert.equal(rHalfDay.ok, true);
+assert.ok((rHalfDay.mention ?? "").includes("pendant 1,5 jours"));
+assert.equal((rHalfDay.mention ?? "").includes("1.5"), false);
+assertClauseMatches(rHalfDay, "half day");
+
+const rWait225 = run({ heuresAttente: "2.25", tauxAttenteEquipe: "150" });
+assert.equal(rWait225.ok, true);
+assert.equal(rWait225.coutAttente, 337.5);
+assert.equal(rWait225.totalAleasHt, 337.5);
+assert.equal(rWait225.totalInterventionHt, 5787.5);
+assert.ok((rWait225.mention ?? "").includes("150,00 € HT par heure d'attente (au prorata)"));
+assert.equal((rWait225.mention ?? "").includes("par heure commencée"), false);
+assertClauseMatches(rWait225, "wait 2.25");
+
+const rWait25 = run({ heuresAttente: "2,5", tauxAttenteEquipe: "150" });
+assert.equal(rWait25.ok, true);
+assert.equal(rWait25.coutAttente, 375);
+assert.equal(rWait25.totalAleasHt, 375);
+assert.equal(rWait25.totalInterventionHt, 5825);
+assert.ok((rWait25.mention ?? "").includes("150,00 € HT par heure d'attente (au prorata)"));
+assert.equal((rWait25.mention ?? "").includes("par heure commencée"), false);
+assertClauseMatches(rWait25, "wait 2.5");
 
 console.log("seo am 2026-12-21 tests ok");
