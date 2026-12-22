@@ -205,6 +205,7 @@ export const BLOG_TOOL_PRESTATIONS_INCLUSES_EXCLUES = "/outils/verificateur-pres
 export const BLOG_TOOL_LIVRAISON_FACTURATION_PARTIELLE = "/outils/calculateur-livraison-facturation-partielle-devis";
 export const BLOG_TOOL_ECHANTILLON_PROTOTYPE_DEDUCTIBLE = "/outils/calculateur-echantillon-prototype-deductible-devis";
 export const BLOG_TOOL_FRANCO_FRAIS_PORT_EMBALLAGE = "/outils/calculateur-franco-frais-port-emballage-devis";
+export const BLOG_TOOL_MONTAGE_INSTALLATION_ATTENTE = "/outils/calculateur-montage-installation-frais-attente-devis";
 
 export type BlogTool = {
   href: string;
@@ -320,6 +321,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     128: "Cent vingt-huit",
     129: "Cent vingt-neuf",
     130: "Cent trente",
+    131: "Cent trente et un",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1106,9 +1108,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Montant, marge, seuil de franco, port et emballage : écart logistique absorbé, marge nette, seuil conseillé, total TTC et clause à copier.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_MONTAGE_INSTALLATION_ATTENTE,
+    title: "Calculateur de montage, mise en service et frais d'attente sur site (devis B2B)",
+    text: "Chiffrez le montage sur site et la mise en service sur un devis B2B, calculez les frais d'attente d'équipe, un deuxième déplacement en cas de report ou une majoration hors heures ouvrées, et générez la clause à copier.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "montage-installation-mise-en-service-frais-attente-devis-b2b",
+    path: "/blog/montage-installation-mise-en-service-frais-attente-devis-b2b",
+    title: "Montage, installation sur site et mise en service sur un devis B2B : accès, frais d'attente et décalage",
+    description: "Comment chiffrer le montage, l'installation sur site et la mise en service sur un devis B2B : prérequis d'accès, plan de prévention, tarif d'attente d'équipe, report de chantier et procès-verbal de mise en service.",
+    publishedAt: "2026-12-21",
+    readingMinutes: 33,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "intervention-nuit-week-end-jour-ferie-majoration-devis-b2b",
+    path: "/blog/intervention-nuit-week-end-jour-ferie-majoration-devis-b2b",
+    title: "Intervention de nuit, le week-end ou un jour férié sur un devis B2B : majorations, astreinte et déplacement",
+    description: "Comment chiffrer et encadrer une intervention de nuit, le samedi, le dimanche ou un jour férié sur un devis B2B : majorations de main-d'œuvre, forfait de déclenchement, tranche minimale et astreinte.",
+    publishedAt: "2026-12-21",
+    readingMinutes: 26,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "frais-de-port-franco-emballage-transfert-risques-devis-b2b",
     path: "/blog/frais-de-port-franco-emballage-transfert-risques-devis-b2b",
