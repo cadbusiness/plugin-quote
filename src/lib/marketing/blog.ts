@@ -204,6 +204,7 @@ export const BLOG_TOOL_PREUVE_FACTURE_NON_CONTESTEE = "/outils/verificateur-preu
 export const BLOG_TOOL_PRESTATIONS_INCLUSES_EXCLUES = "/outils/verificateur-prestations-incluses-exclues-devis";
 export const BLOG_TOOL_LIVRAISON_FACTURATION_PARTIELLE = "/outils/calculateur-livraison-facturation-partielle-devis";
 export const BLOG_TOOL_ECHANTILLON_PROTOTYPE_DEDUCTIBLE = "/outils/calculateur-echantillon-prototype-deductible-devis";
+export const BLOG_TOOL_FRANCO_FRAIS_PORT_EMBALLAGE = "/outils/calculateur-franco-frais-port-emballage-devis";
 
 export type BlogTool = {
   href: string;
@@ -318,6 +319,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     127: "Cent vingt-sept",
     128: "Cent vingt-huit",
     129: "Cent vingt-neuf",
+    130: "Cent trente",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1098,9 +1100,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Coût de revient, prix facturé, règle de déduction et volume annuel : reste à charge, montant déductible, net de commande, impact annuel et mention à copier.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_FRANCO_FRAIS_PORT_EMBALLAGE,
+    title: "Calculateur de franco de port, frais d'emballage et TVA sur devis B2B",
+    text: "Montant, marge, seuil de franco, port et emballage : écart logistique absorbé, marge nette, seuil conseillé, total TTC et clause à copier.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "frais-de-port-franco-emballage-transfert-risques-devis-b2b",
+    path: "/blog/frais-de-port-franco-emballage-transfert-risques-devis-b2b",
+    title: "Frais de port, franco de port, emballage et transfert des risques dans un devis B2B : ce que disent le code de commerce, le code civil et l'article 267 du CGI",
+    description: "Un seuil de franco de port mal calibré peut engloutir plus de 10 points de marge sur une commande B2B, et une ligne transport floue ouvre la porte aux litiges en cas de palette cassée. Ce que disent les articles L. 132-7 et L. 133-3 du code de commerce, l'article 1608 du code civil et l'article 267 du CGI, avec un exemple chiffré sur 2 400 € HT et un calculateur gratuit.",
+    publishedAt: "2026-12-18",
+    readingMinutes: 30,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.produits,
+    pinned: false,
+  },
   {
     slug: "echantillon-prototype-maquette-payants-avant-commande-devis-b2b",
     path: "/blog/echantillon-prototype-maquette-payants-avant-commande-devis-b2b",

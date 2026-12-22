@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "frais-de-port-franco-emballage-transfert-risques-devis-b2b": [
+  {
+    q: "Le franco de port transfère-t-il automatiquement les risques du transport au vendeur ?",
+    a: "Non, pas automatiquement. Le franco de port règle la charge financière du transport (qui paie la facture du transporteur). En droit commercial, l'article L. 132-7 du code de commerce prévoit que la marchandise sortie du magasin du vendeur voyage aux risques de son propriétaire s'il n'y a convention contraire. Pour éviter tout litige d'interprétation (article 1188 du code civil), il faut écrire séparément qui paie le port et qui supporte les risques pendant le trajet.",
+  },
+  {
+    q: "Quel taux de TVA appliquer sur les frais de port dans un devis B2B ?",
+    a: "En application de l'article 267, I, 2° du CGI, les frais d'emballage, de transport et d'assurance demandés aux clients sont compris dans la base d'imposition de la vente. Ils suivent donc le taux de TVA applicable aux marchandises livrées (20 % dans le cas général, ou le taux réduit si la livraison principale en relève).",
+  },
+  {
+    q: "Peut-on facturer des frais de port sans TVA en les appelant débours ?",
+    a: "Uniquement si toutes les conditions cumulatives de l'article 267, II, 2° du CGI sont réunies : mandat exprès pour agir au nom et pour le compte du client, refacturation à l'euro exact sans marge, comptabilisation en compte de passage et justification de la nature et du montant exact auprès de l'administration fiscale. Un forfait de port ne peut jamais être traité comme un débours.",
+  },
+  {
+    q: "Comment calculer un seuil de franco de port rentable ?",
+    a: "Partez de votre marge brute marchandises (en %), soustrayez la marge nette minimale que vous voulez garder après logistique (en %), puis divisez votre coût logistique réel complet (transport + emballage + palette) par cet écart en pourcentage. Dans nos hypothèses d'exemple (35 % de marge brute, 28 % de marge cible, 280 € HT de logistique), le seuil minimal ressort à 280 divisé par 0,07, soit 4 000 € HT.",
+  },
+  {
+    q: "Qui paie les frais de transport si le devis et les CGV ne disent rien ?",
+    a: "Selon les articles 1608 et 1609 du code civil, sauf stipulation contraire, la délivrance a lieu là où se trouvait la chose au moment de la vente, les frais de délivrance sont à la charge du vendeur et les frais d'enlèvement à la charge de l'acheteur. En pratique, ne laissez jamais ce point implicite : une ligne claire sur le devis évite une facture contestée à la réception.",
+  },
+  {
+    q: "Quel est le délai exact pour protester contre un transporteur en cas de casse ?",
+    a: "L'article L. 133-3 du code de commerce fixe un délai de trois jours, non compris les jours fériés, qui suivent celui de la réception des objets transportés. La protestation doit être motivée et notifiée au voiturier par acte extrajudiciaire ou par lettre recommandée. Passé ce délai, toute action contre le transporteur pour avarie ou perte partielle est éteinte.",
+  },
+  {
+    q: "La mention « sous réserve de déballage » sur le bon de livraison suffit-elle ?",
+    a: "Non, une formule générale ne décrit ni le colis touché ni la nature du dommage. Il faut constater les dégâts précis (nombre de colis manquants, carton défoncé, produit plié) sur le document de transport et confirmer par lettre recommandée motivée dans les trois jours non fériés prévus à l'article L. 133-3 du code de commerce.",
+  },
+  {
+    q: "Comment traiter la TVA sur les palettes consignées ?",
+    a: "Selon l'article 267, III du CGI, les sommes perçues lors des livraisons d'emballages consignés peuvent être exclues de la base imposable si la TVA n'est pas facturée dessus. En revanche, si les emballages ne sont pas rendus au terme des délais en usage dans la profession, ils doivent être incorporés dans la base imposable et soumis à TVA.",
+  },
+  {
+    q: "Que faire si le client scinde sa commande en plusieurs livraisons après avoir obtenu le franco ?",
+    a: "Sans clause dédiée, vous risquez de payer plusieurs trajets pour un seul franco. Écrivez sur le devis que le franco vaut pour une commande unique livrée en une seule fois à une adresse unique, et que toute expédition fractionnée demandée par le client entraîne la facturation du port supplémentaire. Si le client laisse la marchandise dormir dans votre dépôt, voir aussi [commande non retirée et frais de stockage](https://www.quotebuilder.co/blog/commande-non-retiree-frais-stockage-mise-en-demeure-client-b2b).",
+  },
+  {
+    q: "Faut-il indiquer les frais de port sur le devis ou seulement dans les CGV ?",
+    a: "Sur les deux. Les CGV (article L. 441-1 du code de commerce) posent votre barème général (seuil de franco, zones couvertes, règles de transport), tandis que le devis affiche le montant précis applicable à la commande visée. Cela respecte aussi l'obligation précontractuelle d'information de l'article 1112-1 du code civil et limite les contestations au moment de la facture (article L. 441-9).",
+  },
+  ],
   "echantillon-prototype-maquette-payants-avant-commande-devis-b2b": [
   {
     q: "Peut-on facturer un échantillon ou un prototype avant la commande ?",

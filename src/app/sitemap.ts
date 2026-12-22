@@ -183,6 +183,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/echantillon-prototype-maquette-payants-avant-commande-devis-b2b": "2026-12-18",
   "/blog/materiel-occasion-reconditionne-reprise-ancien-materiel-devis-b2b": "2026-12-18",
   "/outils/calculateur-echantillon-prototype-deductible-devis": "2026-12-18",
+  "/blog/frais-de-port-franco-emballage-transfert-risques-devis-b2b": "2026-12-18",
+  "/outils/calculateur-franco-frais-port-emballage-devis": "2026-12-18",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

@@ -376,6 +376,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Échantillon, prototype et maquette payants avant commande B2B : comment les chiffrer, encadrer la déduction, les allers-retours et la confidentialité sur le devis : https://www.quotebuilder.co/blog/echantillon-prototype-maquette-payants-avant-commande-devis-b2b
 - Matériel d'occasion, reconditionné et reprise d'ancien matériel sur un devis B2B : état, garantie des vices cachés, TVA et séparation des factures : https://www.quotebuilder.co/blog/materiel-occasion-reconditionne-reprise-ancien-materiel-devis-b2b
 - Calculateur d'échantillon, maquette ou prototype payant déductible sur devis B2B : https://www.quotebuilder.co/outils/calculateur-echantillon-prototype-deductible-devis
+- Frais de port, franco de port, emballage et transfert des risques dans un devis B2B : ce que disent le code de commerce, le code civil et l'article 267 du CGI : https://www.quotebuilder.co/blog/frais-de-port-franco-emballage-transfert-risques-devis-b2b
+- Calculateur de franco de port, frais d'emballage et TVA sur devis B2B : https://www.quotebuilder.co/outils/calculateur-franco-frais-port-emballage-devis
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 
