@@ -230,27 +230,28 @@ export function CalculateurDeboursFraisRefacturesTvaDevisCalculator() {
           4. Comparaison chiffrée : Débours strict vs Refacturation au réel vs Forfait
         </h2>
         <div className="mt-4 overflow-x-auto">
-          <table className="w-full border-collapse text-sm" aria-label="Comparaison des trois régimes">
+          <table className="w-full min-w-[640px] border-collapse text-sm" aria-label="Comparaison des trois régimes">
             <thead>
               <tr className="border-b border-mk-border text-left">
                 <th className="py-2 pr-2 font-medium">Indicateur (par mission)</th>
-                <th className="py-2 px-2 text-right font-medium">Débours strict (267 II 2°)</th>
-                <th className="py-2 px-2 text-right font-medium">Refacturation réel (267 I 2°)</th>
-                <th className="py-2 pl-2 text-right font-medium">Forfait frais (267 I 2°)</th>
+                <th className="whitespace-nowrap py-2 px-2 text-right font-medium">Débours strict (267 II 2°)</th>
+                <th className="whitespace-nowrap py-2 px-2 text-right font-medium">Refacturation réel (267 I 2°)</th>
+                <th className="whitespace-nowrap py-2 pl-2 text-right font-medium">Forfait frais (267 I 2°)</th>
               </tr>
             </thead>
             <tbody>
               {rows.map((row) => (
                 <tr key={row[0]} className={"border-b border-mk-border " + (row[4] ? "bg-[#fffaf3] font-semibold" : "")}>
                   <td className="py-2 pr-2 align-top">{row[0]}</td>
-                  <td className="py-2 px-2 text-right tabular-nums">{row[1]}</td>
-                  <td className="py-2 px-2 text-right tabular-nums">{row[2]}</td>
-                  <td className="py-2 pl-2 text-right tabular-nums">{row[3]}</td>
+                  <td className="whitespace-nowrap py-2 px-2 text-right tabular-nums">{row[1]}</td>
+                  <td className="whitespace-nowrap py-2 px-2 text-right tabular-nums">{row[2]}</td>
+                  <td className="whitespace-nowrap py-2 pl-2 text-right tabular-nums">{row[3]}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
+        <p className="mt-2 text-[12px] leading-5 text-mk-muted sm:hidden">Faites défiler le tableau horizontalement pour voir les trois régimes.</p>
         <dl className="mt-4 grid gap-4 sm:grid-cols-2">
           <Metric
             label="Écart de TVA créée (Réel vs Débours)"
