@@ -54,7 +54,7 @@ export function CalculateurMinimumCommandeFraisPetiteCommandeDevisCalculator() {
 
   return (
     <div className="mx-auto max-w-6xl space-y-4">
-      <div className="grid gap-4 lg:grid-cols-[1fr_1.35fr]">
+      <div className="grid gap-4 xl:grid-cols-[minmax(320px,1fr)_1.35fr]">
         <form
           className="rounded-2xl bg-white p-5 ring-1 ring-mk-border sm:p-6"
           onSubmit={(event) => event.preventDefault()}
@@ -106,13 +106,15 @@ export function CalculateurMinimumCommandeFraisPetiteCommandeDevisCalculator() {
               value={values.tauxMarge}
               onChange={setValue}
             />
-            <SelectField
-              id="tauxTva"
-              label="Taux de TVA principal (%)"
-              value={values.tauxTva}
-              options={TAUX_TVA_OPTS}
-              onChange={setValue}
-            />
+            <div className="sm:col-span-2">
+              <SelectField
+                id="tauxTva"
+                label="Taux de TVA principal (%)"
+                value={values.tauxTva}
+                options={TAUX_TVA_OPTS}
+                onChange={setValue}
+              />
+            </div>
             <NumberField
               id="commandeHt"
               label="Petite commande type (€ HT)"
