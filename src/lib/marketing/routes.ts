@@ -1853,6 +1853,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-22",
   },
+  {
+    path: "/blog/minimum-de-commande-frais-petite-commande-forfait-traitement-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-23",
+  },
+  {
+    path: "/blog/remise-fin-annee-rfa-ristourne-volume-avoir-annuel-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-23",
+  },
+  {
+    path: "/outils/calculateur-minimum-commande-frais-petite-commande-devis",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-23",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];
