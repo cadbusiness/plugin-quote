@@ -386,6 +386,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Éco-participation REP sur un devis B2B : DEEE, PMCB, ameublement et mention à afficher : https://www.quotebuilder.co/blog/eco-participation-rep-deee-pmcb-mention-devis-b2b
 - Consigne des palettes et emballages réutilisables sur un devis B2B : restitution, délai et non-restitution : https://www.quotebuilder.co/blog/consigne-palettes-emballages-reutilisables-restitution-devis-b2b
 - Calculateur d'éco-participation DEEE et PMCB sur devis B2B : https://www.quotebuilder.co/outils/calculateur-eco-participation-deee-pmcb-devis
+- Débours et frais refacturés au réel sur un devis B2B : différence juridique, TVA (CGI 267 II 2°) et justificatifs : https://www.quotebuilder.co/blog/debours-frais-refactures-reel-tva-devis-b2b
+- Calculateur de débours et frais refacturés (TVA CGI 267) sur devis B2B : https://www.quotebuilder.co/outils/calculateur-debours-frais-refactures-tva-devis
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 

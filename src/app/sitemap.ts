@@ -193,6 +193,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/eco-participation-rep-deee-pmcb-mention-devis-b2b": "2026-12-22",
   "/blog/consigne-palettes-emballages-reutilisables-restitution-devis-b2b": "2026-12-22",
   "/outils/calculateur-eco-participation-deee-pmcb-devis": "2026-12-22",
+  "/blog/debours-frais-refactures-reel-tva-devis-b2b": "2026-12-22",
+  "/outils/calculateur-debours-frais-refactures-tva-devis": "2026-12-22",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",
