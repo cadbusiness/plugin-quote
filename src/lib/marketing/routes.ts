@@ -1841,6 +1841,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-22",
   },
+  {
+    path: "/blog/debours-frais-refactures-reel-tva-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-22",
+  },
+  {
+    path: "/outils/calculateur-debours-frais-refactures-tva-devis",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-22",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

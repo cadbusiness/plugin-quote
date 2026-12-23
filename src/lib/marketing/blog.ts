@@ -208,6 +208,7 @@ export const BLOG_TOOL_FRANCO_FRAIS_PORT_EMBALLAGE = "/outils/calculateur-franco
 export const BLOG_TOOL_MONTAGE_INSTALLATION_ATTENTE = "/outils/calculateur-montage-installation-frais-attente-devis";
 export const BLOG_TOOL_LOCATION_MATERIEL_PROFESSIONNEL = "/outils/calculateur-devis-location-materiel-professionnel";
 export const BLOG_TOOL_ECO_PARTICIPATION_REP = "/outils/calculateur-eco-participation-deee-pmcb-devis";
+export const BLOG_TOOL_DEBOURS_FRAIS_REFACTURES = "/outils/calculateur-debours-frais-refactures-tva-devis";
 
 export type BlogTool = {
   href: string;
@@ -326,6 +327,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     131: "Cent trente et un",
     132: "Cent trente-deux",
     133: "Cent trente-trois",
+    134: "Cent trente-quatre",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1130,9 +1132,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Présentez l'éco-participation séparément du prix des produits, appliquez une remise sur le prix produit uniquement, mesurez l'écart si la remise touche l'éco-participation et estimez ce qu'une éco-participation oubliée coûte sur une année. Les montants unitaires sont des hypothèses d'exemple, pas des barèmes officiels.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_DEBOURS_FRAIS_REFACTURES,
+    title: "Calculateur de débours et frais refacturés (TVA CGI 267) sur devis B2B",
+    text: "Vérifiez les 4 conditions cumulatives de l'article 267 II 2° du CGI, comparez le régime débours strict, la refacturation au réel et le forfait frais, puis copiez une clause de devis B2B adaptée.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "debours-frais-refactures-reel-tva-devis-b2b",
+    path: "/blog/debours-frais-refactures-reel-tva-devis-b2b",
+    title: "Débours et frais refacturés au réel sur un devis B2B : différence juridique, TVA (CGI 267 II 2°) et justificatifs",
+    description: "Débours hors TVA ou frais refacturés soumis à TVA à 20 % sur un devis B2B : les 4 conditions de l'article 267 II 2° du CGI, les pièges SNCF et hôtel, les clauses à écrire, un exemple chiffré en 3 variantes et un calculateur gratuit.",
+    publishedAt: "2026-12-22",
+    readingMinutes: 45,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "eco-participation-rep-deee-pmcb-mention-devis-b2b",
     path: "/blog/eco-participation-rep-deee-pmcb-mention-devis-b2b",

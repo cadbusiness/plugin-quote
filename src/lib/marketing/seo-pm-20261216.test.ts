@@ -45,7 +45,7 @@ const TOOL_TITLE =
   "Vérificateur de preuve d'une facture non contestée : accord, supplément, livraison, clause de contestation, silence du client et pièces à retrouver avant de répondre";
 const TOOL_TEXT =
   "Devis, supplément, livraison, envoi de la facture, clause de contestation et comportement du client : parties bien prouvées, à l'appréciation du juge ou à prouver autrement, et dix contrôles.";
-const HUB_126 = "Cent trente-trois outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_126 = "Cent trente-quatre outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_125 = "Cent vingt-cinq outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { label: string; statut: string; texte: string };
@@ -83,7 +83,7 @@ function C(result: Resultat, label: string) {
 assert.equal(SLUG, "verificateur-preuve-facture-non-contestee-silence-client");
 assert.equal(BLOG_TOOL_PREUVE_FACTURE_NON_CONTESTEE, TOOL_PATH);
 assert.equal(BLOG_TOOL_AVIS_PENALITE_LOGISTIQUE, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[11]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[12]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["funnel", "relances"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisDetail);
@@ -139,10 +139,10 @@ assert.ok(outilsHub.includes("vérificateur de preuve d'une facture non contest�
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 133);
-assert.equal(BLOG_POSTS.length, 154);
+assert.equal(BLOG_TOOLS.length, 134);
+assert.equal(BLOG_POSTS.length, 155);
 assert.equal(outilsHubIntro(), HUB_126);
-assert.equal(outilsHubIntro(133), outilsHubIntro());
+assert.equal(outilsHubIntro(134), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(125), HUB_125);
 

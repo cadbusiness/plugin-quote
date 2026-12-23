@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "debours-frais-refactures-reel-tva-devis-b2b": [
+  {
+    q: "1. Quelle est la différence exacte entre un débours et une refacturation de frais au réel ?",
+    a: "Un débours (article 267 II 2° du CGI) est une dépense payée par le prestataire au nom et pour le compte du client, sous mandat préalable, avec une facture du tiers libellée au nom du client, comptabilisée en compte de tiers (467) et remboursée à l'euro près sans marge ni TVA ajoutée. Une refacturation de frais au réel (article 267 I 2° du CGI) concerne une dépense engagée par le prestataire à son propre nom pour réaliser sa mission : elle entre dans son chiffre d'affaires HT et subit la TVA au taux de la prestation principale.",
+  },
+  {
+    q: "2. Peut-on passer des billets de train SNCF ou des nuits d'hôtel en débours hors TVA ?",
+    a: "En règle générale, non. Le train et l'hôtel des collaborateurs du prestataire sont des moyens nécessaires à l'exécution de sa propre prestation, et les justificatifs sont émis au nom du prestataire ou du voyageur. Ils relèvent donc de la refacturation de frais accessoires (CGI 267 I 2°), soumise à la TVA au taux de la prestation principale (souvent 20 %). La seule façon d'éviter cette refacturation est que le client réserve et règle directement les billets et l'hôtel à son propre nom.",
+  },
+  {
+    q: "3. Pourquoi un billet de train ou un frais exonéré subit-il 20 % de TVA quand on le refacture ?",
+    a: "L'article 267 I 2° du CGI intègre les frais accessoires dans la base imposable de la prestation principale. Ils perdent donc leur régime fiscal propre et prennent le taux de TVA de cette prestation (20 % en taux normal selon l'article 278 du CGI). De plus, comme la TVA sur le transport de voyageurs et l'hébergement n'est pas déductible pour le prestataire, sa base HT refacturée correspond au montant TTC qu'il a payé, sur lequel il ajoute 20 % de TVA.",
+  },
+  {
+    q: "4. Un micro-entrepreneur (auto-entrepreneur) en franchise en base a-t-il intérêt à utiliser les débours ?",
+    a: "Oui, sur les achats réellement éligibles au débours strict (mandat écrit, facture au nom du client, remboursement au centime près, compte de passage). Les vrais débours n'entrent pas dans le chiffre d'affaires encaissé : ils ne consomment donc ni le plafond de chiffre d'affaires de la micro-entreprise ni le seuil de franchise en base de TVA, et ils ne subissent pas de cotisations sociales. À l'inverse, des frais refacturés au réel ou au forfait entrent intégralement dans le chiffre d'affaires déclaré.",
+  },
+  {
+    q: "5. Que se passe-t-il en contrôle fiscal si une seule des 4 conditions du débours manque ?",
+    a: "Les quatre conditions de l'article 267 II 2° du CGI sont cumulatives. Si la facture du tiers est au nom du prestataire, s'il n'y a pas de mandat préalable, si une marge a été ajoutée ou si la dépense a été enregistrée en charges/produits plutôt qu'en compte de passage (467), l'administration fiscale requalifie la somme en élément du prix imposable (CGI 267 I 2°). Elle peut alors rappeler la TVA correspondante sur les exercices non prescrits, augmentée des intérêts de retard et d'éventuelles majorations.",
+  },
+  {
+    q: "6. Peut-on facturer une commission de gestion en plus d'un débours strict ?",
+    a: "Oui, à condition de séparer strictement les deux lignes sur le devis et sur la facture. La première ligne reprend le débours exact TTC payé au tiers, hors base TVA, appuyé sur la facture originale au nom du client. La seconde ligne facture vos honoraires de gestion, d'achat ou de coordination en HT, soumis à la TVA à 20 % et intégrés dans votre chiffre d'affaires. Ne mélangez jamais les deux montants sur une même ligne.",
+  },
+  {
+    q: "7. Comment récupérer la TVA sur une dépense passée en débours strict ?",
+    a: "Le prestataire ne récupère aucune TVA sur un débours strict, puisque la facture n'est pas à son nom et ne passe pas dans ses charges. C'est le client final, dont le nom figure sur la facture originale du tiers, qui comptabilise la charge et déduit la TVA selon ses propres règles. C'est pourquoi le prestataire doit impérativement remettre la facture originale (ou une copie conforme aux règles fiscales) avec son relevé de débours.",
+  },
+  {
+    q: "8. Une avance de débours versée à la signature du devis est-elle soumise à TVA ?",
+    a: "Non, si elle correspond à un vrai mandat de débours conforme à l'article 267 II 2° du CGI. L'avance est enregistrée en compte de tiers (467) et régularisée à l'euro près à la fin de la mission (remboursement du trop-perçu ou appel du complément sur justificatifs). En revanche, un acompte sur prestations ou sur un forfait frais déclenche l'exigibilité de la TVA à l'encaissement (article 269 du CGI) et doit faire l'objet d'une facture d'acompte (article 289 I 1 c du CGI).",
+  },
+  {
+    q: "9. Faut-il préférer la refacturation au réel ou le forfait frais sur un devis B2B ?",
+    a: "Pour un client assujetti à la TVA à 100 % et sur des petits frais répétitifs (déplacements, repas, consommables courants), le forfait frais HT est souvent préférable : zéro collecte de reçus à annexer, budget connu d'avance pour l'acheteur, et possibilité d'intégrer le temps administratif dans le prix. La refacturation au réel plafonnée reste pertinente quand les montants varient fortement selon le calendrier ou la distance. Le débours strict est à réserver aux achats importants au nom du client ou aux clients non assujettis à la TVA.",
+  },
+  {
+    q: "10. QuoteBuilder calcule-t-il automatiquement la TVA sur les débours et frais refacturés ?",
+    a: "Non. QuoteBuilder ne génère pas de facture, ne calcule pas la TVA (articles 267 et 269 du CGI) et ne gère pas de compte de tiers comptable (467) ni d'avance de trésorerie. Le PDF qu'il produit porte la mention « Document indicatif, non contractuel. ». En revanche, il permet de collecter dès le funnel de demande les informations indispensables (lieu d'intervention, prise en charge directe des frais, adresse de facturation, plafond) et de standardiser vos lignes forfaitaires avant d'émettre votre devis contractuel et votre facture dans votre logiciel comptable.",
+  },
+  ],
   "eco-participation-rep-deee-pmcb-mention-devis-b2b": [
   {
     q: "L'éco-participation doit-elle apparaître sur un devis B2B ?",
