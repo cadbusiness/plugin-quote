@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "minimum-de-commande-frais-petite-commande-forfait-traitement-devis-b2b": [
+  {
+    q: "1. Est-il légal d'imposer un minimum de commande à un client professionnel en France ?",
+    a: "Oui. Entre professionnels, la liberté contractuelle (article 1102 du code civil) et la liberté des prix (article L. 410-2 du code de commerce) autorisent un fournisseur à fixer un minimum de commande en montant HT ou en quantité, à condition d'en informer le client avant la vente et de ne pas commettre d'abus de position dominante ou de dépendance économique (article L. 420-2 du code de commerce).",
+  },
+  {
+    q: "2. Peut-on refuser une commande B2B inférieure au minimum sans commettre un refus de vente illégal ?",
+    a: "Oui, en principe. L'interdiction générale du refus de vente concerne les ventes aux consommateurs, pas les relations entre professionnels. En B2B, refuser une commande qui ne respecte pas vos CGV communiquées au préalable est licite, sauf situation d'entente anticoncurrentielle (L. 420-1), d'abus de position dominante ou de dépendance économique (L. 420-2), ou de rupture brutale d'une relation commerciale établie sans préavis (L. 442-1).",
+  },
+  {
+    q: "3. Les frais de petite commande sont-ils soumis à la TVA ?",
+    a: "Oui. L'article 267 I 2° du code général des impôts inclut dans la base d'imposition de la TVA tous les frais accessoires aux livraisons de biens ou prestations de services demandés aux clients. Les frais de petite commande ou de dossier suivent donc le taux de TVA de la vente principale (en général 20 % selon l'article 278 du CGI).",
+  },
+  {
+    q: "4. Quel montant choisir pour des frais de petite commande en B2B ?",
+    a: "Partez de votre coût fixe réel par commande (saisie, préparation, emballage interne, facturation, suivi), souvent compris entre 25 et 55 euros HT en PME B2B. Un forfait fixe de 15 à 35 euros HT sous un seuil de 150 à 300 euros HT couvre généralement la perte sèche sans paraître prohibitif. Testez votre propre structure de coûts avec notre [calculateur de minimum de commande](/outils/calculateur-minimum-commande-frais-petite-commande-devis).",
+  },
+  {
+    q: "5. Peut-on facturer des frais de petite commande s'ils sont seulement dans les CGV et pas sur le devis ?",
+    a: "Non, c'est très risqué. Selon l'article 1119 du code civil, les conditions particulières l'emportent sur les conditions générales en cas de discordance, et les CGV doivent avoir été portées à la connaissance du client et acceptées avant la commande. Si le devis accepté ne comporte pas la ligne de frais, le client est fondé à la refuser sur la facture.",
+  },
+  {
+    q: "6. Quelle est la différence entre frais de petite commande et frais de port ?",
+    a: "Les frais de port couvrent le transport physique de la marchandise (transporteur, affrètement, messagerie) et s'effacent souvent au-dessus d'un seuil de franco de port. Les frais de petite commande couvrent vos coûts fixes internes de traitement (saisie, picking, facturation, relance). Les deux lignes sont distinctes et peuvent se cumuler si le devis les détaille clairement.",
+  },
+  {
+    q: "7. Peut-on appliquer un minimum de commande différent selon les clients ?",
+    a: "Oui. L'article L. 441-1 du code de commerce autorise expressément la différenciation des CGV selon les catégories d'acheteurs (par exemple revendeurs, comptes sous contrat-cadre, acheteurs ponctuels). Les critères de catégorie doivent simplement rester objectifs et cohérents.",
+  },
+  {
+    q: "8. Que faire si un client regroupe plusieurs petites commandes ou demande une livraison partielle ?",
+    a: "Si le client regroupe ses besoins sur un seul bon de commande livré en une seule fois et dépassant le seuil HT, le forfait ne s'applique pas : c'est précisément l'objectif recherché. En revanche, si la commande initiale dépasse le seuil et que vous devez livrer en deux fois à cause d'une rupture de stock de votre côté, vous ne pouvez pas facturer de frais de petite commande sur le reliquat.",
+  },
+  {
+    q: "9. Faut-il un préavis pour instaurer un minimum de commande chez un client historique ?",
+    a: "Oui, par prudence juridique et commerciale. Imposer brusquement un seuil élevé à un client régulier avec lequel vous entretenez une relation suivie depuis plusieurs années peut déclencher un contentieux sur le terrain de la rupture brutale ou de la modification unilatérale (article L. 442-1 du code de commerce). Un préavis écrit de 30 à 60 jours calendaires (davantage pour un très gros compte ancien) sécurise la transition.",
+  },
+  {
+    q: "10. Comment calculer la TVA des frais de petite commande si le devis contient deux taux de TVA ?",
+    a: "Si le devis porte à la fois sur des biens à taux réduit (5,5 % ou 10 %) et des biens à taux normal (20 %), vous pouvez soit ventiler le forfait au prorata du montant HT de chaque taux, soit l'affecter au taux normal de 20 % s'il est présenté comme une prestation distincte de traitement administratif. Dans tous les cas, la ventilation doit apparaître clairement dans le récapitulatif TVA du devis et de la facture.",
+  },
+  ],
+  "remise-fin-annee-rfa-ristourne-volume-avoir-annuel-devis-b2b": [
+  {
+    q: "1. Quelle est la différence entre une remise, un rabais et une ristourne (RFA) ?",
+    a: "Un rabais compense un défaut de qualité ou un retard ponctuel. Une remise est une réduction commerciale liée à une commande donnée (quantité, fidélité) et portée directement sur la facture. Une ristourne (ou RFA) est calculée de façon différée sur l'ensemble des opérations réalisées avec un client pendant une période donnée (trimestre, semestre ou année) et donne lieu à un avoir séparé.",
+  },
+  {
+    q: "2. La convention écrite est-elle obligatoire pour accorder une RFA en B2B ?",
+    a: "Entre un fournisseur et un distributeur (ou un prestataire de services dans le champ de l'article L. 441-3 du code de commerce), une convention écrite fixant les réductions de prix est obligatoire et doit être signée au plus tard le 1er mars de l'année d'application. Avec un client utilisateur final hors L. 441-3, un devis-cadre ou un contrat-cadre écrit n'est pas soumis à l'échéance du 1er mars mais reste indispensable pour prouver les paliers et l'assiette.",
+  },
+  {
+    q: "3. Vaut-il mieux calculer une RFA par tranches progressives ou au premier euro ?",
+    a: "Presque toujours par tranches progressives. Le calcul au premier euro crée un effet falaise brutal au passage de chaque palier, où une petite commande supplémentaire peut réduire votre chiffre d'affaires net encaissé. Les tranches progressives garantissent une marge positive sur chaque euro vendu en plus.",
+  },
+  {
+    q: "4. Faut-il appliquer la TVA sur une facture d'avoir de RFA ?",
+    a: "Selon les articles 267 II 1° et 272-1 du CGI, vous pouvez émettre un avoir comportant la TVA correspondante (que vous déduisez de votre TVA collectée et que le client assujetti doit reverser). Entre deux entreprises assujetties avec droit à déduction intégral, vous pouvez aussi émettre l'avoir « net de taxe » avec mention explicite, ce qui évite les mouvements de TVA des deux côtés.",
+  },
+  {
+    q: "5. Un client peut-il déduire sa RFA lui-même sur sa facture de décembre ?",
+    a: "Non. Tant que la période n'est pas close, que le décompte n'est pas validé et que l'avoir n'est pas émis, la créance de RFA n'est ni certaine, ni liquide, ni exigible au sens de l'article 1347 du code civil. Une déduction unilatérale constitue un impayé partiel.",
+  },
+  {
+    q: "6. Les frais de port et d'emballage entrent-ils dans le calcul de la RFA ?",
+    a: "En pratique commerciale saine, non : la RFA récompense le volume de produits ou de prestations vendus, pas les frais de transport, d'emballage ou les éco-participations. Mais pour éviter toute discussion en fin d'année, cette exclusion doit être écrite noir sur blanc dans votre clause d'assiette.",
+  },
+  {
+    q: "7. Que devient la RFA si le client a des factures impayées ou des retards de paiement ?",
+    a: "Si votre clause subordonne l'exigibilité de la RFA au paiement intégral des factures de l'exercice, vous êtes fondé à suspendre le versement jusqu'à l'encaissement complet, voire à exclure de l'assiette les factures restées impayées. Sans clause écrite, il est beaucoup plus difficile de refuser la ristourne sur une facture payée en retard.",
+  },
+  {
+    q: "8. Comment comptabiliser une RFA quand l'avoir est émis en janvier pour l'année précédente ?",
+    a: "En vertu du principe d'indépendance des exercices, la ristourne afférente aux ventes de l'année N doit être provisionnée à la clôture de l'exercice N en « clients - rabais, remises, ristournes à accorder » (compte 4198) par le débit du compte 709 (RRR accordés par l'entreprise), même si la facture d'avoir physique est émise en janvier N+1.",
+  },
+  {
+    q: "9. Peut-on cumuler une remise sur devis, un escompte de paiement anticipé et une RFA ?",
+    a: "Oui, mais vérifiez l'empilement sur votre marge avant de signer. Une remise sur devis de 5 %, un [escompte pour paiement anticipé](/outils/calculateur-escompte-paiement-anticipe) de 2 % et une RFA de 4 % réduisent votre marge de près de 11 points. Précisez dans la clause d'assiette si les affaires ayant déjà reçu une remise spéciale sur devis sont exclues du calcul de la RFA.",
+  },
+  {
+    q: "10. Que faire si un client retourne de la marchandise en janvier après avoir franchi un palier en décembre ?",
+    a: "Prévoyez dans votre clause que tout retour de marchandise livrée sur l'exercice N, même constaté début N+1 avant l'arrêté du décompte, vient en déduction du chiffre d'affaires éligible de l'exercice N. Cela neutralise les commandes gonflées artificiellement fin décembre pour atteindre un seuil.",
+  },
+  ],
   "debours-frais-refactures-reel-tva-devis-b2b": [
   {
     q: "1. Quelle est la différence exacte entre un débours et une refacturation de frais au réel ?",

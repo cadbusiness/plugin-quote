@@ -388,6 +388,9 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Calculateur d'éco-participation DEEE et PMCB sur devis B2B : https://www.quotebuilder.co/outils/calculateur-eco-participation-deee-pmcb-devis
 - Débours et frais refacturés au réel sur un devis B2B : différence juridique, TVA (CGI 267 II 2°) et justificatifs : https://www.quotebuilder.co/blog/debours-frais-refactures-reel-tva-devis-b2b
 - Calculateur de débours et frais refacturés (TVA CGI 267) sur devis B2B : https://www.quotebuilder.co/outils/calculateur-debours-frais-refactures-tva-devis
+- Minimum de commande (MOQ), frais de petite commande et forfait de traitement sur un devis B2B : https://www.quotebuilder.co/blog/minimum-de-commande-frais-petite-commande-forfait-traitement-devis-b2b
+- Remise de fin d'année (RFA), ristourne sur volume et avoir annuel sur un devis B2B : paliers, TVA (CGI 272) et convention : https://www.quotebuilder.co/blog/remise-fin-annee-rfa-ristourne-volume-avoir-annuel-devis-b2b
+- Calculateur minimum de commande (MOQ) et frais de petite commande B2B : https://www.quotebuilder.co/outils/calculateur-minimum-commande-frais-petite-commande-devis
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 

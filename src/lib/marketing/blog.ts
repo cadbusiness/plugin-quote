@@ -209,6 +209,7 @@ export const BLOG_TOOL_MONTAGE_INSTALLATION_ATTENTE = "/outils/calculateur-monta
 export const BLOG_TOOL_LOCATION_MATERIEL_PROFESSIONNEL = "/outils/calculateur-devis-location-materiel-professionnel";
 export const BLOG_TOOL_ECO_PARTICIPATION_REP = "/outils/calculateur-eco-participation-deee-pmcb-devis";
 export const BLOG_TOOL_DEBOURS_FRAIS_REFACTURES = "/outils/calculateur-debours-frais-refactures-tva-devis";
+export const BLOG_TOOL_MINIMUM_COMMANDE = "/outils/calculateur-minimum-commande-frais-petite-commande-devis";
 
 export type BlogTool = {
   href: string;
@@ -328,6 +329,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     132: "Cent trente-deux",
     133: "Cent trente-trois",
     134: "Cent trente-quatre",
+    135: "Cent trente-cinq",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1138,9 +1140,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Vérifiez les 4 conditions cumulatives de l'article 267 II 2° du CGI, comparez le régime débours strict, la refacturation au réel et le forfait frais, puis copiez une clause de devis B2B adaptée.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_MINIMUM_COMMANDE,
+    title: "Calculateur minimum de commande (MOQ) et frais de petite commande B2B",
+    text: "Mesurez votre seuil de rentabilité par commande, comparez l'impact annuel de quatre stratégies (sans règle, forfait fixe, complément dégressif ou MOQ ferme) avec TVA selon l'article 267 I 2° du CGI, et copiez votre clause prête à coller sur vos devis et CGV.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "minimum-de-commande-frais-petite-commande-forfait-traitement-devis-b2b",
+    path: "/blog/minimum-de-commande-frais-petite-commande-forfait-traitement-devis-b2b",
+    title: "Minimum de commande (MOQ), frais de petite commande et forfait de traitement sur un devis B2B",
+    description: "Minimum de commande B2B, frais de petite commande et forfait de traitement sur devis : légalité (Code de commerce L. 441-1, L. 420-2), TVA à 20 % (CGI 267 I 2°), exemple chiffré sur 120 commandes, 5 clauses prêtes à copier et calculateur gratuit.",
+    publishedAt: "2026-12-23",
+    readingMinutes: 28,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.produits,
+    pinned: false,
+  },
+  {
+    slug: "remise-fin-annee-rfa-ristourne-volume-avoir-annuel-devis-b2b",
+    path: "/blog/remise-fin-annee-rfa-ristourne-volume-avoir-annuel-devis-b2b",
+    title: "Remise de fin d'année (RFA), ristourne sur volume et avoir annuel sur un devis B2B : paliers, TVA (CGI 272) et convention",
+    description: "RFA et ristourne sur volume en B2B : convention écrite (L. 441-3), tranches progressives contre premier euro, TVA sur avoir (CGI 267 II 1° et 272), exemple chiffré sur 120 000 € HT et 5 clauses prêtes à copier.",
+    publishedAt: "2026-12-23",
+    readingMinutes: 24,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "debours-frais-refactures-reel-tva-devis-b2b",
     path: "/blog/debours-frais-refactures-reel-tva-devis-b2b",
