@@ -203,7 +203,7 @@ export function CalculateurMinimumCommandeFraisPetiteCommandeDevisCalculator() {
           <section className="rounded-2xl bg-white p-5 ring-1 ring-mk-border sm:p-6">
             <h2 className="text-base font-semibold">Comparaison des quatre scénarios</h2>
             <div className="mt-4 overflow-x-auto">
-              <table className="w-full min-w-[640px] text-left text-sm">
+              <table className="w-full min-w-[760px] text-left text-sm">
                 <thead>
                   <tr className="text-[12px] uppercase tracking-wide text-mk-muted">
                     <th className="py-2 pr-2">Scénario</th>
@@ -219,12 +219,12 @@ export function CalculateurMinimumCommandeFraisPetiteCommandeDevisCalculator() {
                   {rows.map((row) => (
                     <tr key={row.name} className="border-t border-mk-border">
                       <td className="py-2 pr-2">{row.name}</td>
-                      <td className="py-2 pr-2 text-right tabular-nums">{fmtEur(row.d.fraisHt)}</td>
-                      <td className="py-2 pr-2 text-right tabular-nums">{fmtEur(row.d.tva)}</td>
-                      <td className="py-2 pr-2 text-right tabular-nums">{fmtEur(row.d.totalTtc)}</td>
+                      <td className="whitespace-nowrap py-2 pr-2 text-right tabular-nums">{fmtEur(row.d.fraisHt)}</td>
+                      <td className="whitespace-nowrap py-2 pr-2 text-right tabular-nums">{fmtEur(row.d.tva)}</td>
+                      <td className="whitespace-nowrap py-2 pr-2 text-right tabular-nums">{fmtEur(row.d.totalTtc)}</td>
                       <td
                         className={
-                          "py-2 pr-2 text-right tabular-nums font-semibold " +
+                          "whitespace-nowrap py-2 pr-2 text-right tabular-nums font-semibold " +
                           (row.d.netUnitaire < 0 ? "text-rose-800" : "text-emerald-800")
                         }
                       >
@@ -232,13 +232,13 @@ export function CalculateurMinimumCommandeFraisPetiteCommandeDevisCalculator() {
                       </td>
                       <td
                         className={
-                          "py-2 pr-2 text-right tabular-nums font-semibold " +
+                          "whitespace-nowrap py-2 pr-2 text-right tabular-nums font-semibold " +
                           (row.d.netAnnuel < 0 ? "text-rose-800" : "text-emerald-800")
                         }
                       >
                         {signedEur(row.d.netAnnuel)}
                       </td>
-                      <td className="py-2 text-right tabular-nums">{row.gain}</td>
+                      <td className="whitespace-nowrap py-2 text-right tabular-nums">{row.gain}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -304,7 +304,7 @@ function SelectField({
       <label htmlFor={id} className="text-sm font-medium">
         {label}
       </label>
-      <select id={id} className={fieldClass} value={value} onChange={(event) => onChange(id, event.target.value)}>
+      <select id={id} className={fieldClass + " pr-8"} value={value} onChange={(event) => onChange(id, event.target.value)}>
         {Object.entries(options).map(([optionValue, optionLabel]) => (
           <option key={optionValue} value={optionValue}>
             {optionLabel}
@@ -370,7 +370,7 @@ function Metric({
   return (
     <div>
       <dt className="text-sm text-mk-muted">{label}</dt>
-      <dd className={"text-lg font-semibold tabular-nums " + color}>{value}</dd>
+      <dd className={"whitespace-nowrap text-lg font-semibold tabular-nums " + color}>{value}</dd>
       <p className="mt-1 text-[12px] leading-5 text-mk-muted">{hint}</p>
     </div>
   );
