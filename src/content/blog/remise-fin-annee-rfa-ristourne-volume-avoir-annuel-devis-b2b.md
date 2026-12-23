@@ -182,7 +182,7 @@ Négocier une RFA rentable commence bien avant le mois de décembre : tout se jo
 
 QuoteBuilder vous aide à garder un suivi propre dès le premier contact :
 
-- **Parcours public de demande de devis** : le prospect renseigne ses quantités estimées et sa fréquence d'achat dans un parcours structuré, et peut joindre un cahier des charges annuel ou un bordereau de quantités via la zone « Plan (PDF ou image) » sur l'étape Personnalisation (PDF, JPEG, PNG ou WebP, 10 Mo maximum). Précision utile : seule cette zone stocke réellement un fichier côté prospect ; pour vos questions personnalisées, utilisez des champs texte, nombre ou choix.
+- **Parcours public de demande de devis** : le prospect renseigne ses quantités estimées et sa fréquence d'achat dans un parcours structuré, et peut joindre un cahier des charges annuel ou un bordereau de quantités via la zone « Plan (PDF ou image) » sur l'étape Personnalisation (PDF, JPEG, PNG ou WebP, 10 Mo maximum). Précision utile : seuls cette zone et l'envoi ultérieur depuis l'espace prospect via « Compléter la demande » (jusqu'à 10 Mo) stockent réellement un fichier côté prospect ; pour vos questions personnalisées, utilisez des champs texte, nombre ou choix.
 - **Catalogue de produits** : vous centralisez vos prix unitaires publics de référence pour éviter de mélanger tarif catalogue éligible à la RFA et offres promotionnelles nettes.
 - **Liste des dossiers et notes internes** : chaque demande de devis reste tracée avec son statut et vos notes internes (compte éligible RFA, taux de palier en cours, exclusions négociées), ce qui aligne les commerciaux et l'administration des ventes toute l'année.
 
