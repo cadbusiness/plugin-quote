@@ -393,6 +393,9 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Calculateur minimum de commande (MOQ) et frais de petite commande B2B : https://www.quotebuilder.co/outils/calculateur-minimum-commande-frais-petite-commande-devis
 - Facture pro forma ou devis B2B : différence, valeur juridique, TVA et mentions : https://www.quotebuilder.co/blog/facture-pro-forma-difference-devis-valeur-juridique-tva-b2b
 - Vérificateur de facture pro forma et devis B2B : https://www.quotebuilder.co/outils/verificateur-facture-pro-forma-devis-b2b
+- Indexation carburant et pied de facture sur un devis B2B : règle légale, formule CNR et calcul : https://www.quotebuilder.co/blog/indexation-carburant-pied-de-facture-transport-devis-b2b
+- Droit de rétention du fournisseur sur un bien client impayé : conditions, limites et clause devis B2B : https://www.quotebuilder.co/blog/droit-de-retention-fournisseur-materiel-client-impaye-devis-b2b
+- Calculateur d'indexation carburant et pied de facture B2B : https://www.quotebuilder.co/outils/calculateur-indexation-carburant-pied-facture-devis
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 

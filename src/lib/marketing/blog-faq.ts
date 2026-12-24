@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "indexation-carburant-pied-de-facture-transport-devis-b2b": [
+  {
+    q: "1. L'indexation carburant en pied de facture est-elle obligatoire sur un transport routier ?",
+    a: "Oui pour tout transport public routier de marchandises soumis au droit français, ainsi que pour le commissionnaire de transport (Code des transports, articles L. 3222-1, L. 3222-2 et L. 1432-11). La révision du prix en fonction de la variation des produits énergétiques joue de plein droit entre la date du contrat et la date de réalisation du transport, et la facture doit faire apparaître ces charges. Les parties ne peuvent pas y renoncer par contrat.",
+  },
+  {
+    q: "2. Que se passe-t-il si le devis de transport n'indique ni part carburant ni indice de référence ?",
+    a: "L'article L. 3222-2 du Code des transports prévoit un mécanisme par défaut. La part des charges de carburant dans le prix du transport et l'indice de référence à la date du contrat sont alors déterminés par référence aux indices synthétiques et aux prix publiés par le Comité national routier (CNR), ou par défaut à l'indice gazole du CNR. L'absence de mention sur le devis n'empêche pas la révision.",
+  },
+  {
+    q: "3. Un négociant ou un industriel qui livre en compte propre peut-il facturer un pied de facture carburant ?",
+    a: "Il n'est pas soumis au régime légal obligatoire des articles L. 3222-1 et L. 3222-2, qui vise le contrat de transport public routier de marchandises et la commission de transport. En revanche, il peut prévoir une clause contractuelle d'indexation du port ou de surcharge carburant sur son devis et ses CGV (Code civil, articles 1103 et 1104). Sans clause acceptée par le client, il ne peut pas ajouter de surcharge au moment de la facture.",
+  },
+  {
+    q: "4. La révision carburant joue-t-elle aussi à la baisse si le prix du gazole recule ?",
+    a: "Oui. Les articles L. 3222-1 et L. 3222-2 parlent de variation du coût des produits énergétiques, pas seulement de hausse. Si l'indice de référence recule entre la date du devis accepté et la date de réalisation du transport, le pied de facture devient négatif et vient en déduction du prix du transport HT.",
+  },
+  {
+    q: "5. Comment calculer le montant du pied de facture carburant avec l'indice CNR ?",
+    a: "On applique la formule : Surcharge HT = Prix transport initial HT x Part carburant (%) x ((Indice réalisation - Indice référence) / Indice référence). Par exemple, pour un transport de 1 850,00 € HT avec une part carburant de 24 % et un indice passant de 150,00 à 168,75 (+12,50 %), le coefficient est de +3,00 % et le pied de facture ressort à +55,50 € HT.",
+  },
+  {
+    q: "6. Le pied de facture carburant est-il soumis à la TVA ?",
+    a: "Oui. En application de l'article 267, I, 2° du CGI, les frais accessoires aux livraisons de biens ou prestations de services, dont les frais de transport, entrent dans la base d'imposition à la TVA. Le pied de facture suit donc le même régime et le même taux de TVA que la prestation de transport principale (en pratique 20 % pour un transport intérieur en France, ou exonération si le transport principal est exonéré à l'export).",
+  },
+  {
+    q: "7. Peut-on inclure la surcharge carburant dans le prix forfaitaire du transport sans ligne séparée ?",
+    a: "Non dans le cadre d'un transport public routier de marchandises. Les articles L. 3222-1 et L. 3222-2 imposent que la facture fasse apparaître les charges de produits énergétiques supportées par l'entreprise pour la réalisation de l'opération de transport. Les noyer dans un forfait global expose le transporteur à un défaut de mention et à des contestations client.",
+  },
+  {
+    q: "8. Une remise commerciale accordée au client s'applique-t-elle aussi sur le pied de facture ?",
+    a: "En principe non, sauf stipulation contractuelle contraire explicite. La remise commerciale négociée sur le tarif de transport réduit la base du prix transport, pas le mécanisme légal de répercussion de la variation énergétique. Mieux vaut écrire sur le devis si la base de calcul du pied de facture est le tarif brut ou le tarif net de remise, afin d'éviter tout désaccord en fin de mois.",
+  },
+  {
+    q: "9. Quelle date d'indice CNR retenir entre le devis, la commande et la livraison ?",
+    a: "La loi retient deux bornes : la date du contrat (date de l'accord sur le devis ou de la commande ferme) et la date de réalisation de l'opération de transport (date d'enlèvement ou de livraison prévue au contrat). Pour les contrats récurrents, les parties fixent souvent un indice mensuel CNR publié le mois précédent la facturation, ce qui simplifie le contrôle par le service comptable du client.",
+  },
+  {
+    q: "10. Le mécanisme couvre-t-il aussi les groupes frigorifiques et les énergies alternatives au gazole ?",
+    a: "Oui. Depuis la réforme des articles L. 3222-1 et L. 3222-2 par la loi de finances pour 2020 (loi n° 2019-1479 du 28 décembre 2019, art. 60), le texte couvre l'ensemble des produits énergétiques de propulsion (gazole, GNV, bioGNV, biocarburants, électricité) au I, ainsi que les produits énergétiques nécessaires au fonctionnement des groupes frigorifiques autonomes au II.",
+  },
+  ],
+  "droit-de-retention-fournisseur-materiel-client-impaye-devis-b2b": [
+  {
+    q: "1. Un fournisseur peut-il retenir le matériel d'un client qui n'a pas payé sa facture ?",
+    a: "Oui, si trois conditions cumulatives sont réunies : vous détenez effectivement et régulièrement le bien, votre créance est certaine, liquide et exigible (ou le vendeur fait face à une insolvabilité avérée au titre de l'article 1613 du Code civil), et il existe un lien de connexité entre le bien retenu et la créance impayée (article 2286 du Code civil).",
+  },
+  {
+    q: "2. Faut-il une clause écrite sur le devis pour exercer le droit de rétention ?",
+    a: "Non pour les cas légaux prévus par l'article 2286 (2° et 3°), l'article 1612 (vendeur impayé avant délivrance) ou l'article 1948 (dépositaire). Le droit de rétention existe alors de plein droit. En revanche, une clause sur le devis ou les CGV reste très utile pour étendre la rétention par connexité conventionnelle (2286, 1°), encadrer la restitution contre virement irrévocable et chiffrer des frais de garde.",
+  },
+  {
+    q: "3. Que se passe-t-il si je rends le matériel contre une simple preuve de virement non crédité ?",
+    a: "Vous perdez immédiatement et définitivement votre droit de rétention. L'article 2286 du Code civil prévoit que le droit de rétention se perd par le dessaisissement volontaire. Si le virement est annulé ou frauduleux après la sortie du bien de vos locaux, vous ne pouvez plus récupérer la machine de votre propre initiative.",
+  },
+  {
+    q: "4. Puis-je vendre le bien retenu pour me payer si le client ne règle jamais ?",
+    a: "Non. Le droit de rétention est un moyen de pression passif, pas un droit de se faire justice soi-même. Vous ne pouvez pas vendre le bien client ni vous l'approprier sans titre exécutoire (jugement, ordonnance d'injonction de payer) et saisie par commissaire de justice, ou hors procédure légale spécifique.",
+  },
+  {
+    q: "5. Le droit de rétention résiste-t-il au redressement ou à la liquidation judiciaire du client ?",
+    a: "Oui, pour le droit de rétention avec dépossession matérielle (2286, 1°, 2° et 3°). Même si l'ouverture de la procédure interdit de payer les créances antérieures, l'article L. 622-7, II du Code de commerce permet au juge-commissaire d'autoriser le paiement pour retirer une chose légitimement retenue lorsque ce retrait est justifié par la poursuite de l'activité. En liquidation judiciaire, en cas de vente par le liquidateur, le droit de rétention est reporté de plein droit sur le prix (article L. 642-20-1).",
+  },
+  {
+    q: "6. Quelle est la différence entre droit de rétention et clause de réserve de propriété ?",
+    a: "La clause de réserve de propriété (article 2367 du Code civil) suspend le transfert de propriété d'un bien que vous avez vendu et déjà livré chez le client, afin de pouvoir le revendiquer en cas d'impayé. Le droit de rétention (article 2286) repose sur la détention physique du bien dans vos locaux, même si ce bien appartient déjà au client (machine en réparation, moule confié, stock en entrepôt).",
+  },
+  {
+    q: "7. Puis-je retenir une machine pour une ancienne facture qui concerne un autre chantier ?",
+    a: "Pas automatiquement. Sans lien de connexité matérielle (la créance porte sur le bien retenu) ni connexité juridique (le bien et la créance découlent d'un même contrat cadre ou d'une même relation contractuelle unique), la rétention sur un bien sans rapport avec la dette est risquée. Une clause de connexité conventionnelle dans un contrat cadre ou des CGV acceptées aide à sécuriser ce cas, sous réserve d'appréciation du juge.",
+  },
+  {
+    q: "8. Ai-je le droit de facturer des frais de garde pendant que je retiens le bien ?",
+    a: "Oui, à condition que ces frais de garde ou de stockage soient prévus au devis ou dans les CGV acceptées par le client (par exemple un tarif journalier au mètre carré ou à la palette après mise à disposition) et qu'ils restent proportionnés au coût réel de conservation. Pendant toute la rétention, vous restez tenu de conserver le bien en bon état.",
+  },
+  {
+    q: "9. Un vendeur qui a accordé un délai de paiement à 30 jours peut-il quand même retenir la marchandise avant expédition ?",
+    a: "En principe non tant que le délai court et que l'acheteur est solvable (article 1612 du Code civil). Toutefois, l'article 1613 du Code civil permet au vendeur de refuser la délivrance même s'il a accordé un délai, si depuis la vente l'acheteur est tombé en faillite ou en état de déconfiture exposant le vendeur à un danger imminent de perdre le prix, à moins que l'acheteur ne fournisse une caution.",
+  },
+  {
+    q: "10. Comment notifier proprement l'exercice du droit de rétention à un client impayé ?",
+    a: "Envoyez une notification écrite (email avec accusé de lecture doublé d'une lettre recommandée avec AR) qui cite la référence du devis et des factures échues, le montant exact TTC impayé, la description précise du bien détenu, le fondement légal (article 2286 du Code civil) et les conditions précises de restitution (virement bancaire crédité sur votre compte, plus frais de garde éventuels).",
+  },
+  ],
   "facture-pro-forma-difference-devis-valeur-juridique-tva-b2b": [
   {
     q: "1. Quelle est la différence entre un devis et une facture pro forma ?",

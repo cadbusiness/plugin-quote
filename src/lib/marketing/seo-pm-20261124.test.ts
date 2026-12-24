@@ -43,7 +43,7 @@ const TOOL_TEXT =
   "Matériel inadapté à l'usage du client : le conseil est-il dû, qui doit prouver quoi, dix points, la part discutable d'une remise à niveau, la mention de devis et le courrier.";
 const PRIOR_TOOL = "/outils/calculateur-reduction-prix-execution-imparfaite";
 const PRIOR_BLOG = "/blog/reduction-prix-execution-imparfaite-article-1223-devis-b2b";
-const HUB_101 = "Cent trente-six outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_101 = "Cent trente-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_99 = "Quatre-vingt-dix-neuf outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { id: string; point: string; statut: string; texte: string };
@@ -135,10 +135,10 @@ assert.ok(outilsHub.includes("vérificateur de devoir de conseil envers un clien
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 136);
-assert.equal(BLOG_POSTS.length, 158);
+assert.equal(BLOG_TOOLS.length, 137);
+assert.equal(BLOG_POSTS.length, 160);
 assert.equal(outilsHubIntro(), HUB_101);
-assert.equal(outilsHubIntro(136), outilsHubIntro());
+assert.equal(outilsHubIntro(137), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(99), HUB_99);
 
