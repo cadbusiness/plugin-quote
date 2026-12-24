@@ -391,6 +391,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Minimum de commande (MOQ), frais de petite commande et forfait de traitement sur un devis B2B : https://www.quotebuilder.co/blog/minimum-de-commande-frais-petite-commande-forfait-traitement-devis-b2b
 - Remise de fin d'année (RFA), ristourne sur volume et avoir annuel sur un devis B2B : paliers, TVA (CGI 272) et convention : https://www.quotebuilder.co/blog/remise-fin-annee-rfa-ristourne-volume-avoir-annuel-devis-b2b
 - Calculateur minimum de commande (MOQ) et frais de petite commande B2B : https://www.quotebuilder.co/outils/calculateur-minimum-commande-frais-petite-commande-devis
+- Facture pro forma ou devis B2B : différence, valeur juridique, TVA et mentions : https://www.quotebuilder.co/blog/facture-pro-forma-difference-devis-valeur-juridique-tva-b2b
+- Vérificateur de facture pro forma et devis B2B : https://www.quotebuilder.co/outils/verificateur-facture-pro-forma-devis-b2b
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 

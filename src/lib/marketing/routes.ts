@@ -1871,6 +1871,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-23",
   },
+  {
+    path: "/blog/facture-pro-forma-difference-devis-valeur-juridique-tva-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-23",
+  },
+  {
+    path: "/outils/verificateur-facture-pro-forma-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-23",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

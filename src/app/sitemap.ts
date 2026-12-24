@@ -198,6 +198,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/minimum-de-commande-frais-petite-commande-forfait-traitement-devis-b2b": "2026-12-23",
   "/blog/remise-fin-annee-rfa-ristourne-volume-avoir-annuel-devis-b2b": "2026-12-23",
   "/outils/calculateur-minimum-commande-frais-petite-commande-devis": "2026-12-23",
+  "/blog/facture-pro-forma-difference-devis-valeur-juridique-tva-b2b": "2026-12-23",
+  "/outils/verificateur-facture-pro-forma-devis-b2b": "2026-12-23",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

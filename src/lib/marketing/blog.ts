@@ -210,6 +210,7 @@ export const BLOG_TOOL_LOCATION_MATERIEL_PROFESSIONNEL = "/outils/calculateur-de
 export const BLOG_TOOL_ECO_PARTICIPATION_REP = "/outils/calculateur-eco-participation-deee-pmcb-devis";
 export const BLOG_TOOL_DEBOURS_FRAIS_REFACTURES = "/outils/calculateur-debours-frais-refactures-tva-devis";
 export const BLOG_TOOL_MINIMUM_COMMANDE = "/outils/calculateur-minimum-commande-frais-petite-commande-devis";
+export const BLOG_TOOL_PRO_FORMA = "/outils/verificateur-facture-pro-forma-devis-b2b";
 
 export type BlogTool = {
   href: string;
@@ -330,6 +331,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     133: "Cent trente-trois",
     134: "Cent trente-quatre",
     135: "Cent trente-cinq",
+    136: "Cent trente-six",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1146,9 +1148,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Mesurez votre seuil de rentabilité par commande, comparez l'impact annuel de quatre stratégies (sans règle, forfait fixe, complément dégressif ou MOQ ferme) avec TVA selon l'article 267 I 2° du CGI, et copiez votre clause prête à coller sur vos devis et CGV.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_PRO_FORMA,
+    title: "Vérificateur de facture pro forma et devis B2B",
+    text: "Choisissez votre contexte, vérifiez les garde-fous d'une facture pro forma (mention, numérotation PF-, absence de comptabilisation, validité, export), calculez l'acompte et la TVA exigible, et copiez les mentions prêtes à coller. Outil d'aide, pas un avis fiscal.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "facture-pro-forma-difference-devis-valeur-juridique-tva-b2b",
+    path: "/blog/facture-pro-forma-difference-devis-valeur-juridique-tva-b2b",
+    title: "Facture pro forma ou devis B2B : différence, valeur juridique, TVA et mentions",
+    description: "Facture pro forma ou devis en B2B : valeur juridique (code civil 1113 et 1114), obligation de facturation (code de commerce L. 441-9, CGI 289), TVA sur acomptes (CGI 269), export (CGI 262), TVA mentionnée à tort (CGI 283-3), numérotation, exemple chiffré, 4 modèles de mentions et vérificateur gratuit.",
+    publishedAt: "2026-12-23",
+    readingMinutes: 29,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "minimum-de-commande-frais-petite-commande-forfait-traitement-devis-b2b",
     path: "/blog/minimum-de-commande-frais-petite-commande-forfait-traitement-devis-b2b",

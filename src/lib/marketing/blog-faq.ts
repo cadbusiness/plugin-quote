@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "facture-pro-forma-difference-devis-valeur-juridique-tva-b2b": [
+  {
+    q: "1. Quelle est la différence entre un devis et une facture pro forma ?",
+    a: "Le devis est une proposition de prix et de conditions envoyée avant l'accord. S'il contient les éléments essentiels et montre la volonté d'être lié, c'est une offre (article 1114 du code civil), et son acceptation forme le contrat (article 1113). La pro forma reprend la forme d'une facture et sert surtout à informer un tiers (douane, banque, loueur, service achats) ou à demander un paiement. Aucun des deux n'est une facture.",
+  },
+  {
+    q: "2. Une facture pro forma a-t-elle une valeur juridique ?",
+    a: "Pas par elle-même. Aucun texte ne définit la pro forma. Sa portée dépend de son contenu : si elle décrit précisément la vente et montre la volonté d'être lié en cas d'acceptation, elle peut être analysée comme une offre. Si elle porte des réserves ou reprend un devis déjà accepté, elle reste un document d'information.",
+  },
+  {
+    q: "3. Peut-on demander un acompte avec une facture pro forma ?",
+    a: "Oui, la pro forma peut servir de demande de paiement. Mais à l'encaissement de l'acompte, une facture d'acompte doit être émise (article 289 du CGI, I 1 c), et la TVA devient exigible à ce moment-là (article 269 du CGI).",
+  },
+  {
+    q: "4. Faut-il mettre la TVA sur une facture pro forma ?",
+    a: "Ce n'est pas obligatoire. Si vous l'affichez, précisez qu'elle est indicative et appliquez le bon régime : TVA française pour une vente en France, exonération pour un export hors UE (CGI 262) ou une livraison intracommunautaire sous conditions (CGI 262 ter). Une TVA mentionnée à tort sur une facture est due par celui qui la mentionne (CGI 283, 3).",
+  },
+  {
+    q: "5. Comment numéroter une facture pro forma ?",
+    a: "Dans une série séparée, par exemple PF-2026-001. Les factures doivent porter un numéro unique basé sur une séquence chronologique et continue (article 242 nonies A de l'annexe II au CGI), et la pro forma ne doit pas prendre un numéro de cette suite.",
+  },
+  {
+    q: "6. Une facture pro forma doit-elle être enregistrée en comptabilité ?",
+    a: "Non. Elle ne passe ni en chiffre d'affaires, ni en TVA collectée chez le vendeur, et elle ne permet pas au client de déduire la TVA. L'acompte reçu et la vente livrée, eux, sont enregistrés à partir des vraies factures.",
+  },
+  {
+    q: "7. Pourquoi une douane demande-t-elle une facture pro forma ?",
+    a: "Pour connaître la description, la valeur, l'origine et les conditions de livraison des marchandises avant l'expédition, ou pour permettre au client d'obtenir une autorisation d'importation. La pro forma export indique aussi l'Incoterm, le code SH et la devise, sans TVA française quand l'exonération de l'article 262 du CGI s'applique.",
+  },
+  {
+    q: "8. Une banque ou un loueur peut-il demander une pro forma à son nom ?",
+    a: "Oui, c'est fréquent en location financière ou en crédit-bail : le loueur achète le matériel et demande un document à son nom, avec le nom du client utilisateur. Dans ce cas, la facture définitive doit aussi être établie au nom du loueur.",
+  },
+  {
+    q: "9. Une pro forma peut-elle remplacer une facture pour un client public ?",
+    a: "Non. Elle peut aider le service demandeur à préparer sa demande d'achat, mais la facture définitive reste obligatoire après la livraison (article L. 441-9 du code de commerce), et elle doit mentionner le numéro du bon de commande quand l'acheteur en a établi un.",
+  },
+  {
+    q: "10. Combien de temps conserver une facture pro forma ?",
+    a: "La loi impose de conserver les documents comptables et les pièces justificatives pendant dix ans (article L. 123-22 du code de commerce). Même si la pro forma n'est pas une pièce comptable, il est prudent de la garder aussi longtemps quand elle a servi à un export, un financement ou une demande d'acompte.",
+  },
+  ],
   "minimum-de-commande-frais-petite-commande-forfait-traitement-devis-b2b": [
   {
     q: "1. Est-il légal d'imposer un minimum de commande à un client professionnel en France ?",
