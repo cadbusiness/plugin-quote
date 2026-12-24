@@ -29,6 +29,7 @@ import {
   fmtPct,
   fmtPlain,
   formatEuro,
+  acompteEffectifPct,
   generateProformaMention,
   scoreGuards,
   simulateProforma,
@@ -350,6 +351,18 @@ assert.equal(diagnoseProforma({ ...BASE, contexte: "intracom", etape: "apres" })
 assert.equal(diagnoseProforma({ ...BASE, confusionFacture: true }).risque, "élevé");
 assert.equal(diagnoseProforma({ ...BASE, contexte: "inconnu" }).contexte, "france_acompte");
 
+for (const contexte of ["export", "intracom", "financement", "echantillon"] as const) {
+  const row = diagnoseProforma({ ...BASE, contexte, acompteEncaisse: true });
+  assert.equal(row.document, "Facture d'acompte", contexte);
+  assert.ok(row.explication.includes("289"), contexte + " facture d'acompte");
+  assert.equal(row.risque, "moyen", contexte);
+}
+assert.ok(diagnoseProforma({ ...BASE, contexte: "export", acompteEncaisse: true }).explication.includes("262"));
+assert.ok(diagnoseProforma({ ...BASE, contexte: "intracom", acompteEncaisse: true }).explication.includes("262 ter"));
+assert.equal(diagnoseProforma({ ...BASE, acompteDemande: false, pctAcompte: 30 }).document, "Devis");
+assert.equal(diagnoseProforma({ ...BASE, acompteDemande: true, pctAcompte: 0 }).document, "Devis");
+assert.equal(diagnoseProforma({ ...BASE, acompteDemande: false, acompteEncaisse: true }).document, "Facture d'acompte");
+
 const s = simulateProforma(BASE);
 assert.equal(s.montantHt, 18000);
 assert.equal(s.tvaTotale, 3600);
@@ -470,5 +483,51 @@ assert.equal(d.score.total, 5);
 assert.ok(d.mention.includes("6 480,00 € TTC"));
 assert.equal(d.kpiTvaAcompte, "1 080,00 €");
 assert.deepEqual(d.score, scoreGuards(DEFAULT_GUARDS, "france_acompte"));
+
+assert.equal(acompteEffectifPct({ ...BASE, acompteDemande: false, pctAcompte: 30 }), 0);
+assert.equal(acompteEffectifPct({ ...BASE, acompteDemande: true, pctAcompte: 30 }), 30);
+assert.equal(acompteEffectifPct({ ...BASE, acompteDemande: false, acompteEncaisse: true, pctAcompte: 30 }), 30);
+assert.equal(acompteEffectifPct({ ...BASE, acompteDemande: true, pctAcompte: 0 }), 0);
+
+const unchecked = compute({ ...DEFAULTS, acompteDemande: false, pctAcompte: "30" });
+assert.equal(unchecked.document, "Devis");
+assert.equal(unchecked.acompteHt, 0);
+assert.equal(unchecked.acompteTtc, 0);
+assert.equal(unchecked.tvaAcompte, 0);
+assert.equal(unchecked.resteTtc, 21600);
+assert.equal(formatEuro(unchecked.acompteTtc), "0,00 €");
+assert.ok(unchecked.alertes.some((a) => a.includes("décochée")));
+assert.ok(unchecked.alertes.some((a) => a.includes("0,00 €")));
+assert.equal(unchecked.mentionFrance.includes("6 480,00 € TTC"), false);
+assert.equal(unchecked.mentionFrance.includes("Acompte demandé à la commande"), false);
+assert.ok(unchecked.mentionConversion.includes("0 %"));
+assert.ok(unchecked.mentionConversion.includes("0,00 € TTC"));
+assert.equal(unchecked.rows.find((row) => row[0] === "Acompte HT")?.[1], "0,00 €");
+assertMentionSafe(unchecked.mentionFrance, "unchecked france");
+assertMentionSafe(unchecked.mentionConversion, "unchecked conversion");
+
+const checkedZero = compute({ ...DEFAULTS, acompteDemande: true, pctAcompte: "0" });
+assert.equal(checkedZero.document, "Devis");
+assert.equal(checkedZero.acompteTtc, 0);
+assert.equal(checkedZero.mentionFrance.includes("Acompte demandé à la commande"), false);
+assert.ok(checkedZero.alertes.some((a) => a.includes("Aucun acompte demandé")));
+
+const checkedThirty = compute({ ...DEFAULTS, acompteDemande: true, pctAcompte: "30" });
+assert.equal(checkedThirty.document, "Facture pro forma");
+assert.equal(checkedThirty.acompteTtc, 6480);
+assert.ok(checkedThirty.mentionFrance.includes("30 %"));
+assert.ok(checkedThirty.mentionFrance.includes("6 480,00 € TTC"));
+
+const collectedUnchecked = compute({
+  ...DEFAULTS,
+  acompteDemande: false,
+  acompteEncaisse: true,
+  pctAcompte: "30",
+});
+assert.equal(collectedUnchecked.document, "Facture d'acompte");
+assert.equal(collectedUnchecked.acompteTtc, 6480);
+assert.ok(collectedUnchecked.mentionFrance.includes("6 480,00 € TTC"));
+
+assert.ok(componentSrc.includes("Le taux saisi n'est pas appliqué") || componentSrc.includes("le taux saisi n'est pas appliqué"));
 
 console.log("seo pm 2026-12-23 tests ok");

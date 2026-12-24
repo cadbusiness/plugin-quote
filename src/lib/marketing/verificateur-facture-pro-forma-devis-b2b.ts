@@ -182,16 +182,44 @@ function resolveContext(value: string | undefined): ContextId {
   return value && value in CONTEXTS ? (value as ContextId) : "france_acompte";
 }
 
+export function acompteEffectifPct(input: ProformaInput) {
+  const demande = flag(input.acompteDemande);
+  const encaisse = flag(input.acompteEncaisse);
+  if (!demande && !encaisse) return 0;
+  return clamp(num(input.pctAcompte, 0), 0, 100);
+}
+
+function explicationAcompteEncaisse(ctx: ContextId) {
+  if (ctx === "export") {
+    return "L'acompte est encaissé : une facture d'acompte doit être émise (article 289 du CGI), numérotée dans la série des factures. Pour un export hors UE, cette facture est établie sans TVA française quand l'exonération de l'article 262 du CGI s'applique. La pro forma ne remplace pas cette facture.";
+  }
+  if (ctx === "intracom") {
+    return "L'acompte est encaissé : une facture d'acompte doit être émise (article 289 du CGI), numérotée dans la série des factures. Pour une livraison intracommunautaire, cette facture est établie sans TVA française si l'exonération de l'article 262 ter du CGI s'applique. La pro forma ne remplace pas cette facture.";
+  }
+  if (ctx === "financement") {
+    return "L'acompte est encaissé : une facture d'acompte doit être émise (article 289 du CGI), numérotée dans la série des factures. La TVA sur l'acompte est exigible à l'encaissement (article 269 du CGI). Si la pro forma était au nom du loueur, la facture d'acompte et la facture définitive doivent l'être aussi. La pro forma ne remplace pas cette facture.";
+  }
+  if (ctx === "echantillon") {
+    return "L'acompte est encaissé : une facture d'acompte doit être émise (article 289 du CGI), numérotée dans la série des factures. Pour des échantillons hors UE, la facture suit le régime de TVA applicable à l'envoi. La pro forma ne remplace pas cette facture.";
+  }
+  return "L'acompte est encaissé : une facture d'acompte doit être émise (article 289 du CGI), numérotée dans la série des factures. La TVA sur l'acompte est exigible à l'encaissement (article 269 du CGI). La pro forma ne remplace pas cette facture.";
+}
+
 export function diagnoseProforma(input: ProformaInput): DiagnoseResult {
   const ctx = resolveContext(input.contexte);
   const avant = input.etape !== "apres";
   const acompte = flag(input.acompteDemande);
   const encaisse = flag(input.acompteEncaisse);
+  const pctEffectif = acompteEffectifPct(input);
   let doc: string;
   let explication: string;
   let risque: string;
 
-  if (ctx === "export") {
+  if (encaisse) {
+    doc = "Facture d'acompte";
+    explication = explicationAcompteEncaisse(ctx);
+    risque = "moyen";
+  } else if (ctx === "export") {
     doc = "Facture pro forma";
     explication =
       "Pour un export hors UE, la pro forma sert à la douane, au transitaire ou à la banque du client. Elle est établie sans TVA française quand l'exonération de l'article 262 du CGI s'applique, avec l'Incoterm, le code SH et le pays d'origine. La facture définitive est émise à l'expédition, dans la série des factures.";
@@ -212,12 +240,7 @@ export function diagnoseProforma(input: ProformaInput): DiagnoseResult {
     explication =
       "Pour des échantillons gratuits envoyés hors UE, la pro forma indique une valeur à des fins douanières uniquement, avec la mention « Échantillons sans valeur commerciale ». La valeur doit rester cohérente avec le coût réel des produits.";
     risque = "faible";
-  } else if (encaisse) {
-    doc = "Facture d'acompte";
-    explication =
-      "L'acompte est encaissé : une facture d'acompte doit être émise (article 289 du CGI), numérotée dans la série des factures. La TVA sur l'acompte est exigible à l'encaissement (article 269 du CGI). La pro forma ne remplace pas cette facture.";
-    risque = "moyen";
-  } else if (avant && !acompte) {
+  } else if (avant && (!acompte || pctEffectif === 0)) {
     doc = "Devis";
     explication =
       "Avant l'accord et sans acompte à demander, le devis est le bon document. Un devis qui contient les éléments essentiels et montre la volonté d'être lié est une offre (articles 1113 et 1114 du code civil).";
@@ -231,8 +254,6 @@ export function diagnoseProforma(input: ProformaInput): DiagnoseResult {
 
   if (flag(input.confusionFacture)) {
     risque = "élevé";
-  } else if (encaisse && doc !== "Facture d'acompte" && risque === "faible") {
-    risque = "moyen";
   }
   return { contexte: ctx, document: doc, explication, risque };
 }
@@ -251,7 +272,8 @@ export function simulateProforma(input: ProformaInput): SimulateResult {
   const ctx = resolveContext(input.contexte);
   const ht = Math.max(0, num(input.montantHt, 0));
   const taux = clamp(num(input.tauxTva, 20), 0, 100);
-  const pct = clamp(num(input.pctAcompte, 0), 0, 100);
+  const pctSaisi = clamp(num(input.pctAcompte, 0), 0, 100);
+  const pct = acompteEffectifPct(input);
   const exonerated = CONTEXTS[ctx].exonerated;
   const tauxEffectif = exonerated ? 0 : taux;
   const tvaTotale = round2((ht * tauxEffectif) / 100);
@@ -273,6 +295,11 @@ export function simulateProforma(input: ProformaInput): SimulateResult {
   if (flag(input.confusionFacture)) {
     alertes.push(
       "Risque CGI 283, 3 : si le document est traité comme une facture, la TVA qui y figure peut être due du seul fait de sa mention, et un numéro pris dans la série des factures casse la séquence chronologique.",
+    );
+  }
+  if (!flag(input.acompteDemande) && !flag(input.acompteEncaisse) && pctSaisi > 0) {
+    alertes.push(
+      "La case « Un acompte est demandé avant la livraison » est décochée : le taux d'acompte saisi n'est pas appliqué. L'acompte demandé est de 0,00 €.",
     );
   }
   if (ctx === "france_acompte" && pct === 0) {
@@ -298,7 +325,7 @@ export function simulateProforma(input: ProformaInput): SimulateResult {
 export function generateProformaMention(input: ProformaInput, variant: string) {
   const sim = simulateProforma(input);
   const numero = (input.numeroPf && String(input.numeroPf).trim()) || "PF-2026-042";
-  const pct = clamp(num(input.pctAcompte, 0), 0, 100);
+  const pct = acompteEffectifPct(input);
   if (variant === "export") {
     return (
       "FACTURE PRO FORMA N° " +

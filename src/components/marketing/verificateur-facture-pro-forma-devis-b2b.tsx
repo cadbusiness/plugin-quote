@@ -146,6 +146,11 @@ export function VerificateurFactureProFormaDevisB2b() {
                 min="0"
                 max="100"
                 step="1"
+                hint={
+                  !values.acompteDemande && !values.acompteEncaisse
+                    ? "La case acompte est décochée : le taux saisi n'est pas appliqué, l'acompte demandé reste à 0 %."
+                    : undefined
+                }
                 value={values.pctAcompte}
                 onChange={(id, value) => setValue("pctAcompte", value)}
               />
@@ -312,6 +317,7 @@ function NumberField({
   min,
   max,
   step,
+  hint,
   value,
   onChange,
 }: {
@@ -320,6 +326,7 @@ function NumberField({
   min: string;
   max?: string;
   step: string;
+  hint?: string;
   value: string;
   onChange: (id: string, value: string) => void;
 }) {
@@ -338,6 +345,7 @@ function NumberField({
         value={value}
         onChange={(event) => onChange(id, event.target.value)}
       />
+      {hint ? <p className="mt-1 text-[12px] leading-5 text-mk-muted">{hint}</p> : null}
     </div>
   );
 }
