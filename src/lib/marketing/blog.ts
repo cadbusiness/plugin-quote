@@ -211,6 +211,7 @@ export const BLOG_TOOL_ECO_PARTICIPATION_REP = "/outils/calculateur-eco-particip
 export const BLOG_TOOL_DEBOURS_FRAIS_REFACTURES = "/outils/calculateur-debours-frais-refactures-tva-devis";
 export const BLOG_TOOL_MINIMUM_COMMANDE = "/outils/calculateur-minimum-commande-frais-petite-commande-devis";
 export const BLOG_TOOL_PRO_FORMA = "/outils/verificateur-facture-pro-forma-devis-b2b";
+export const BLOG_TOOL_INDEXATION_CARBURANT = "/outils/calculateur-indexation-carburant-pied-facture-devis";
 
 export type BlogTool = {
   href: string;
@@ -332,6 +333,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     134: "Cent trente-quatre",
     135: "Cent trente-cinq",
     136: "Cent trente-six",
+    137: "Cent trente-sept",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1154,9 +1156,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Choisissez votre contexte, vérifiez les garde-fous d'une facture pro forma (mention, numérotation PF-, absence de comptabilisation, validité, export), calculez l'acompte et la TVA exigible, et copiez les mentions prêtes à coller. Outil d'aide, pas un avis fiscal.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_INDEXATION_CARBURANT,
+    title: "Calculateur d'indexation carburant et pied de facture B2B",
+    text: "Calculez au centime le pied de facture carburant d'une course ponctuelle ou d'un contrat annuel selon la formule CNR (Code des transports, articles L. 3222-1, L. 3222-2 et L. 1432-11), à la hausse comme à la baisse, avec TVA et 3 clauses prêtes à copier sur vos devis.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "indexation-carburant-pied-de-facture-transport-devis-b2b",
+    path: "/blog/indexation-carburant-pied-de-facture-transport-devis-b2b",
+    title: "Indexation carburant et pied de facture sur un devis B2B : règle légale, formule CNR et calcul",
+    description: "Indexation carburant et pied de facture en B2B : règle d'ordre public (Code des transports L. 3222-1, L. 3222-2 et L. 1432-11), formule CNR à la hausse comme à la baisse, régime TVA (CGI 267), différence transporteur public et vendeur qui refacture le port, exemples chiffrés, 3 clauses prêtes à copier et calculateur gratuit.",
+    publishedAt: "2026-12-24",
+    readingMinutes: 30,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "droit-de-retention-fournisseur-materiel-client-impaye-devis-b2b",
+    path: "/blog/droit-de-retention-fournisseur-materiel-client-impaye-devis-b2b",
+    title: "Droit de rétention du fournisseur sur un bien client impayé : conditions, limites et clause devis B2B",
+    description: "Droit de rétention du fournisseur en B2B : fondement légal (Code civil 2286, 1612, 1613, 1948), redressement et liquidation judiciaires (Code de commerce L. 622-7 II et L. 642-20-1), 3 conditions cumulatives, différence avec réserve de propriété et exception d'inexécution, 2 exemples chiffrés et 3 modèles prêts à copier.",
+    publishedAt: "2026-12-24",
+    readingMinutes: 25,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "facture-pro-forma-difference-devis-valeur-juridique-tva-b2b",
     path: "/blog/facture-pro-forma-difference-devis-valeur-juridique-tva-b2b",

@@ -1883,6 +1883,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-23",
   },
+  {
+    path: "/blog/indexation-carburant-pied-de-facture-transport-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-24",
+  },
+  {
+    path: "/blog/droit-de-retention-fournisseur-materiel-client-impaye-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-24",
+  },
+  {
+    path: "/outils/calculateur-indexation-carburant-pied-facture-devis",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-24",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

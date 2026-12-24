@@ -47,7 +47,7 @@ const DAY_PATHS = [BLOG_PATH, TOOL_PATH];
 const TOOL_TITLE = "Vérificateur de facture pro forma et devis B2B";
 const TOOL_TEXT =
   "Choisissez votre contexte, vérifiez les garde-fous d'une facture pro forma (mention, numérotation PF-, absence de comptabilisation, validité, export), calculez l'acompte et la TVA exigible, et copiez les mentions prêtes à coller. Outil d'aide, pas un avis fiscal.";
-const HUB_136 = "Cent trente-six outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_136 = "Cent trente-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_135 = "Cent trente-cinq outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 const BASE = {
@@ -65,7 +65,7 @@ const BASE = {
 assert.equal(SLUG, "verificateur-facture-pro-forma-devis-b2b");
 assert.equal(BLOG_TOOL_PRO_FORMA, TOOL_PATH);
 assert.equal(BLOG_TOOL_MINIMUM_COMMANDE, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[0]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[2]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["catalogue", "funnel"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisDetail);
@@ -81,7 +81,7 @@ assert.deepEqual(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.tags, ["cat
 assert.equal(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.text, TOOL_TEXT);
 assert.ok(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.tags.every((tag) => BLOG_TAG_DEFS.some((def) => def.slug === tag)));
 assert.ok(BLOG_TOOLS.findIndex((item) => item.href === TOOL_PATH) > BLOG_TOOLS.findIndex((item) => item.href === PRIOR_TOOL));
-assert.equal(BLOG_TOOLS.at(-1)?.href, TOOL_PATH);
+assert.ok(BLOG_TOOLS.findIndex((item) => item.href === TOOL_PATH) >= 0);
 
 const paths = MARKETING_ROUTES.map((route) => route.path);
 for (const path of DAY_PATHS) assert.ok(paths.includes(path), path);
@@ -122,10 +122,10 @@ assert.ok(outilsHub.includes("vérificateur de facture pro forma et devis B2B"))
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 136);
-assert.equal(BLOG_POSTS.length, 158);
+assert.equal(BLOG_TOOLS.length, 137);
+assert.equal(BLOG_POSTS.length, 160);
 assert.equal(outilsHubIntro(), HUB_136);
-assert.equal(outilsHubIntro(136), outilsHubIntro());
+assert.equal(outilsHubIntro(137), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(135), HUB_135);
 
