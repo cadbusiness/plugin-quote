@@ -46,7 +46,7 @@ const DAY_PATHS = [BLOG_PATH, TOOL_PATH];
 const TOOL_TITLE = "Calculateur de franco de port, frais d'emballage et TVA sur devis B2B";
 const TOOL_TEXT =
   "Montant, marge, seuil de franco, port et emballage : écart logistique absorbé, marge nette, seuil conseillé, total TTC et clause à copier.";
-const HUB_130 = "Cent trente-cinq outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_130 = "Cent trente-six outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_129 = "Cent vingt-neuf outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 const run = (overrides: Record<string, string> = {}) => compute({ ...DEFAULTS, ...overrides });
@@ -54,7 +54,7 @@ const run = (overrides: Record<string, string> = {}) => compute({ ...DEFAULTS, .
 assert.equal(SLUG, "calculateur-franco-frais-port-emballage-devis");
 assert.equal(BLOG_TOOL_FRANCO_FRAIS_PORT_EMBALLAGE, TOOL_PATH);
 assert.equal(BLOG_TOOL_ECHANTILLON_PROTOTYPE_DEDUCTIBLE, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[8]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[9]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["catalogue", "funnel"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.produits);
@@ -110,10 +110,10 @@ assert.ok(outilsHub.includes("calculateur de franco de port, frais d'emballage e
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 135);
-assert.equal(BLOG_POSTS.length, 157);
+assert.equal(BLOG_TOOLS.length, 136);
+assert.equal(BLOG_POSTS.length, 158);
 assert.equal(outilsHubIntro(), HUB_130);
-assert.equal(outilsHubIntro(135), outilsHubIntro());
+assert.equal(outilsHubIntro(136), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(129), HUB_129);
 
