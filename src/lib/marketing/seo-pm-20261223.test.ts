@@ -530,4 +530,52 @@ assert.ok(collectedUnchecked.mentionFrance.includes("6 480,00 € TTC"));
 
 assert.ok(componentSrc.includes("Le taux saisi n'est pas appliqué") || componentSrc.includes("le taux saisi n'est pas appliqué"));
 
+const avantZero = compute({ ...DEFAULTS, etape: "avant", acompteDemande: true, acompteEncaisse: false, pctAcompte: "0" });
+assert.equal(avantZero.document, "Devis");
+assert.ok(avantZero.alertes.some((a) => a.includes("Aucun acompte demandé : un devis suffit en général avant l'accord.")));
+
+const apresUnchecked = compute({
+  ...DEFAULTS,
+  etape: "apres",
+  acompteDemande: false,
+  acompteEncaisse: false,
+  pctAcompte: "30",
+});
+assert.equal(apresUnchecked.document, "Facture pro forma");
+assert.equal(apresUnchecked.alertes.some((a) => a.includes("Aucun acompte demandé")), false);
+assert.equal(apresUnchecked.alertes.some((a) => a.includes("un devis suffit")), false);
+
+const apresCheckedZero = compute({
+  ...DEFAULTS,
+  etape: "apres",
+  acompteDemande: true,
+  acompteEncaisse: false,
+  pctAcompte: "0",
+});
+assert.equal(apresCheckedZero.document, "Facture pro forma");
+assert.equal(apresCheckedZero.alertes.some((a) => a.includes("Aucun acompte demandé")), false);
+assert.equal(apresCheckedZero.alertes.some((a) => a.includes("un devis suffit")), false);
+
+const collectedZeroChecked = compute({
+  ...DEFAULTS,
+  etape: "avant",
+  acompteDemande: true,
+  acompteEncaisse: true,
+  pctAcompte: "0",
+});
+assert.equal(collectedZeroChecked.document, "Facture d'acompte");
+assert.equal(collectedZeroChecked.alertes.some((a) => a.includes("Aucun acompte demandé")), false);
+assert.equal(collectedZeroChecked.alertes.some((a) => a.includes("un devis suffit")), false);
+
+const collectedZeroUnchecked = compute({
+  ...DEFAULTS,
+  etape: "avant",
+  acompteDemande: false,
+  acompteEncaisse: true,
+  pctAcompte: "0",
+});
+assert.equal(collectedZeroUnchecked.document, "Facture d'acompte");
+assert.equal(collectedZeroUnchecked.alertes.some((a) => a.includes("Aucun acompte demandé")), false);
+assert.equal(collectedZeroUnchecked.alertes.some((a) => a.includes("un devis suffit")), false);
+
 console.log("seo pm 2026-12-23 tests ok");

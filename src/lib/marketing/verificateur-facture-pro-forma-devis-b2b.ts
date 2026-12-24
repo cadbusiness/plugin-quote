@@ -302,7 +302,7 @@ export function simulateProforma(input: ProformaInput): SimulateResult {
       "La case « Un acompte est demandé avant la livraison » est décochée : le taux d'acompte saisi n'est pas appliqué. L'acompte demandé est de 0,00 €.",
     );
   }
-  if (ctx === "france_acompte" && pct === 0) {
+  if (ctx === "france_acompte" && pct === 0 && input.etape !== "apres" && !flag(input.acompteEncaisse)) {
     alertes.push("Aucun acompte demandé : un devis suffit en général avant l'accord.");
   }
   return {
