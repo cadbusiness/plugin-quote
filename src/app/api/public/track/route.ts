@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { createServiceClient } from "@/lib/supabase/service";
 import { resolvePublicConfigurator } from "@/lib/public/session";
+import { trackCorsHeaders } from "@/lib/public/track-cors";
 import { gateShopCatalogRequest, resolveShopCatalog } from "@/lib/shops/catalog-scope";
 import { ANALYTICS_EVENTS } from "@/lib/stats/events";
 import { attributionPayload, parseAttribution } from "@/lib/stats/attribution";
@@ -25,20 +26,19 @@ const schema = z.object({
   title: z.string().max(200).optional(),
 });
 
-function cors(res: NextResponse) {
-  res.headers.set("Access-Control-Allow-Origin", "*");
-  res.headers.set("Access-Control-Allow-Methods", "POST, OPTIONS");
-  res.headers.set("Access-Control-Allow-Headers", "content-type");
-  return res;
-}
-
-export function OPTIONS() {
-  return cors(new NextResponse(null, { status: 204 }));
+export async function OPTIONS(req: Request) {
+  return new NextResponse(null, { status: 204, headers: await trackCorsHeaders(req.headers.get("origin")) });
 }
 
 export async function POST(req: Request) {
   const limited = rateLimit(`track:${clientIp(req)}`, 120, 60000);
   if (!limited.ok) return rateLimitResponse(limited.retryAfterSec);
+
+  const corsHeaders = await trackCorsHeaders(req.headers.get("origin"));
+  const cors = (res: NextResponse) => {
+    Object.entries(corsHeaders).forEach(([key, value]) => res.headers.set(key, value));
+    return res;
+  };
 
   const parsed = schema.safeParse(await req.json().catch(() => null));
   if (!parsed.success) {
@@ -71,7 +71,7 @@ export async function POST(req: Request) {
   });
   const visit = visitFromRequest(req);
   const supabase = createServiceClient();
-  await supabase.from("analytics_events").insert({
+  const { error } = await supabase.from("analytics_events").insert({
     organization_id: resolved.organizationId,
     configurator_id: resolved.configuratorId,
     session_id: parsed.data.sessionId ?? null,
@@ -84,5 +84,9 @@ export async function POST(req: Request) {
       title: parsed.data.title ?? null,
     },
   });
+  if (error) {
+    console.error("track insert failed", error);
+    return cors(NextResponse.json({ error: "Visite non enregistrée" }, { status: 500 }));
+  }
   return cors(NextResponse.json({ ok: true }));
 }

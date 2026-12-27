@@ -55,9 +55,9 @@ export function GET() {
   function send(payload) {
     var url = ${JSON.stringify(origin)} + "/api/public/track";
     try {
-      navigator.sendBeacon(url, new Blob([payload], { type: "application/json" }));
+      navigator.sendBeacon(url, new Blob([payload], { type: "text/plain" }));
     } catch (e) {
-      fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: payload, keepalive: true }).catch(function () {});
+      fetch(url, { method: "POST", headers: { "content-type": "text/plain" }, body: payload, keepalive: true, credentials: "omit" }).catch(function () {});
     }
   }
   function track(org, id, vid, attr) {
