@@ -312,20 +312,32 @@ function assertCoherent(input: FormationInput, label: string) {
     assertNoDashes(text, label);
     assert.equal(/(^|[\s:])-\s+\d/.test(text), false, label + " spaced minus " + text);
   }
-  assert.equal(cents(money.partOpcoHt + money.resteHt), cents(sim.totalHt), label + " split HT");
-  assert.equal(cents(money.resteTtc), cents(money.resteHt + sim.totalTva), label + " reste TTC");
+  assert.equal(cents(money.partOpcoHt + money.resteHt), cents(sim.totalFacturableHt), label + " split HT");
+  assert.equal(cents(money.resteTtc), cents(money.resteHt + sim.tvaFacturable), label + " reste TTC");
   assert.equal(cents(sim.totalTtc), cents(sim.totalHt + sim.totalTva), label + " total TTC");
+  assert.equal(cents(sim.totalTtcFacturable), cents(sim.totalFacturableHt + sim.tvaFacturable), label + " total facturable TTC");
+  if (sim.nonRealH === 0) {
+    assert.equal(sim.totalFacturableHt, sim.totalHt, label + " facturable inchangé");
+    assert.equal(sim.tvaFacturable, sim.totalTva, label + " tva inchangée");
+    assert.equal(sim.totalTtcFacturable, sim.totalTtc, label + " ttc inchangé");
+  } else {
+    assert.equal(cents(sim.totalFacturableHt), cents(sim.montantRealiseHt + sim.fraisHt), label + " facturable");
+    assert.ok(money.resteHt <= sim.fraisHt + 0.001 || money.partOpcoHt < sim.montantRealiseHt, label + " heures non réalisées hors reste");
+    assert.ok(clauses.opcoTva.includes("facturation distincte à la seule charge de l'entreprise"), label + " dédit séparé");
+    assert.equal(clauses.opcoTva.includes("intégralité du prix (" + formatEuro(sim.totalTtc) + ")"), false, label + " fallback devis initial");
+  }
   assert.equal(cents(sim.montantRealiseHt + sim.montantInexecuteHt), cents(sim.pedagoHt), label + " heures");
   assert.ok(sim.partOpcoHt <= sim.montantRealiseHt + 0.001, label + " part vs réalisé");
   assert.ok(sim.tauxFoadPct >= 0 && sim.tauxFoadPct <= 100, label + " foad");
   assert.ok(clauses.convention.includes(formatPct(sim.tauxFoadPct)), label + " clause foad");
-  assert.ok(clauses.convention.includes(formatEuro(sim.totalHt)), label + " clause ht");
+  if (sim.nonRealH > 0) assert.ok(clauses.convention.includes(formatEuro(sim.totalFacturableHt)), label + " clause facturable");
+  else assert.ok(clauses.convention.includes(formatEuro(sim.totalHt)), label + " clause ht");
   assert.ok(clauses.opcoTva.includes(formatEuro(money.partOpcoHt)) || !diag.isOpco, label + " clause part");
   assert.ok(clauses.opcoTva.includes(formatEuro(money.aReglerTtc)), label + " clause a regler");
   assert.ok(clauses.dedit.includes("L. 6354-1"), label);
   assert.equal(clauses.dedit.includes("OPCO"), true, label);
   if (diag.regimeTva === "tva_20") {
-    assert.ok(clauses.convention.includes("TVA au taux normal de 20 % (" + formatEuro(sim.totalTva) + ")"), label + " tva 20");
+    assert.ok(clauses.convention.includes("TVA au taux normal de 20 % (" + formatEuro(sim.tvaFacturable) + ")"), label + " tva 20");
   } else {
     assert.equal(clauses.convention.includes("TVA au taux normal de 20 %"), false, label);
   }
@@ -351,7 +363,7 @@ function assertCoherent(input: FormationInput, label: string) {
     assert.ok(clauses.opcoTva.includes("non éligible") || clauses.opcoTva.includes("non certifié Qualiopi"), label);
   }
   if (diag.contexte === "opco_direct" && !money.blocked) {
-    assert.equal(money.aReglerTtc, sim.totalTtc, label);
+    assert.equal(money.aReglerTtc, sim.totalTtcFacturable, label);
     assert.equal(money.showNet, true, label);
     assert.ok(clauses.opcoTva.includes("règle la totalité"), label);
   }
@@ -372,7 +384,7 @@ function assertCoherent(input: FormationInput, label: string) {
   } else {
     assert.equal(view.inexecText, null, label);
   }
-  if (diag.regimeTva === "exonere_261" && sim.totalTva === 0) assert.ok(clauses.convention.includes("Exonération de TVA"), label);
+  if (diag.regimeTva === "exonere_261" && sim.tvaFacturable === 0) assert.ok(clauses.convention.includes("Exonération de TVA"), label);
   if (diag.regimeTva === "franchise_293b") assert.ok(clauses.convention.includes("293 B"), label);
   if (diag.alertes.some((item) => item.includes("refusera la prise en charge")) && money.partOpcoHt > 0) {
     assert.fail(label + " alerte de refus avec une part OPCO positive");
@@ -416,6 +428,48 @@ for (const contexte of contexts) {
     }
   }
 }
+
+const repro7 = buildView({ ...EX1, heuresNonRealiseesH: 7, checks: fullChecks });
+assert.equal(repro7.sim.montantRealiseHt, 1600);
+assert.equal(repro7.sim.montantInexecuteHt, 1600);
+assert.equal(repro7.money.partOpcoHt, 1600);
+assert.equal(repro7.money.resteHt, 0);
+assert.equal(repro7.money.resteTtc, 0);
+assert.equal(repro7.sim.tvaFacturable, 0);
+assert.equal(repro7.clauses.opcoTva.includes("1 600,00 €") && repro7.clauses.opcoTva.includes("Reste à charge estimé entreprise (TTC, TVA incluse) : 1 600,00 €"), false);
+assert.equal(repro7.clauses.opcoTva.includes("intégralité du prix (3 200,00 €)"), false);
+assert.ok(repro7.clauses.opcoTva.includes("Reste à charge estimé entreprise (TTC, TVA incluse) : 0,00 €"));
+assert.ok(repro7.clauses.opcoTva.includes("facturation distincte à la seule charge de l'entreprise"));
+assert.ok(repro7.inexecText?.includes("1 600,00 €"));
+
+const repro14 = buildView({ ...EX1, heuresNonRealiseesH: 14, checks: fullChecks });
+assert.equal(repro14.sim.montantRealiseHt, 0);
+assert.equal(repro14.sim.montantInexecuteHt, 3200);
+assert.equal(repro14.money.partOpcoHt, 0);
+assert.equal(repro14.money.resteHt, 0);
+assert.equal(repro14.money.resteTtc, 0);
+assert.equal(repro14.clauses.opcoTva.includes("intégralité du prix (3 200,00 €)"), false);
+assert.ok(repro14.clauses.opcoTva.includes("0,00 €"));
+
+const repro10 = buildView({ ...EX2, heuresNonRealiseesH: 10, checks: fullChecks });
+assert.equal(repro10.sim.montantRealiseHt, 2357.14);
+assert.equal(repro10.sim.fraisHt, 420);
+assert.equal(repro10.sim.totalFacturableHt, 2777.14);
+assert.equal(repro10.money.partOpcoHt, 2357.14);
+assert.equal(repro10.money.resteHt, 420);
+assert.equal(repro10.sim.tvaFacturable, 555.43);
+assert.equal(repro10.sim.totalTva, 984);
+assert.equal(repro10.money.resteTtc, 975.43);
+assert.equal(repro10.sim.totalTtcFacturable, 3332.57);
+assert.ok(repro10.clauses.convention.includes("555,43 €"));
+assert.equal(repro10.clauses.convention.includes("984,00 €"), false);
+assert.ok(repro10.clauses.opcoTva.includes("975,43 €"));
+
+const zeroHour = buildView({ ...EX1, heuresNonRealiseesH: 0, checks: fullChecks });
+assert.equal(zeroHour.sim.totalFacturableHt, zeroHour.sim.totalHt);
+assert.equal(zeroHour.money.resteHt, 1100);
+assert.equal(zeroHour.money.resteTtc, 1100);
+assert.ok(zeroHour.clauses.opcoTva.includes("intégralité du prix (3 200,00 €)"));
 
 const defaultView = buildView({ ...DEFAULTS, checks: fullChecks });
 assert.equal(defaultView.diag.statut, "ok");

@@ -271,10 +271,16 @@ export function VerificateurDevisFormationOpcoTva() {
             <h2 className="text-base font-semibold">Synthèse financière et taux FOAD</h2>
             <dl className="mt-4 grid grid-cols-2 gap-3">
               <Metric label="Taux à distance (D. 6353-1)" value={formatPct(view.sim.tauxFoadPct)} />
-              <Metric label="Total devis TTC" value={formatEuro(view.sim.totalTtc)} />
+              <Metric
+                label={view.sim.nonRealH > 0 ? "Total facturable TTC" : "Total devis TTC"}
+                value={formatEuro(view.sim.totalTtcFacturable)}
+              />
               <Metric label={view.money.partLabel} value={formatEuro(view.money.partOpcoHt)} />
               <Metric label={view.money.aReglerLabel} value={formatEuro(view.money.aReglerTtc)} />
-              <Metric label="TVA totale sur le devis" value={formatEuro(view.sim.totalTva)} />
+              <Metric
+                label={view.sim.nonRealH > 0 ? "TVA sur les montants facturables" : "TVA totale sur le devis"}
+                value={formatEuro(view.sim.tvaFacturable)}
+              />
               <Metric label="Coût net entreprise HT" value={formatEuro(view.money.resteHt)} />
               {view.money.showNet ? <Metric label={view.money.netLabel} value={formatEuro(view.money.coutNetTtc)} /> : null}
             </dl>

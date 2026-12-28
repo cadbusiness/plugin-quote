@@ -112,6 +112,9 @@ export type SimResult = {
   totalHt: number;
   totalTva: number;
   totalTtc: number;
+  totalFacturableHt: number;
+  tvaFacturable: number;
+  totalTtcFacturable: number;
   partPlafondHt: number;
   partOpcoHt: number;
   resteAChargeEntrepriseHt: number;
@@ -306,20 +309,27 @@ export function simulateFormationDevis(input: FormationInput): SimResult {
   const tauxTvaPedago = attDreets || franchise ? 0 : 20;
   const tauxTvaFrais = attDreets ? (fraisLies ? 0 : 20) : franchise ? 0 : 20;
 
-  const tvaPedago = round2(pedagoHt * (tauxTvaPedago / 100));
+  const tvaPedagoDevis = round2(pedagoHt * (tauxTvaPedago / 100));
   const tvaFrais = round2(fraisHt * (tauxTvaFrais / 100));
   const totalHt = round2(pedagoHt + fraisHt);
-  const totalTva = round2(tvaPedago + tvaFrais);
-  const totalTtc = round2(totalHt + totalTva);
+  const totalTvaDevis = round2(tvaPedagoDevis + tvaFrais);
+  const totalTtcDevis = round2(totalHt + totalTvaDevis);
 
   const isOpco = ctx === "opco_subrogation" || ctx === "opco_direct";
   const ratioNonReal = dureeH > 0 ? nonRealH / dureeH : 0;
   const montantInexecuteHt = round2(pedagoHt * ratioNonReal);
   const montantRealiseHt = round2(pedagoHt - montantInexecuteHt);
+  const inexecute = nonRealH > 0;
+  const tvaPedago = inexecute ? round2(montantRealiseHt * (tauxTvaPedago / 100)) : tvaPedagoDevis;
+  const totalTva = inexecute ? round2(tvaPedago + tvaFrais) : totalTvaDevis;
+  const totalFacturableHt = inexecute ? round2(montantRealiseHt + fraisHt) : totalHt;
+  const tvaFacturable = totalTva;
+  const totalTtcFacturable = inexecute ? round2(totalFacturableHt + tvaFacturable) : totalTtcDevis;
+  const totalTtc = totalTtcDevis;
   const partPlafondHt = isOpco ? round2(Math.min(pedagoHt, plafondOpco)) : 0;
   const partOpcoHt = isOpco ? round2(Math.min(partPlafondHt, montantRealiseHt)) : 0;
-  const resteAChargeEntrepriseHt = round2(totalHt - partOpcoHt);
-  const resteAChargeEntrepriseTtc = round2(resteAChargeEntrepriseHt + totalTva);
+  const resteAChargeEntrepriseHt = round2(Math.max(0, totalFacturableHt - partOpcoHt));
+  const resteAChargeEntrepriseTtc = round2(resteAChargeEntrepriseHt + tvaFacturable);
   const indemniteDeditClient = round2(montantInexecuteHt * (tauxDedit / 100));
 
   return {
@@ -334,8 +344,11 @@ export function simulateFormationDevis(input: FormationInput): SimResult {
     tvaPedago,
     tvaFrais,
     totalHt,
-    totalTva,
+    totalTva: totalTvaDevis,
     totalTtc,
+    totalFacturableHt,
+    tvaFacturable,
+    totalTtcFacturable,
     partPlafondHt,
     partOpcoHt,
     resteAChargeEntrepriseHt,
@@ -350,12 +363,12 @@ export function settleFormationDevis(input: FormationInput, sim: SimResult): Mon
   const diag = diagnoseFormationDevis(input);
   const blocked = diag.isOpco && (!diag.nda || !diag.qualiopi);
   const partOpcoHt = blocked ? 0 : sim.partOpcoHt;
-  const resteHt = round2(sim.totalHt - partOpcoHt);
-  const resteTtc = round2(resteHt + sim.totalTva);
+  const resteHt = round2(Math.max(0, sim.totalFacturableHt - partOpcoHt));
+  const resteTtc = round2(resteHt + sim.tvaFacturable);
   const subro = diag.contexte === "opco_subrogation" && !blocked;
   const direct = diag.contexte === "opco_direct" && !blocked;
-  const aReglerTtc = subro ? resteTtc : sim.totalTtc;
-  const coutNetTtc = subro ? resteTtc : direct ? resteTtc : sim.totalTtc;
+  const aReglerTtc = subro ? resteTtc : sim.totalTtcFacturable;
+  const coutNetTtc = subro ? resteTtc : direct ? resteTtc : sim.totalTtcFacturable;
 
   let partLabel = "Part OPCO (HT)";
   let aReglerLabel = "À régler (TTC)";
@@ -398,7 +411,7 @@ export function tvaMention(diag: DiagnoseResult, sim: SimResult): string {
         "Prix pédagogique exonéré de TVA (article 261, 4, 4° a du CGI, attestation DREETS). Frais annexes non étroitement liés : TVA 20 % (" +
         formatEuro(sim.tvaFrais) +
         "). Total TTC : " +
-        formatEuro(sim.totalTtc) +
+        formatEuro(sim.totalTtcFacturable) +
         "."
       );
     }
@@ -407,7 +420,7 @@ export function tvaMention(diag: DiagnoseResult, sim: SimResult): string {
   if (diag.regimeTva === "franchise_293b") {
     return "TVA non applicable, art. 293 B du CGI.";
   }
-  return "TVA au taux normal de 20 % (" + formatEuro(sim.totalTva) + "), total TTC : " + formatEuro(sim.totalTtc) + ".";
+  return "TVA au taux normal de 20 % (" + formatEuro(sim.tvaFacturable) + "), total TTC : " + formatEuro(sim.totalTtcFacturable) + ".";
 }
 
 export function generateFormationMentions(input: FormationInput, sim: SimResult): ClauseSet {
@@ -425,9 +438,17 @@ export function generateFormationMentions(input: FormationInput, sim: SimResult)
     formatPct(sim.tauxFoadPct) +
     ").\n" +
     "Intitulé, objectifs, contenu, moyens prévus, période de réalisation, suivi (émargements) et sanction : détaillés au programme annexé.\n" +
-    "Prix total HT : " +
-    formatEuro(sim.totalHt) +
-    ". " +
+    (sim.nonRealH > 0
+      ? "Prix pédagogique HT du devis : " +
+        formatEuro(sim.pedagoHt) +
+        ". Montant facturable HT après inexécution (art. L. 6354-1) : " +
+        formatEuro(sim.totalFacturableHt) +
+        " (" +
+        formatEuro(sim.montantRealiseHt) +
+        " HT de formation réalisée + " +
+        formatEuro(sim.fraisHt) +
+        " HT de frais annexes). "
+      : "Prix total HT : " + formatEuro(sim.totalHt) + ". ") +
     tax;
 
   let opcoTva = "";
@@ -436,9 +457,11 @@ export function generateFormationMentions(input: FormationInput, sim: SimResult)
       opcoTva =
         "Financement OPCO avec subrogation demandé, mais la prise en charge est bloquée sans NDA actif ou sans certification Qualiopi (art. L. 6316-1 et L. 6351-1). Part OPCO retenue : " +
         formatEuro(money.partOpcoHt) +
-        ". L'entreprise cliente reste redevable de l'intégralité du prix (" +
-        formatEuro(money.aReglerTtc) +
-        ").\n" +
+        ". L'entreprise cliente reste redevable " +
+        (sim.nonRealH > 0
+          ? "du prix facturable restant dû (" + formatEuro(money.aReglerTtc) + ")"
+          : "de l'intégralité du prix (" + formatEuro(money.aReglerTtc) + ")") +
+        ".\n" +
         tax;
     } else {
       opcoTva =
@@ -446,9 +469,11 @@ export function generateFormationMentions(input: FormationInput, sim: SimResult)
         formatEuro(money.partOpcoHt) +
         ". Reste à charge estimé entreprise (TTC, TVA incluse) : " +
         formatEuro(money.aReglerTtc) +
-        ". À défaut d'accord reçu avant le début de la session, ou en cas de refus ou de réduction par l'OPCO, l'entreprise cliente reste redevable de l'intégralité du prix (" +
-        formatEuro(sim.totalTtc) +
-        ").\n" +
+        ". À défaut d'accord reçu avant le début de la session, ou en cas de refus ou de réduction par l'OPCO, l'entreprise cliente reste redevable " +
+        (sim.nonRealH > 0
+          ? "du prix facturable restant dû (" + formatEuro(sim.totalTtcFacturable) + ")"
+          : "de l'intégralité du prix (" + formatEuro(sim.totalTtc) + ")") +
+        ".\n" +
         tax;
     }
   } else if (ctx === "opco_direct") {
@@ -484,6 +509,11 @@ export function generateFormationMentions(input: FormationInput, sim: SimResult)
       tax;
   }
 
+  if (sim.nonRealH > 0) {
+    opcoTva +=
+      "\nTout dédit éventuel (art. L. 6354-1) fait l'objet d'une facturation distincte à la seule charge de l'entreprise.";
+  }
+
   const tauxDedit = clampNum(input.tauxDeditPct, 0, 100);
   const dedit =
     "Inexécution et annulation (art. L. 6354-1 du code du travail) : en cas d'inexécution totale ou partielle de la prestation de formation, l'organisme rembourse les sommes indûment perçues ; seules les heures réellement effectuées et justifiées sont facturées au titre de la formation. En cas d'annulation tardive du fait du client, une indemnité forfaitaire de dédit de " +
@@ -515,7 +545,11 @@ export function buildView(input: FormationInput): FormationView {
     notes.push("La checklist coche une mention NDA, alors que le statut organisme indique que le NDA n'est pas actif.");
   }
   if (diag.isOpco && !money.blocked && sim.partPlafondHt === 0) {
-    notes.push("Plafond OPCO à 0 € : la part OPCO estimée reste nulle et l'entreprise supporte l'intégralité du prix.");
+    notes.push(
+      sim.nonRealH > 0
+        ? "Plafond OPCO à 0 € : la part OPCO estimée reste nulle et l'entreprise supporte le montant facturable après inexécution."
+        : "Plafond OPCO à 0 € : la part OPCO estimée reste nulle et l'entreprise supporte l'intégralité du prix.",
+    );
   }
 
   let inexecText: string | null = null;
