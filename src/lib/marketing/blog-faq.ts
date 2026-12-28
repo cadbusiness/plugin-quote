@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "tva-facture-impayee-creance-irrecouvrable-recuperation-devis-b2b": [
+  {
+    q: "1. Peut-on récupérer la TVA sur une facture impayée entre professionnels ?",
+    a: "Oui, si vous l'avez déjà reversée et si la créance est définitivement irrécouvrable, ou dès le jugement qui prononce la liquidation judiciaire du client (CGI, art. 272, 1). Il faut aussi avoir rectifié la facture initiale avant d'imputer la taxe sur votre déclaration.",
+  },
+  {
+    q: "2. Un simple retard de paiement suffit-il pour récupérer la TVA ?",
+    a: "Non. L'administration considère que le défaut de paiement à l'échéance ne rend pas à lui seul la créance irrécouvrable, quel que soit le motif (insolvabilité ou contestation commerciale). Une provision pour créance douteuse ne suffit pas non plus.",
+  },
+  {
+    q: "3. Quand peut-on récupérer la TVA si le client est en liquidation judiciaire ?",
+    a: "Dès la date du jugement qui prononce la liquidation judiciaire, sans attendre la clôture. C'est une mesure de faveur prévue par l'article 272 du CGI. Si un dividende est versé ensuite, la TVA comprise dans ce dividende est à reverser.",
+  },
+  {
+    q: "4. Et si le client est seulement en redressement judiciaire ?",
+    a: "Le jugement d'ouverture du redressement ne suffit pas. La part perdue n'est connue qu'avec le jugement qui arrête le plan, ou avec une conversion en liquidation. En attendant, vous déclarez la créance au mandataire et vous patientez.",
+  },
+  {
+    q: "5. Un prestataire de services doit-il récupérer la TVA sur une facture impayée ?",
+    a: "En général non, s'il est soumis à la TVA sur les encaissements sans option pour les débits. La TVA n'est exigible qu'à l'encaissement, donc la partie impayée n'a jamais été déclarée. S'il a opté pour les débits, il est dans la même situation qu'un vendeur de biens.",
+  },
+  {
+    q: "6. Faut-il envoyer un avoir au client défaillant ?",
+    a: "Pas un avoir classique, puisque la dette du client subsiste. La doctrine prévoit un duplicata de la facture surchargé d'une mention indiquant le prix net et la TVA impayés qui ne peuvent faire l'objet d'une déduction (CGI, art. 272), ou un état récapitulatif des factures impayées.",
+  },
+  {
+    q: "7. Comment calculer la TVA récupérable sur une facture partiellement payée ?",
+    a: "On part du TTC restant dû et on isole la TVA : TTC restant dû multiplié par le taux, divisé par (1 + taux). Pour 10 080,00 € TTC restant dû à 20 %, la TVA est de 1 680,00 € et le HT de 8 400,00 €. Le calculateur fait ce calcul au centime.",
+  },
+  {
+    q: "8. La TVA récupérée doit-elle être reversée si le client finit par payer ?",
+    a: "Oui. Si vous encaissez plus tard tout ou partie de la créance, par exemple un dividende de liquidation ou un paiement tardif, la TVA comprise dans la somme encaissée doit être reversée sur la déclaration du mois de l'encaissement.",
+  },
+  {
+    q: "9. Faut-il quand même déclarer la créance au mandataire judiciaire ?",
+    a: "Oui. La récupération de la TVA ne règle que la partie taxe. La déclaration de créance, pour le montant TTC, protège vos droits sur le HT et sur un éventuel dividende. Elle se fait dans des délais courts fixés par décret à partir de la publication du jugement.",
+  },
+  {
+    q: "10. Que peut-on prévoir dès le devis pour limiter ce risque ?",
+    a: "Un acompte à la commande, des conditions de paiement écrites et acceptées, une clause de réserve de propriété pour les biens, une séparation claire des lignes biens et services, et une garantie pour un nouveau client si le montant est important. Ces éléments réduisent la part qui peut devenir irrécouvrable.",
+  },
+  ],
+  "tva-acompte-exigibilite-livraison-biens-prestation-services-devis-b2b": [
+  {
+    q: "1. La TVA sur un acompte est-elle due à l'encaissement ou à la facture ?",
+    a: "À l'encaissement, à hauteur du montant encaissé, pour les livraisons de biens comme pour les prestations de services (CGI, art. 269, 2 a et c). La facture d'acompte constate l'opération, mais c'est la réception des fonds qui rend la taxe exigible dans le cas général.",
+  },
+  {
+    q: "2. Faut-il émettre une facture d'acompte entre professionnels ?",
+    a: "Oui. L'article 289 du CGI impose une facture pour les acomptes versés avant la livraison ou la prestation. Elle indique le montant HT, le taux et la TVA de l'acompte. La facture finale déduit ensuite les acomptes déjà facturés.",
+  },
+  {
+    q: "3. Quand la TVA du solde est-elle due pour une vente de biens ?",
+    a: "À la livraison, qui est le fait générateur, même si le client paie plus tard. Un fabricant qui livre en janvier et se fait payer en mars déclare la TVA du solde en janvier.",
+  },
+  {
+    q: "4. Et pour une prestation de services ?",
+    a: "À l'encaissement du solde, si le prestataire est resté sur le régime de droit commun. S'il a opté pour les débits, la TVA est due au moment de la facturation, comme pour une vente de biens.",
+  },
+  {
+    q: "5. Comment calculer la TVA comprise dans un acompte TTC ?",
+    a: "Acompte TTC multiplié par le taux, divisé par (1 + taux). Pour 8 640,00 € TTC à 20 %, la TVA est de 1 440,00 € et le HT de 7 200,00 €. Le calculateur fait le calcul au centime.",
+  },
+  {
+    q: "6. Un acompte de 30 %, c'est 30 % du HT ou du TTC ?",
+    a: "Ce que le contrat dit. Si les 30 % portent sur le HT, l'acompte est de 7 200,00 € HT sur 24 000,00 € HT, et le client paie 8 640,00 € TTC avec la TVA. Le plus simple est d'écrire directement le montant TTC à verser, pour éviter qu'un client vire 7 200,00 € en pensant être à jour.",
+  },
+  {
+    q: "7. Une pro forma suffit-elle pour encaisser un acompte ?",
+    a: "Non. Une pro forma n'est pas une facture. Elle peut servir d'appel de fonds, mais une facture d'acompte doit être émise pour l'acompte reçu, avec la TVA correspondante.",
+  },
+  {
+    q: "8. Si le client paie par LCR escomptée ou via un factor, quand la TVA est-elle exigible ?",
+    a: "Pour une prestation de services sur les encaissements, à la date où le client paie l'effet ou la dette transmise, pas à la date où la banque ou le factor vous avance les fonds (CGI, art. 269, 2 c).",
+  },
+  {
+    q: "9. Que devient la TVA de l'acompte si la commande est annulée ?",
+    a: "Si l'acompte est remboursé, la vente est annulée et la TVA collectée sur l'acompte peut être imputée après émission d'un avoir qui fait référence à la facture d'acompte (CGI, art. 272). Si l'acompte est conservé à titre d'indemnité, le traitement dépend de ce que prévoit le contrat, à voir avec votre expert-comptable.",
+  },
+  {
+    q: "10. Que mettre dans le devis pour éviter les erreurs de TVA sur l'acompte ?",
+    a: "Le montant de l'acompte en pourcentage et en euros, la base HT ou TTC, le moment où il est dû, l'émission d'une facture d'acompte, le calendrier du solde, et la séparation des lignes biens et services quand l'opération est mixte.",
+  },
+  ],
   "devis-formation-professionnelle-b2b-convention-opco-qualiopi-tva": [
   {
     q: "1. Un devis signé peut-il remplacer une convention de formation professionnelle ?",

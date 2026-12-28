@@ -398,6 +398,9 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Calculateur d'indexation carburant et pied de facture B2B : https://www.quotebuilder.co/outils/calculateur-indexation-carburant-pied-facture-devis
 - Devis de formation professionnelle B2B : convention, OPCO, Qualiopi et TVA : https://www.quotebuilder.co/blog/devis-formation-professionnelle-b2b-convention-opco-qualiopi-tva
 - Vérificateur de devis formation professionnelle B2B : convention, OPCO et TVA : https://www.quotebuilder.co/outils/verificateur-devis-formation-opco-tva
+- TVA sur facture impayée : quand et comment la récupérer (créance irrécouvrable, CGI 272) : https://www.quotebuilder.co/blog/tva-facture-impayee-creance-irrecouvrable-recuperation-devis-b2b
+- TVA sur acompte : quand est-elle exigible pour une vente de biens ou une prestation de services ? : https://www.quotebuilder.co/blog/tva-acompte-exigibilite-livraison-biens-prestation-services-devis-b2b
+- Calculateur de TVA récupérable sur facture impayée et de TVA sur acompte : https://www.quotebuilder.co/outils/calculateur-tva-recuperable-facture-impayee
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 
