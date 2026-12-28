@@ -222,9 +222,9 @@ assertBlog(
     "Commencée",
     "En attente",
     "pas de facturation",
-    "Document indicatif, non contractuel.",
+    "Ce document récapitule votre demande. Il n'est pas contractuel.",
   ],
-  4110,
+  4115,
 );
 assertBlog(
   BLOG_ACOMPTE,
@@ -244,9 +244,9 @@ assertBlog(
     "Commencée",
     "En attente",
     "pas de facture d'acompte",
-    "Document indicatif, non contractuel.",
+    "Ce document récapitule votre demande. Il n'est pas contractuel.",
   ],
-  3276,
+  3281,
 );
 assert.equal(readFileSync(join(blogDir, `${BLOG_IMPAYE}.md`), "utf8").includes("06/01/2016"), false);
 assert.equal(readFileSync(join(blogDir, `${BLOG_IMPAYE}.md`), "utf8").includes("6 janvier 2016"), false);

@@ -193,7 +193,7 @@ Ce qui aide sur ce sujet :
 - des [notes internes sur le dossier](/blog/notes-internes-dossier-devis-equipe-b2b) permettent de noter ce qui a été convenu sur l'acompte, la base HT ou TTC, le régime TVA (encaissements ou débits) et les conditions de paiement, et elles ne se modifient pas une fois écrites ;
 - les [statuts du pipeline](/blog/statuts-pipeline-devis-b2b) suivent la décision commerciale avec les 7 statuts fixes : Commencée, Nouveau, Contacté, En cours, Gagné, Perdu, En attente.
 
-Ce qu'il ne fait pas : pas de facturation, pas de facture d'acompte, pas d'encaissement, pas de suivi d'impayés, pas de champ structuré pour la base de l'acompte HT/TTC ni pour le régime TVA encaissements/débits, pas de calcul de TVA récupérable ni de déclaration. Le devis accepté et la facture restent dans vos outils habituels. Le PDF récapitulatif d'une demande porte la mention fixe *Document indicatif, non contractuel.* Le calcul de TVA sur impayé se fait avec le calculateur, à part.
+Ce qu'il ne fait pas : pas de facturation, pas de facture d'acompte, pas d'encaissement, pas de suivi d'impayés, pas de champ structuré pour la base de l'acompte HT/TTC ni pour le régime TVA encaissements/débits, pas de calcul de TVA récupérable ni de déclaration. Le devis accepté et la facture restent dans vos outils habituels. Le PDF récapitulatif d'une demande porte la mention fixe *Ce document récapitule votre demande. Il n'est pas contractuel.* Le calcul de TVA sur impayé se fait avec le calculateur, à part.
 
 Si vous voulez voir à quoi ressemble une demande de devis structurée, ouvrez la [démo rayonnage](/c/demo/rayonnage). Pour tester l'interface, [créez un compte Free](/signup?plan=free).
 

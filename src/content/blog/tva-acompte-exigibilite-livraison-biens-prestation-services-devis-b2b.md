@@ -171,7 +171,7 @@ Pour ce sujet, ce qui sert surtout :
 - les [statuts du pipeline](/blog/statuts-pipeline-devis-b2b) suivent la décision avec les 7 statuts fixes : Commencée, Nouveau, Contacté, En cours, Gagné, Perdu, En attente ;
 - les [relances automatiques](/fonctionnalites/autopilote) aident à suivre un devis envoyé.
 
-Ce que QuoteBuilder ne fait pas : pas de facture d'acompte, pas de facturation, pas d'encaissement, pas de suivi d'impayés, pas de champ structuré « base de l'acompte HT/TTC » ni « régime TVA encaissements/débits », pas de calcul ni de déclaration de TVA. Le devis accepté et les factures restent dans votre outil de facturation. Le PDF récapitulatif d'une demande porte la mention fixe *Document indicatif, non contractuel.*
+Ce que QuoteBuilder ne fait pas : pas de facture d'acompte, pas de facturation, pas d'encaissement, pas de suivi d'impayés, pas de champ structuré « base de l'acompte HT/TTC » ni « régime TVA encaissements/débits », pas de calcul ni de déclaration de TVA. Le devis accepté et les factures restent dans votre outil de facturation. Le PDF récapitulatif d'une demande porte la mention fixe *Ce document récapitule votre demande. Il n'est pas contractuel.*
 
 Pour voir une demande structurée côté prospect, ouvrez la [démo rayonnage](/c/demo/rayonnage). Pour tester l'interface, [créez un compte Free](/signup?plan=free).
 
