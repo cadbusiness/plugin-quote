@@ -1901,6 +1901,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-24",
   },
+  {
+    path: "/blog/devis-formation-professionnelle-b2b-convention-opco-qualiopi-tva",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-24",
+  },
+  {
+    path: "/outils/verificateur-devis-formation-opco-tva",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-24",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

@@ -212,6 +212,7 @@ export const BLOG_TOOL_DEBOURS_FRAIS_REFACTURES = "/outils/calculateur-debours-f
 export const BLOG_TOOL_MINIMUM_COMMANDE = "/outils/calculateur-minimum-commande-frais-petite-commande-devis";
 export const BLOG_TOOL_PRO_FORMA = "/outils/verificateur-facture-pro-forma-devis-b2b";
 export const BLOG_TOOL_INDEXATION_CARBURANT = "/outils/calculateur-indexation-carburant-pied-facture-devis";
+export const BLOG_TOOL_FORMATION_OPCO = "/outils/verificateur-devis-formation-opco-tva";
 
 export type BlogTool = {
   href: string;
@@ -334,6 +335,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     135: "Cent trente-cinq",
     136: "Cent trente-six",
     137: "Cent trente-sept",
+    138: "Cent trente-huit",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1162,9 +1164,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Calculez au centime le pied de facture carburant d'une course ponctuelle ou d'un contrat annuel selon la formule CNR (Code des transports, articles L. 3222-1, L. 3222-2 et L. 1432-11), à la hausse comme à la baisse, avec TVA et 3 clauses prêtes à copier sur vos devis.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_FORMATION_OPCO,
+    title: "Vérificateur de devis formation professionnelle B2B : convention, OPCO et TVA",
+    text: "Vérifiez si le devis peut tenir lieu de convention (L. 6353-1 et D. 6353-1), le taux de distanciel, la TVA (CGI 261-4-4°a), la part OPCO, le reste à charge et une inexécution partielle (L. 6354-1), puis copiez 3 clauses. Outil d'aide, pas un avis fiscal.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "devis-formation-professionnelle-b2b-convention-opco-qualiopi-tva",
+    path: "/blog/devis-formation-professionnelle-b2b-convention-opco-qualiopi-tva",
+    title: "Devis de formation professionnelle B2B : convention, OPCO, Qualiopi et TVA",
+    description: "Devis de formation professionnelle B2B : quand le devis approuvé tient lieu de convention (code du travail L. 6353-1 et D. 6353-1), Qualiopi (L. 6316-1), subrogation OPCO et contrôle de service fait (R. 6332-25 et R. 6332-26), exonération de TVA (CGI 261-4-4°a), inexécution et dédit (L. 6354-1), exemples chiffrés, 4 modèles de mentions et vérificateur gratuit.",
+    publishedAt: "2026-12-24",
+    readingMinutes: 35,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "indexation-carburant-pied-de-facture-transport-devis-b2b",
     path: "/blog/indexation-carburant-pied-de-facture-transport-devis-b2b",

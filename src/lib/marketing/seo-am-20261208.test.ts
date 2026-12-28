@@ -51,7 +51,7 @@ const DAY_PATHS = [BLOG_RGPD_PATH, TOOL_PATH, BLOG_PRODUITS_PATH];
 const TOOL_TITLE = "Vérificateur de contrat de sous-traitance RGPD";
 const TOOL_TEXT =
   "Le client vous envoie son DPA avant de signer : douze points de l'article 28, le délai qui reste au client sur 72 heures, le coût du cadre, la clause du devis et le courriel.";
-const HUB_113 = "Cent trente-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_113 = "Cent trente-huit outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_112 = "Cent douze outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { id: string; point: string; statut: string; texte: string; demande: string };
@@ -89,8 +89,8 @@ function C(result: Resultat, id: string) {
 assert.equal(SLUG, "verificateur-sous-traitance-rgpd-article-28");
 assert.equal(BLOG_TOOL_SOUS_TRAITANCE_RGPD, TOOL_PATH);
 assert.equal(BLOG_TOOL_TOLERANCE_QUANTITE, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[36]?.slug, BLOG_RGPD);
-assert.equal(BLOG_POSTS[37]?.slug, BLOG_PRODUITS);
+assert.equal(BLOG_POSTS[37]?.slug, BLOG_RGPD);
+assert.equal(BLOG_POSTS[38]?.slug, BLOG_PRODUITS);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_RGPD)?.tags, ["funnel", "relances"]);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_PRODUITS)?.tags, ["catalogue", "relances"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_RGPD)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
@@ -160,10 +160,10 @@ assert.ok(outilsHub.includes("vérificateur de contrat de sous-traitance RGPD"))
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 137);
-assert.equal(BLOG_POSTS.length, 160);
+assert.equal(BLOG_TOOLS.length, 138);
+assert.equal(BLOG_POSTS.length, 161);
 assert.equal(outilsHubIntro(), HUB_113);
-assert.equal(outilsHubIntro(137), outilsHubIntro());
+assert.equal(outilsHubIntro(138), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(112), HUB_112);
 
@@ -289,7 +289,7 @@ assert.equal(QUOTE_STATUSES.find((status) => status.label === "Gagné")?.is_clos
 assert.equal(QUOTE_STATUSES.find((status) => status.label === "Perdu")?.is_closed, true);
 assert.equal(QUOTE_STATUSES.find((status) => status.label === "En attente")?.is_closed, false);
 assert.ok(readFileSync(join(process.cwd(), "src/lib/crm/seed.ts"), "utf8").includes("Commencée"));
-assert.ok(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8").includes("Document indicatif, non contractuel."));
+assert.ok(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8").includes("Il n&apos;est pas contractuel."));
 const agency = getFunnelTemplate("tech_agency");
 assert.equal(agency.label, "Agence / ESN");
 const agencyNeeds = agency.steps[0]?.questions?.find((question) => question.key === "project_type");

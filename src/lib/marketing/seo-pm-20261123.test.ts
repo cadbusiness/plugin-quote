@@ -106,10 +106,10 @@ assert.ok(outilsHub.includes("calculateur de matière fournie par le client"));
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 137);
-assert.equal(BLOG_POSTS.length, 160);
-assert.equal(outilsHubIntro(), "Cent trente-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
-assert.equal(outilsHubIntro(137), outilsHubIntro());
+assert.equal(BLOG_TOOLS.length, 138);
+assert.equal(BLOG_POSTS.length, 161);
+assert.equal(outilsHubIntro(), "Cent trente-huit outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
+assert.equal(outilsHubIntro(138), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 
 function faqQuestionCount(body: string) {
@@ -224,7 +224,7 @@ const seed = readFileSync(join(process.cwd(), "src/lib/crm/seed.ts"), "utf8");
 assert.ok(seed.includes("Gagné"));
 assert.ok(seed.includes("Perdu"));
 assert.ok(seed.includes("En attente"));
-assert.match(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8"), /Document indicatif, non contractuel/);
+assert.match(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8"), /Il n&apos;est pas contractuel/);
 
 const pageSrc = readFileSync(
   join(process.cwd(), "src/app/(marketing)/outils/calculateur-matiere-fournie-rebut-responsabilite/page.tsx"),

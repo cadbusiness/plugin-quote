@@ -127,10 +127,10 @@ assert.ok(secteursHub.includes(SECTOR_PATH));
 assert.ok(secteursHub.includes("Vitrerie et miroiterie"));
 assert.ok(secteursHub.indexOf(SECTOR_PATH) > secteursHub.indexOf(PRIOR_SECTOR));
 
-assert.equal(BLOG_TOOLS.length, 137);
-assert.equal(BLOG_POSTS.length, 160);
-assert.equal(outilsHubIntro(), "Cent trente-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
-assert.equal(outilsHubIntro(137), outilsHubIntro());
+assert.equal(BLOG_TOOLS.length, 138);
+assert.equal(BLOG_POSTS.length, 161);
+assert.equal(outilsHubIntro(), "Cent trente-huit outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
+assert.equal(outilsHubIntro(138), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 
 function faqQuestionCount(body: string) {
@@ -303,7 +303,7 @@ assert.equal(builder.includes("date"), false);
 const seed = readFileSync(join(process.cwd(), "src/lib/crm/seed.ts"), "utf8");
 for (const needle of ["Nouveau", "Contacté", "En cours", "Gagné", "Perdu", "En attente"]) assert.ok(seed.includes(needle), needle);
 assert.equal(formatPrice(185.5, null).replace(/[\u00a0\u202f]/g, " "), "186 €");
-assert.match(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8"), /Document indicatif, non contractuel/);
+assert.match(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8"), /Il n&apos;est pas contractuel/);
 
 const pageSrc = readFileSync(join(process.cwd(), "src/app/(marketing)/outils/verificateur-marquage-ce-declaration-performances/page.tsx"), "utf8");
 const componentSrc = readFileSync(join(process.cwd(), "src/components/marketing/verificateur-marquage-ce-declaration-performances-calculator.tsx"), "utf8");
