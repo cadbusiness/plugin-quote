@@ -48,7 +48,7 @@ const TOOL_TITLE =
   "Vérificateur d'avis de pénalité logistique : plafond de 2 %, délai d'un an, preuves, rupture de stock, déduction d'office et réponse au distributeur";
 const TOOL_TEXT =
   "Valeur commandée, manquants, retards, dates et contenu de l'avis : plafond de 2 %, délai d'un an, montant défendable et dix contrôles.";
-const HUB_125 = "Cent trente-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_125 = "Cent trente-huit outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_124 = "Cent vingt-quatre outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { label: string; statut: string; texte: string };
@@ -88,8 +88,8 @@ function C(result: Resultat, label: string) {
 assert.equal(SLUG, "verificateur-avis-penalite-logistique-distributeur");
 assert.equal(BLOG_TOOL_AVIS_PENALITE_LOGISTIQUE, TOOL_PATH);
 assert.equal(BLOG_TOOL_PLAN_PAIEMENT_ECHELONNE, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[18]?.slug, BLOG_PENALITES);
-assert.equal(BLOG_POSTS[19]?.slug, BLOG_IMPAYE);
+assert.equal(BLOG_POSTS[19]?.slug, BLOG_PENALITES);
+assert.equal(BLOG_POSTS[20]?.slug, BLOG_IMPAYE);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_PENALITES)?.tags, ["catalogue", "relances"]);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_IMPAYE)?.tags, ["funnel", "relances"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_PENALITES)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
@@ -159,10 +159,10 @@ assert.ok(outilsHub.includes("vérificateur d'avis de pénalité logistique"));
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 137);
-assert.equal(BLOG_POSTS.length, 160);
+assert.equal(BLOG_TOOLS.length, 138);
+assert.equal(BLOG_POSTS.length, 161);
 assert.equal(outilsHubIntro(), HUB_125);
-assert.equal(outilsHubIntro(137), outilsHubIntro());
+assert.equal(outilsHubIntro(138), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(124), HUB_124);
 
@@ -264,7 +264,7 @@ assert.equal(blogFiles.filter((name) => name.includes("facture-impayee-entre-com
 const labels: string[] = QUOTE_STATUSES.map((status) => status.label);
 assert.deepEqual(labels, ["Commencée", "Nouveau", "Contacté", "En cours", "Gagné", "Perdu", "En attente"]);
 assert.equal(QUOTE_STATUSES.find((status) => status.label === "Gagné")?.is_closed, true);
-assert.ok(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8").includes("Document indicatif, non contractuel."));
+assert.ok(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8").includes("Il n&apos;est pas contractuel."));
 const builder = readFileSync(join(process.cwd(), "src/lib/funnels/builder.ts"), "utf8");
 assert.equal(builder.includes('type: "date"'), false);
 

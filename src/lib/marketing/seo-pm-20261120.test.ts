@@ -163,12 +163,12 @@ assert.ok(outilsHub.includes("calculateur de frais de stockage d'une commande no
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 137);
-assert.equal(BLOG_POSTS.length, 160);
-assert.equal(outilsHubIntro(), "Cent trente-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
-assert.equal(outilsHubIntro(137), outilsHubIntro());
+assert.equal(BLOG_TOOLS.length, 138);
+assert.equal(BLOG_POSTS.length, 161);
+assert.equal(outilsHubIntro(), "Cent trente-huit outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
+assert.equal(outilsHubIntro(138), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
-assert.equal(filterBlogPosts(BLOG_POSTS, { tag: "catalogue" }).length, 95);
+assert.equal(filterBlogPosts(BLOG_POSTS, { tag: "catalogue" }).length, 96);
 assert.equal(filterBlogPosts(BLOG_POSTS, { tag: "relances" }).length, 92);
 
 function faqQuestionCount(body: string) {
@@ -298,7 +298,7 @@ assert.ok(seed.includes("Perdu"));
 assert.ok(seed.includes("En attente"));
 assert.equal(activityLabel("call_logged"), "Appel");
 assert.equal(activityLabel("message_sent"), "Email au prospect");
-assert.match(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8"), /Document indicatif, non contractuel/);
+assert.match(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8"), /Il n&apos;est pas contractuel/);
 
 const pageSrc = readFileSync(join(process.cwd(), "src/app/(marketing)/outils/calculateur-frais-stockage-commande-non-retiree/page.tsx"), "utf8");
 const componentSrc = readFileSync(join(process.cwd(), "src/components/marketing/calculateur-frais-stockage-commande-non-retiree-calculator.tsx"), "utf8");

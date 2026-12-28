@@ -46,7 +46,7 @@ const DAY_PATHS = [BLOG_PATH, TOOL_PATH];
 const TOOL_TITLE = "Vérificateur stock en consignation chez un client";
 const TOOL_TEXT =
   "Un stock à vous chez un client qui ne paie que ce qu'il prélève : revendication en cas de procédure, TVA, exposition, dix points, clause et courrier.";
-const HUB_106 = "Cent trente-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_106 = "Cent trente-huit outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_105 = "Cent cinq outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { id: string; point: string; statut: string; texte: string };
@@ -109,7 +109,7 @@ const C = (result: Resultat, id: string) => result.controles.find((item) => item
 assert.equal(SLUG, "verificateur-stock-consignation-client");
 assert.equal(BLOG_TOOL_STOCK_CONSIGNATION, TOOL_PATH);
 assert.equal(BLOG_TOOL_GARANTIE_PAIEMENT_NOUVEAU_CLIENT, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[44]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[45]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["catalogue", "relances"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisListe);
@@ -164,10 +164,10 @@ assert.ok(outilsHub.includes("vérificateur stock en consignation chez un client
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 137);
-assert.equal(BLOG_POSTS.length, 160);
+assert.equal(BLOG_TOOLS.length, 138);
+assert.equal(BLOG_POSTS.length, 161);
 assert.equal(outilsHubIntro(), HUB_106);
-assert.equal(outilsHubIntro(137), outilsHubIntro());
+assert.equal(outilsHubIntro(138), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(105), HUB_105);
 
@@ -275,7 +275,7 @@ const seed = readFileSync(join(process.cwd(), "src/lib/crm/seed.ts"), "utf8");
 assert.ok(seed.includes("Gagné"));
 assert.ok(seed.includes("Perdu"));
 assert.ok(seed.includes("En attente"));
-assert.match(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8"), /Document indicatif, non contractuel/);
+assert.match(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8"), /Il n&apos;est pas contractuel/);
 assert.ok(readFileSync(join(process.cwd(), "src/components/configurator/configurator-app.tsx"), "utf8").includes("Plan (PDF ou image)"));
 assert.ok(readFileSync(join(process.cwd(), "src/app/(public)/suivi/[token]/prospect-space.tsx"), "utf8").includes("Compléter la demande"));
 assert.ok(readFileSync(join(process.cwd(), "src/lib/integrations/types.ts"), "utf8").includes("Ignorer les produits en rupture"));

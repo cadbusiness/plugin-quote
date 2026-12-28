@@ -203,6 +203,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/indexation-carburant-pied-de-facture-transport-devis-b2b": "2026-12-24",
   "/blog/droit-de-retention-fournisseur-materiel-client-impaye-devis-b2b": "2026-12-24",
   "/outils/calculateur-indexation-carburant-pied-facture-devis": "2026-12-24",
+  "/blog/devis-formation-professionnelle-b2b-convention-opco-qualiopi-tva": "2026-12-24",
+  "/outils/verificateur-devis-formation-opco-tva": "2026-12-24",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

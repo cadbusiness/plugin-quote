@@ -74,8 +74,8 @@ for (const item of BLOG_FAQ[BLOG_SLUG] ?? []) {
   assert.doesNotMatch(item.a, EN_DASH);
 }
 
-assert.equal(BLOG_POSTS.length, 160);
-assert.equal(BLOG_TOOLS.length, 137);
+assert.equal(BLOG_POSTS.length, 161);
+assert.equal(BLOG_TOOLS.length, 138);
 assert.ok(BLOG_TOOLS.some((tool) => tool.href === TOOL_PATH));
 assert.equal(BLOG_TOOLS.find((tool) => tool.href === TOOL_PATH)?.title, "Calculateur de coefficient de vente");
 assert.deepEqual(BLOG_TOOLS.find((tool) => tool.href === TOOL_PATH)?.tags, ["catalogue"]);
@@ -86,9 +86,9 @@ assert.equal(
 for (const tool of BLOG_TOOLS) {
   assert.ok(tool.tags.every((tag) => BLOG_TAG_DEFS.some((def) => def.slug === tag)));
 }
-assert.ok(outilsHubIntro().startsWith("Cent trente-sept outils publics."));
-assert.equal(outilsHubIntro(), "Cent trente-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
-assert.equal(outilsHubIntro(137), outilsHubIntro());
+assert.ok(outilsHubIntro().startsWith("Cent trente-huit outils publics."));
+assert.equal(outilsHubIntro(), "Cent trente-huit outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
+assert.equal(outilsHubIntro(138), outilsHubIntro());
 assert.equal(outilsHubIntro(57), "Cinquante-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 
@@ -245,7 +245,7 @@ function assertNoDashes(text: string, label: string) {
 }
 
 const pdf = readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8");
-assert.match(pdf, /Document indicatif, non contractuel/);
+assert.match(pdf, /Il n&apos;est pas contractuel/);
 const productDialog = readFileSync(join(process.cwd(), "src/components/catalog/create-product-dialog.tsx"), "utf8");
 assert.match(productDialog, /Sur devis/);
 

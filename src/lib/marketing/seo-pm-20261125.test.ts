@@ -44,7 +44,7 @@ const TOOL_TITLE = "Vérificateur de condition suspensive dans un devis B2B";
 const TOOL_TEXT =
   "Commande sous réserve de financement, de marché ou d'autorisation : dix points, où en est la commande, le sort de l'acompte et du matériel engagé, la clause et le courrier.";
 const PRIOR_TOOL = "/outils/verificateur-cession-contrat-changement-client";
-const HUB_102 = "Cent trente-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_102 = "Cent trente-huit outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_101 = "Cent un outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 type Controle = { point: string; statut: string; texte: string };
@@ -95,7 +95,7 @@ const BON = {
 assert.equal(SLUG, "verificateur-condition-suspensive-devis");
 assert.equal(BLOG_TOOL_CONDITION_SUSPENSIVE, TOOL_PATH);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["catalogue", "relances"]);
-assert.equal(BLOG_POSTS[48]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[49]?.slug, BLOG_SLUG);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisListe);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.readingMinutes, 42);
@@ -149,10 +149,10 @@ assert.ok(outilsHub.includes("vérificateur de condition suspensive dans un devi
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 137);
-assert.equal(BLOG_POSTS.length, 160);
+assert.equal(BLOG_TOOLS.length, 138);
+assert.equal(BLOG_POSTS.length, 161);
 assert.equal(outilsHubIntro(), HUB_102);
-assert.equal(outilsHubIntro(137), outilsHubIntro());
+assert.equal(outilsHubIntro(138), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(101), HUB_101);
 
@@ -266,7 +266,7 @@ const seed = readFileSync(join(process.cwd(), "src/lib/crm/seed.ts"), "utf8");
 assert.ok(seed.includes("Gagné"));
 assert.ok(seed.includes("Perdu"));
 assert.match(seed, /slug: "waiting"[^}]*is_closed: false/);
-assert.match(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8"), /Document indicatif, non contractuel/);
+assert.match(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8"), /Il n&apos;est pas contractuel/);
 const workflows = readFileSync(join(process.cwd(), "src/lib/workflows/types.ts"), "utf8");
 assert.ok(workflows.includes("quote.status_changed"));
 assert.ok(workflows.includes('"wait"'));

@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "devis-formation-professionnelle-b2b-convention-opco-qualiopi-tva": [
+  {
+    q: "1. Un devis signé peut-il remplacer une convention de formation professionnelle ?",
+    a: "Oui, mais uniquement pour les actions de formation mentionnées au 1° de l'article L. 6313-1 du code du travail, et à la condition expresse que le devis approuvé ou l'une de ses annexes comporte toutes les mentions exigées par le I de l'article D. 6353-1 : intitulé, objectif, contenu, moyens prévus, durée, période de réalisation, taux d'enseignements dispensés à distance, modalités de déroulement, de suivi et de sanction, prix et modalités de règlement. S'il manque une seule de ces mentions, le document ne vaut pas convention et l'OPCO peut bloquer le dossier.",
+  },
+  {
+    q: "2. Un organisme sans certification Qualiopi peut-il établir un devis de formation B2B ?",
+    a: "Oui, pour une entreprise qui finance la formation intégralement sur ses fonds propres, sans solliciter un OPCO ni un financeur public ou mutualisé. En revanche, dès qu'un opérateur de compétences, France Travail, l'Etat, une région ou la Caisse des dépôts intervient, l'article L. 6316-1 du code du travail impose la certification qualité Qualiopi. Le devis doit alors indiquer clairement l'absence de certification si le client risque d'imaginer une prise en charge OPCO.",
+  },
+  {
+    q: "3. Pourquoi le taux d'enseignements à distance doit-il figurer sur le devis ou la convention ?",
+    a: "Depuis le décret n°2025-586 du 27 juin 2025 modifiant l'article D. 6353-1 du code du travail, la convention ou le devis qui en tient lieu doit mentionner « le taux des enseignements dispensés à distance sur la durée totale de ces enseignements ». Même pour une session 100 % en présentiel, indiquer explicitement 0 % d'enseignements à distance évite toute demande de pièce complémentaire lors de l'instruction par l'OPCO.",
+  },
+  {
+    q: "4. L'exonération de TVA est-elle automatique dès qu'on a un numéro de déclaration d'activité ?",
+    a: "Non. Le numéro de déclaration d'activité (NDA) enregistré auprès de la DREETS ne suffit pas à exonérer les factures de TVA. Selon l'article 261, 4, 4° a du CGI et les articles 202 A et 202 B de l'annexe II au CGI, un organisme privé doit déposer une demande spécifique et obtenir une attestation administrative. Sans cette attestation, les prestations de formation restent soumises à la TVA au taux normal de 20 %. Une fois l'attestation délivrée, l'exonération s'applique obligatoirement à l'ensemble des opérations de formation professionnelle continue.",
+  },
+  {
+    q: "5. Comment fonctionne la subrogation de paiement avec un OPCO sur un devis ?",
+    a: "En cas de subrogation de paiement, l'entreprise mandate son OPCO pour régler directement l'organisme de formation à hauteur de l'accord de prise en charge, après exécution de la session et remise des justificatifs de service fait. Le devis doit préciser le montant total de la formation, rappeler que l'accord de prise en charge relève de la responsabilité du client avant le démarrage, et indiquer que le reste à charge (ainsi que la totalité du prix si l'OPCO refuse ou réduit sa prise en charge) reste dû par l'entreprise cliente.",
+  },
+  {
+    q: "6. Peut-on demander un acompte à un OPCO avant le début de la formation ?",
+    a: "Selon le I de l'article R. 6332-25 du code du travail, le paiement par l'OPCO intervient en principe après exécution de l'action. Toutefois, le II du même article autorise un échelonnement des paiements au fur et à mesure du déroulement pour les actions de formation, bilans de compétences et VAE, assorti le cas échéant d'une avance plafonnée à 30 % du prix convenu. En pratique, de nombreux OPCO ne versent rien avant le certificat de réalisation sur les sessions courtes : il faut donc vérifier les règles de gestion de l'OPCO concerné avant de promettre un échéancier.",
+  },
+  {
+    q: "7. Que se passe-t-il si un stagiaire est absent ou si la formation est interrompue ?",
+    a: "L'article L. 6354-1 du code du travail est très net : en cas d'inexécution totale ou partielle d'une prestation de formation, l'organisme rembourse au cocontractant les sommes indûment perçues de ce fait. L'OPCO ne paie que les heures réellement réalisées et justifiées lors du contrôle de service fait (article R. 6332-26). Si le contrat prévoit une indemnité de dédit ou d'annulation tardive, celle-ci doit faire l'objet d'une facturation distincte adressée uniquement à l'entreprise cliente, jamais à l'OPCO.",
+  },
+  {
+    q: "8. Les frais de déplacement, d'hébergement ou de repas suivent-ils l'exonération de TVA de la formation ?",
+    a: "Uniquement lorsqu'ils constituent des prestations de services ou livraisons de biens « étroitement liées » à la formation professionnelle continue (supports pédagogiques remis aux stagiaires, frais de déplacement du formateur intégrés au prix forfaitaire de l'intervention par un organisme titulaire de l'attestation fiscale). En revanche, des frais refacturés à part sans lien étroit avec l'action pédagogique ou par un prestataire non titulaire de l'attestation suivent le régime normal de TVA à 20 % (ou les règles propres aux débours si toutes les conditions du mandat de débours sont réunies).",
+  },
+  {
+    q: "9. Quels justificatifs l'OPCO exige-t-il pour payer après la session ?",
+    a: "Au titre de l'article R. 6332-26 du code du travail, l'OPCO effectue un contrôle de service fait sur la base des pièces définies par arrêté ministériel : en pratique, le certificat de réalisation signé par l'organisme, appuyé par les feuilles d'émargement par demi-journée (ou relevés de connexion et travaux pour le distanciel), le programme, la convention ou le devis approuvé valant convention, et la facture conforme. En cas d'anomalie ou de contrôle qualité, l'OPCO peut exiger des pièces complémentaires et refuser la prise en charge si le dossier est incomplet.",
+  },
+  {
+    q: "10. QuoteBuilder génère-t-il une convention de formation signée ou une facture OPCO ?",
+    a: "Non. QuoteBuilder sert à recueillir et structurer la demande de devis en amont (type d'action, présentiel ou distanciel, nombre de stagiaires, mode de financement envisagé, pièces jointes via la zone « Plan (PDF ou image) » limitée à 10 Mo), puis à suivre le dossier commercial. La convention de formation définitive, l'accord OPCO, les feuilles d'émargement et la facture finale (avec mention d'exonération de TVA si applicable) restent produits dans votre outil de gestion de formation ou de facturation.",
+  },
+  ],
   "indexation-carburant-pied-de-facture-transport-devis-b2b": [
   {
     q: "1. L'indexation carburant en pied de facture est-elle obligatoire sur un transport routier ?",

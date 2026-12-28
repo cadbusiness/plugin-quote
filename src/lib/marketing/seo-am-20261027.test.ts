@@ -154,7 +154,7 @@ function assertNoDashes(text: string, label: string) {
 for (const rel of ["src/lib/marketing/calculateur-delai-retractation-hors-etablissement.ts","src/components/marketing/calculateur-delai-retractation-hors-etablissement-calculator.tsx","src/app/(marketing)/outils/calculateur-delai-retractation-hors-etablissement/page.tsx","src/content/blog/retractation-hors-etablissement-tpe-devis-b2b.md","src/content/blog/funnel-devis-alarme-videosurveillance-entreprise.md","src/app/(marketing)/secteurs/funnel-devis-alarme-videosurveillance-entreprise/page.tsx"]) {
   assertNoDashes(readFileSync(join(process.cwd(), rel), "utf8"), rel);
 }
-assert.match(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8"), /Document indicatif, non contractuel/);
+assert.match(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8"), /Il n&apos;est pas contractuel/);
 
 
 const fitout = readFileSync(join(process.cwd(), "src/lib/funnels/templates.ts"), "utf8");

@@ -47,7 +47,7 @@ const DAY_PATHS = [BLOG_PATH, TOOL_PATH];
 const TOOL_TITLE = "Vérificateur de facture pro forma et devis B2B";
 const TOOL_TEXT =
   "Choisissez votre contexte, vérifiez les garde-fous d'une facture pro forma (mention, numérotation PF-, absence de comptabilisation, validité, export), calculez l'acompte et la TVA exigible, et copiez les mentions prêtes à coller. Outil d'aide, pas un avis fiscal.";
-const HUB_136 = "Cent trente-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_136 = "Cent trente-huit outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_135 = "Cent trente-cinq outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 const BASE = {
@@ -65,7 +65,7 @@ const BASE = {
 assert.equal(SLUG, "verificateur-facture-pro-forma-devis-b2b");
 assert.equal(BLOG_TOOL_PRO_FORMA, TOOL_PATH);
 assert.equal(BLOG_TOOL_MINIMUM_COMMANDE, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[2]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[3]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["catalogue", "funnel"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisDetail);
@@ -122,10 +122,10 @@ assert.ok(outilsHub.includes("vérificateur de facture pro forma et devis B2B"))
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 137);
-assert.equal(BLOG_POSTS.length, 160);
+assert.equal(BLOG_TOOLS.length, 138);
+assert.equal(BLOG_POSTS.length, 161);
 assert.equal(outilsHubIntro(), HUB_136);
-assert.equal(outilsHubIntro(137), outilsHubIntro());
+assert.equal(outilsHubIntro(138), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(135), HUB_135);
 
@@ -223,7 +223,7 @@ assert.equal(blogFiles.filter((name) => name.includes("facture-pro-forma-differe
 const labels: string[] = QUOTE_STATUSES.map((status) => status.label);
 assert.deepEqual(labels, ["Commencée", "Nouveau", "Contacté", "En cours", "Gagné", "Perdu", "En attente"]);
 assert.equal(QUOTE_STATUSES.find((status) => status.label === "Gagné")?.is_closed, true);
-assert.ok(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8").includes("Document indicatif, non contractuel."));
+assert.ok(readFileSync(join(process.cwd(), "src/lib/pdf/quote-pdf.tsx"), "utf8").includes("Il n&apos;est pas contractuel."));
 const builder = readFileSync(join(process.cwd(), "src/lib/funnels/builder.ts"), "utf8");
 assert.equal(builder.includes('type: "date"'), false);
 
