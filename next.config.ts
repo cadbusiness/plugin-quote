@@ -19,6 +19,13 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // L'adresse de devis d'un marchand n'affiche pas la vitrine QuoteBuilder.
+      {
+        source: "/",
+        has: [{ type: "host", value: "devis.quickly-int.com" }],
+        destination: "https://quickly-int.com/",
+        permanent: false,
+      },
       {
         source: "/",
         has: [{ type: "host", value: "quotebuilder.co" }],

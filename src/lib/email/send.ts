@@ -1,3 +1,4 @@
+import { prospectSender } from "@/lib/org/public-identity";
 import { Resend } from "resend";
 import { createServiceClient } from "@/lib/supabase/service";
 import type { Tables } from "@/lib/db/database.types";
@@ -69,7 +70,7 @@ export async function sendQuoteEmails(input: {
   let prospectSent = false;
   if (prospect && contactEmail) {
     const { error } = await resend.emails.send({
-      from,
+      from: prospectSender(input.organization.id) ?? from,
       to: contactEmail,
       replyTo: sales.email ?? undefined,
       subject: fillProspectTemplate(prospect.subject, vars),
@@ -125,6 +126,7 @@ export async function sendTemplateEmail(input: {
   body: string;
   replyTo?: string | null;
   attachments?: { filename: string; content: Buffer }[];
+  from?: string;
 }) {
   const apiKey = process.env.RESEND_API_KEY?.trim();
   if (!apiKey) {
@@ -133,7 +135,7 @@ export async function sendTemplateEmail(input: {
   }
   const resend = new Resend(apiKey);
   const { error } = await resend.emails.send({
-    from: senderAddress(),
+    from: input.from || senderAddress(),
     to: input.to,
     replyTo: input.replyTo ?? undefined,
     subject: input.subject,

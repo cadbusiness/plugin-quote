@@ -1,5 +1,6 @@
 "use server";
 
+import { prospectSender, publicBaseUrl } from "@/lib/org/public-identity";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
@@ -240,9 +241,10 @@ export async function replyToProspect(quoteId: string, content: string) {
       .eq("quote_id", quoteId)
       .gt("expires_at", new Date().toISOString())
       .maybeSingle();
-    const suivi = access ? `${getAppUrl()}/suivi/${access.token}` : "";
+    const suivi = access ? `${publicBaseUrl(ctx.organization.id)}/suivi/${access.token}` : "";
     const sales = await loadSalesIdentity(supabase, ctx.organization.id);
     await sendTemplateEmail({
+      from: prospectSender(ctx.organization.id),
       to: quote.contact_email,
       replyTo: sales.email,
       subject: `Message, ${ctx.organization.name}`,

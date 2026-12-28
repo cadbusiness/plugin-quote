@@ -1,5 +1,5 @@
+import { publicBaseUrl } from "@/lib/org/public-identity";
 import { createServiceClient } from "@/lib/supabase/service";
-import { appUrl } from "@/lib/prospect/access";
 import { isMemberLoginEmail, memberEmailIlikePattern } from "@/lib/members/email";
 import { clientQuoteStageLabel } from "@/lib/members/parse";
 import type { MemberQuoteCard } from "@/lib/members/types";
@@ -41,7 +41,7 @@ export async function loadMemberQuotes(organizationId: string, email: string): P
       contactCompany: quote.contact_company,
       statusLabel: clientQuoteStageLabel(status?.slug ?? quote.status),
       statusSlug: status?.slug ?? quote.status,
-      suiviUrl: token ? `${appUrl()}/suivi/${token}` : null,
+      suiviUrl: token ? `${publicBaseUrl(organizationId)}/suivi/${token}` : null,
     };
   });
 }

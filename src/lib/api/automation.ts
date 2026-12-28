@@ -1,10 +1,10 @@
+import { prospectSender, publicBaseUrl } from "@/lib/org/public-identity";
 import { createServiceClient } from "@/lib/supabase/service";
 import { fill, sendTemplateEmail } from "@/lib/email/send";
 import { logActivity } from "@/lib/crm/activity";
 import { formatPrice } from "@/lib/format";
 import { loadSalesIdentity } from "@/lib/org/sales-identity";
 import { displayedQuoteRange, readQuotePrice, resolveDisplayCurrency } from "@/lib/quotes/price-range";
-import { appUrl } from "@/lib/prospect/access";
 
 export type FollowupTemplate = "reminder_24h" | "nudge_3d" | "reactivation_30d";
 
@@ -67,7 +67,7 @@ export async function apiTriggerFollowup(
   }
   if (!currency) currency = "EUR";
 
-  const suivi = access?.token ? `${appUrl()}/suivi/${access.token}` : "";
+  const suivi = access?.token ? `${publicBaseUrl(organizationId)}/suivi/${access.token}` : "";
   const answers =
     quote.answers && typeof quote.answers === "object" && !Array.isArray(quote.answers)
       ? (quote.answers as Record<string, unknown>)
@@ -92,6 +92,7 @@ export async function apiTriggerFollowup(
   };
 
   await sendTemplateEmail({
+    from: prospectSender(organizationId),
     to: quote.contact_email,
     replyTo: sales.email,
     subject: fill(template.subject, vars),

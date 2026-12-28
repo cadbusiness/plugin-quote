@@ -7,7 +7,7 @@ import { nodeTitle, RUN_STATUS_LABELS, TRIGGER_LABELS } from "@/lib/workflows/la
 import { parseDefinition, type WorkflowRunStatus, type WorkflowTriggerType } from "@/lib/workflows/types";
 import { scoreReasons } from "@/lib/quotes/score";
 import { formatItemOptions, labelAnswers, type LabeledAnswer } from "@/lib/crm/answers";
-import { appUrl } from "@/lib/prospect/access";
+import { publicBaseUrl } from "@/lib/org/public-identity";
 import { publishedMemberSpaceUrl } from "@/lib/members/public";
 import type { Answers, QuestionOptions } from "@/lib/wizard/types";
 
@@ -392,7 +392,7 @@ export async function loadQuoteDetail(
       };
     }),
     collaborators: collaborators ?? [],
-    suiviUrl: suiviAlive ? `${appUrl()}/suivi/${access.token}` : null,
+    suiviUrl: suiviAlive ? `${publicBaseUrl(orgId)}/suivi/${access.token}` : null,
     memberSpaceUrl: await publishedMemberSpaceUrl(supabase, orgId),
     suiviLastAccess: access?.last_accessed ? formatRelative(access.last_accessed) : null,
     totals: {

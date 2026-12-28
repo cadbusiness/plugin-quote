@@ -1,3 +1,4 @@
+import { prospectSender, publicBaseUrl } from "@/lib/org/public-identity";
 import { randomBytes } from "crypto";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Database, Tables } from "@/lib/db/database.types";
@@ -25,8 +26,8 @@ export const COLLABORATOR_STATUS_LABELS: Record<CollaboratorStatus, string> = {
   changes_requested: "Modifications",
 };
 
-export function collaboratorUrl(token: string) {
-  return `${appUrl()}/suivi/${token}`;
+export function collaboratorUrl(token: string, organizationId: string) {
+  return `${publicBaseUrl(organizationId)}/suivi/${token}`;
 }
 
 export function computeValidation(
@@ -166,12 +167,13 @@ export async function inviteCollaborator(input: {
   }
 
   const stats = await syncQuoteValidation(supabase, input.quoteId, input.organizationId);
-  const url = collaboratorUrl(token);
+  const url = collaboratorUrl(token, input.organizationId);
   const roleLabel = COLLABORATOR_ROLE_LABELS[role];
   const company = input.contactCompany ? ` (${input.contactCompany})` : "";
   const who = input.contactName ? `${input.contactName}${company}` : "Votre équipe";
 
   await sendTemplateEmail({
+    from: prospectSender(input.organizationId),
     to: email,
     subject: `${who} vous demande de valider un devis`,
     body: [

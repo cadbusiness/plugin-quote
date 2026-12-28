@@ -1,3 +1,4 @@
+import { publicBaseUrl } from "@/lib/org/public-identity";
 import { createHash, randomBytes, randomInt } from "crypto";
 import { createServiceClient } from "@/lib/supabase/service";
 import { markCollaboratorViewed } from "@/lib/prospect/collaborators";
@@ -46,7 +47,7 @@ export async function createProspectAccess(input: {
   return {
     token,
     pin,
-    url: `${appUrl()}/suivi/${token}`,
+    url: `${publicBaseUrl(input.organizationId)}/suivi/${token}`,
   };
 }
 

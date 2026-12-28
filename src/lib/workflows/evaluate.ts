@@ -1,6 +1,6 @@
+import { publicBaseUrl } from "@/lib/org/public-identity";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Database, Json } from "@/lib/db/database.types";
-import { appUrl } from "@/lib/prospect/access";
 import { publishedMemberSpaceUrl } from "@/lib/members/public";
 import { displayedQuoteRange, readQuotePrice, resolveDisplayCurrency } from "@/lib/quotes/price-range";
 import { sessionContactName } from "@/lib/email/greeting";
@@ -58,7 +58,7 @@ export async function loadSubjectContext(
       currency = resolveDisplayCurrency((priced ?? []).map((row) => row.currency));
     }
     if (!currency) currency = "EUR";
-    const suiviUrl = access?.token ? `${appUrl()}/suivi/${access.token}` : input.stored?.suiviUrl ?? "";
+    const suiviUrl = access?.token ? `${publicBaseUrl(quote.organization_id)}/suivi/${access.token}` : input.stored?.suiviUrl ?? "";
     const membresUrl = (await publishedMemberSpaceUrl(supabase, quote.organization_id)) ?? "";
 
     return {
@@ -124,7 +124,7 @@ export async function loadSubjectContext(
     priceMin: null,
     priceMax: null,
     lastActivityAt: session.last_activity_at ?? session.updated_at,
-    resumeUrl: `${appUrl()}/reprendre/${session.token}`,
+    resumeUrl: `${publicBaseUrl(session.organization_id)}/reprendre/${session.token}`,
     suiviUrl: "",
     membresUrl: (await publishedMemberSpaceUrl(supabase, session.organization_id)) ?? "",
     pin: "",

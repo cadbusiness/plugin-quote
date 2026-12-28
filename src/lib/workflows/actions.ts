@@ -1,3 +1,4 @@
+import { prospectSender } from "@/lib/org/public-identity";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Database, Json } from "@/lib/db/database.types";
 import { fillProspectTemplate } from "@/lib/email/greeting";
@@ -77,6 +78,7 @@ export async function executeSendEmail(
   }
 
   await sendTemplateEmail({
+    from: to === ctx.contactEmail ? prospectSender(ctx.organizationId) : undefined,
     to,
     replyTo: outboundReplyTo({
       toProspect: node.data.recipient === "prospect" || to === ctx.contactEmail,
