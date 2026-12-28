@@ -180,7 +180,9 @@ function asOptions(value: Json | QuestionOptions | undefined): QuestionOptions {
 function choiceLabel(value: string, choices?: Choice[]) {
   const match = choices?.find((c) => c.value === value);
   if (match) return match.label;
-  return VALUE_LABELS[value] ?? humanize(value);
+  if (VALUE_LABELS[value]) return VALUE_LABELS[value];
+  // Seuls les codes (« dalle_existante ») sont reformatés. Le texte libre garde ses traits d'union.
+  return /^[a-z0-9_-]+$/.test(value) ? humanize(value) : value;
 }
 
 function humanize(raw: string) {
