@@ -5,12 +5,14 @@ import { appUrl } from "@/lib/prospect/access";
  * dans le code : l'adresse d'expéditeur doit être un domaine vérifié chez Resend,
  * un marchand ne doit pas pouvoir la choisir lui-même.
  */
-export const PUBLIC_IDENTITIES: Record<string, { baseUrl: string; from: string; site: string }> = {
+export const PUBLIC_IDENTITIES: Record<string, { baseUrl: string; from: string; site: string; sharing?: boolean }> = {
   // Quickly International
   "6449ca2d-9556-42fc-9ac6-b9de0bf5b6f6": {
     baseUrl: "https://devis.quickly-int.com",
     from: "Quickly International <devis@quickly-int.com>",
     site: "https://quickly-int.com",
+    // Pas de « Partager pour validation » sur la page de suivi.
+    sharing: false,
   },
 };
 

@@ -34,5 +34,8 @@ export default async function SuiviPage({ params }: { params: Promise<{ token: s
   const bundle = await loadProspectByToken(token);
   if (!bundle) notFound();
   const memberSpaceUrl = await publishedMemberSpaceUrl(createServiceClient(), bundle.quote.organization_id);
-  return <ProspectSpace token={token} bundle={bundle} memberSpaceUrl={memberSpaceUrl} />;
+  const allowSharing = PUBLIC_IDENTITIES[bundle.quote.organization_id]?.sharing !== false;
+  return (
+    <ProspectSpace token={token} bundle={bundle} memberSpaceUrl={memberSpaceUrl} allowSharing={allowSharing} />
+  );
 }

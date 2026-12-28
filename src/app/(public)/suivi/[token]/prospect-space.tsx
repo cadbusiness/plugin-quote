@@ -39,10 +39,12 @@ export function ProspectSpace({
   token,
   bundle,
   memberSpaceUrl,
+  allowSharing = true,
 }: {
   token: string;
   bundle: ProspectBundle;
   memberSpaceUrl?: string | null;
+  allowSharing?: boolean;
 }) {
   const router = useRouter();
   const isCollaborator = bundle.viewer.kind === "collaborator";
@@ -246,7 +248,7 @@ export function ProspectSpace({
         </section>
       ) : null}
 
-      {!isCollaborator ? (
+      {!isCollaborator && allowSharing ? (
         <section className="mt-10">
           <h2 className="text-lg font-semibold">Partager pour validation</h2>
           <p className="mt-1 text-sm text-slate-500">
