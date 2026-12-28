@@ -1913,6 +1913,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-24",
   },
+  {
+    path: "/blog/tva-facture-impayee-creance-irrecouvrable-recuperation-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-28",
+  },
+  {
+    path: "/blog/tva-acompte-exigibilite-livraison-biens-prestation-services-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-28",
+  },
+  {
+    path: "/outils/calculateur-tva-recuperable-facture-impayee",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-28",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

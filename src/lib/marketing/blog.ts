@@ -213,6 +213,7 @@ export const BLOG_TOOL_MINIMUM_COMMANDE = "/outils/calculateur-minimum-commande-
 export const BLOG_TOOL_PRO_FORMA = "/outils/verificateur-facture-pro-forma-devis-b2b";
 export const BLOG_TOOL_INDEXATION_CARBURANT = "/outils/calculateur-indexation-carburant-pied-facture-devis";
 export const BLOG_TOOL_FORMATION_OPCO = "/outils/verificateur-devis-formation-opco-tva";
+export const BLOG_TOOL_TVA_IMPAYEE = "/outils/calculateur-tva-recuperable-facture-impayee";
 
 export type BlogTool = {
   href: string;
@@ -336,6 +337,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     136: "Cent trente-six",
     137: "Cent trente-sept",
     138: "Cent trente-huit",
+    139: "Cent trente-neuf",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1170,9 +1172,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Vérifiez si le devis peut tenir lieu de convention (L. 6353-1 et D. 6353-1), le taux de distanciel, la TVA (CGI 261-4-4°a), la part OPCO, le reste à charge et une inexécution partielle (L. 6354-1), puis copiez 3 clauses. Outil d'aide, pas un avis fiscal.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_TVA_IMPAYEE,
+    title: "Calculateur de TVA récupérable sur facture impayée et de TVA sur acompte",
+    text: "Calculez au centime la TVA récupérable sur une facture B2B impayée (biens, services sur encaissements ou débits, liquidation, redressement, accord amiable) et la TVA due sur un acompte et le solde, avec mention de duplicata. Outil d'aide, pas un avis fiscal.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "tva-facture-impayee-creance-irrecouvrable-recuperation-devis-b2b",
+    path: "/blog/tva-facture-impayee-creance-irrecouvrable-recuperation-devis-b2b",
+    title: "TVA sur facture impayée : quand et comment la récupérer (créance irrécouvrable, CGI 272)",
+    description: "Facture B2B impayée : la TVA déjà reversée peut être récupérée, mais seulement si la créance est définitivement irrécouvrable ou dès le jugement de liquidation judiciaire (CGI art. 272). Différence biens et services, option débits, rectification de facture, exemples chiffrés et calculateur gratuit.",
+    publishedAt: "2026-12-28",
+    readingMinutes: 20,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "tva-acompte-exigibilite-livraison-biens-prestation-services-devis-b2b",
+    path: "/blog/tva-acompte-exigibilite-livraison-biens-prestation-services-devis-b2b",
+    title: "TVA sur acompte : quand est-elle exigible pour une vente de biens ou une prestation de services ?",
+    description: "Acompte versé sur un devis B2B : la TVA est exigible à l'encaissement de l'acompte, pour les biens comme pour les services (CGI art. 269). Pour le solde, tout change : livraison pour les biens, encaissement ou débits pour les services. Facture d'acompte, exemples chiffrés, erreurs et calculateur gratuit.",
+    publishedAt: "2026-12-28",
+    readingMinutes: 16,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "devis-formation-professionnelle-b2b-convention-opco-qualiopi-tva",
     path: "/blog/devis-formation-professionnelle-b2b-convention-opco-qualiopi-tva",
