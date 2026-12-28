@@ -356,6 +356,7 @@ assert.equal(isAcompteOk(acompte0) && acompte0.soldeTtc, 28800);
 const acompte100 = computeAcompte({ ht: 24000, taux: 20, pct: 100, nature: "biens" });
 assert.equal(isAcompteOk(acompte100) && acompte100.soldeTtc, 0);
 assert.equal(isAcompteOk(acompte100) && acompte100.acompteTva, 4800);
+assert.equal(isAcompteOk(acompte100) && acompte100.soldeQuand.includes("Aucun solde"), true);
 const acompteHt = computeAcompte({ ht: 24000, taux: 20, pct: 30, base: "ht", nature: "biens" });
 assert.equal(isAcompteOk(acompteHt) && acompteHt.acompteHt, 7200);
 assert.equal(isAcompteOk(acompteHt) && acompteHt.acompteTtc, 8640);
@@ -429,9 +430,14 @@ function assertAcompteCoherent(input: AcompteInput, label: string) {
   assert.equal(cents(view.soldeHt + view.soldeTva), cents(view.soldeTtc), label + " solde");
   assert.equal(cents(view.acompteTtc + view.soldeTtc), cents(view.ttc), label + " total");
   assert.equal(cents(view.acompteTva + view.soldeTva), cents(view.tvaTotal), label + " tva");
-  if (input.nature === "biens") assert.ok(view.soldeQuand.includes("livraison"), label);
-  if (input.nature === "services-encaissements") assert.ok(view.soldeQuand.includes("encaissement"), label);
-  if (input.nature === "services-debits") assert.ok(view.soldeQuand.includes("facturation"), label);
+  if (view.soldeTtc === 0) {
+    assert.ok(view.soldeQuand.includes("Aucun solde"), label);
+    assert.equal(view.soldeQuand.includes("livraison") || view.soldeQuand.includes("encaissement") || view.soldeQuand.includes("facturation"), false, label);
+  } else {
+    if (input.nature === "biens") assert.ok(view.soldeQuand.includes("livraison"), label);
+    if (input.nature === "services-encaissements") assert.ok(view.soldeQuand.includes("encaissement"), label);
+    if (input.nature === "services-debits") assert.ok(view.soldeQuand.includes("facturation"), label);
+  }
   assert.ok(view.verdict.includes(formatEuro(view.soldeTva)) || view.pct === 100, label + " verdict solde");
   if (view.pct === 0) assert.equal(view.acompteTtc, 0, label);
   if (view.pct === 100) assert.equal(view.soldeTtc, 0, label);

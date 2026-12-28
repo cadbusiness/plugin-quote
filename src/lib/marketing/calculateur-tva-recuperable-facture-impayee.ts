@@ -352,7 +352,7 @@ export function computeAcompte(input: AcompteInput): AcompteOk | CalcError {
   }
   const soldeTtc = round2(ttc - acompte.ttc);
   const solde = splitTtc(soldeTtc, taux);
-  const quand = soldeQuand(nature);
+  const quand = soldeTtc === 0 ? "Aucun solde : la TVA totale est déjà portée par l'acompte." : soldeQuand(nature);
 
   const alertes: string[] = [];
   if (pct === 0) alertes.push("Acompte à 0 % : toute la TVA suit la règle du solde.");
