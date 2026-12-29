@@ -43,14 +43,14 @@ const DAY_PATHS = [BLOG_PATH, TOOL_PATH];
 const TOOL_TITLE = "Vérificateur de devis formation professionnelle B2B : convention, OPCO et TVA";
 const TOOL_TEXT =
   "Vérifiez si le devis peut tenir lieu de convention (L. 6353-1 et D. 6353-1), le taux de distanciel, la TVA (CGI 261-4-4°a), la part OPCO, le reste à charge et une inexécution partielle (L. 6354-1), puis copiez 3 clauses. Outil d'aide, pas un avis fiscal.";
-const HUB_138 = "Cent trente-neuf outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_138 = "Cent quarante outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_137 = "Cent trente-sept outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 assert.equal(SLUG, "verificateur-devis-formation-opco-tva");
 assert.equal(BLOG_TOOL_FORMATION_OPCO, TOOL_PATH);
 assert.equal(BLOG_TOOL_INDEXATION_CARBURANT, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[2]?.slug, BLOG_SLUG);
-assert.equal(BLOG_POSTS[3]?.slug, "indexation-carburant-pied-de-facture-transport-devis-b2b");
+assert.equal(BLOG_POSTS[3]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[4]?.slug, "indexation-carburant-pied-de-facture-transport-devis-b2b");
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["catalogue", "funnel"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisDetail);
@@ -66,7 +66,7 @@ assert.deepEqual(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.tags, ["cat
 assert.equal(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.text, TOOL_TEXT);
 assert.ok(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.tags.every((tag) => BLOG_TAG_DEFS.some((def) => def.slug === tag)));
 assert.ok(BLOG_TOOLS.findIndex((item) => item.href === TOOL_PATH) > BLOG_TOOLS.findIndex((item) => item.href === PRIOR_TOOL));
-assert.equal(BLOG_TOOLS.at(-2)?.href, TOOL_PATH);
+assert.equal(BLOG_TOOLS.at(-3)?.href, TOOL_PATH);
 
 const paths = MARKETING_ROUTES.map((route) => route.path);
 for (const path of DAY_PATHS) assert.ok(paths.includes(path), path);
@@ -107,10 +107,10 @@ assert.ok(outilsHub.includes("vérificateur de devis formation professionnelle B
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 139);
-assert.equal(BLOG_POSTS.length, 163);
+assert.equal(BLOG_TOOLS.length, 140);
+assert.equal(BLOG_POSTS.length, 164);
 assert.equal(outilsHubIntro(), HUB_138);
-assert.equal(outilsHubIntro(139), outilsHubIntro());
+assert.equal(outilsHubIntro(140), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(137), HUB_137);
 

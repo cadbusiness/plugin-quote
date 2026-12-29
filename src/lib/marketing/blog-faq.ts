@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "faculte-remplacement-article-1222-execution-frais-debiteur-devis-b2b": [
+  {
+    q: "1. Qu'est-ce que la faculté de remplacement ?",
+    a: "C'est le droit, prévu par l'article 1222 du code civil, pour le client de faire exécuter lui-même, ou par un tiers, l'obligation que vous n'avez pas exécutée, puis de vous demander le remboursement des sommes engagées.",
+  },
+  {
+    q: "2. Faut-il l'autorisation du juge avant de faire appel à un autre prestataire ?",
+    a: "Non, depuis la réforme entrée en vigueur le 1er octobre 2016, le remplacement ne demande pas d'autorisation préalable du juge. Elle reste exigée pour détruire ce qui a été fait en violation du contrat.",
+  },
+  {
+    q: "3. La mise en demeure est-elle obligatoire ?",
+    a: "Oui. L'article 1222 commence par « Après mise en demeure ». Sans mise en demeure, le client ne peut pas, en principe, fonder sa demande de remboursement sur cet article.",
+  },
+  {
+    q: "4. Que veulent dire « un délai et à un coût raisonnables » ?",
+    a: "Le texte ne fixe ni nombre de jours ni pourcentage. Le délai laissé pour exécuter et le prix payé au tiers doivent rester en rapport avec la prestation. Un coût très supérieur au prix convenu peut être contesté.",
+  },
+  {
+    q: "5. Que peut-on demander au prestataire défaillant ?",
+    a: "Le remboursement des sommes engagées pour le remplacement. Si le client ne vous a pas encore payé la partie du prix correspondant à ce qui a été remplacé, cette somme vient en déduction. Dans l'exemple 1, 12 500,00 € engagés moins 7 000,00 € restant dus donnent 5 500,00 € HT.",
+  },
+  {
+    q: "6. Peut-on demander au prestataire d'avancer le coût du remplacement ?",
+    a: "Oui. Le second alinéa de l'article 1222 permet au client de demander en justice que le débiteur avance les sommes nécessaires à l'exécution ou à la destruction.",
+  },
+  {
+    q: "7. Peut-on détruire ce qui a été mal fait sans passer par le juge ?",
+    a: "Non. La destruction de ce qui a été fait en violation de l'obligation se fait sur autorisation préalable du juge.",
+  },
+  {
+    q: "8. Quelle différence avec la réduction du prix ou la résolution ?",
+    a: "La réduction du prix (article 1223) baisse le prix en proportion du défaut. La résolution (article 1224) met fin au contrat. Le remplacement maintient l'objectif du contrat : le client obtient le résultat, par un autre.",
+  },
+  {
+    q: "9. La faculté de remplacement s'applique-t-elle après la réception de travaux ?",
+    a: "Après la réception, c'est surtout la garantie de parfait achèvement de l'article 1792-6 qui joue, pendant un an. Avant la réception, ou en cas d'abandon de chantier, l'article 1222 reste la voie de droit commun.",
+  },
+  {
+    q: "10. Que peut-on écrire dans le devis pour encadrer ce risque ?",
+    a: "Un délai de reprise après mise en demeure, une information avant le recours à un tiers, la communication du devis de remplacement, et un constat de l'état avant reprise. Ces clauses organisent la preuve sans supprimer le droit du client.",
+  },
+  ],
   "tva-facture-impayee-creance-irrecouvrable-recuperation-devis-b2b": [
   {
     q: "1. Peut-on récupérer la TVA sur une facture impayée entre professionnels ?",

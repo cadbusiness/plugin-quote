@@ -214,6 +214,7 @@ export const BLOG_TOOL_PRO_FORMA = "/outils/verificateur-facture-pro-forma-devis
 export const BLOG_TOOL_INDEXATION_CARBURANT = "/outils/calculateur-indexation-carburant-pied-facture-devis";
 export const BLOG_TOOL_FORMATION_OPCO = "/outils/verificateur-devis-formation-opco-tva";
 export const BLOG_TOOL_TVA_IMPAYEE = "/outils/calculateur-tva-recuperable-facture-impayee";
+export const BLOG_TOOL_FACULTE_REMPLACEMENT = "/outils/verificateur-faculte-remplacement-article-1222";
 
 export type BlogTool = {
   href: string;
@@ -338,6 +339,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     137: "Cent trente-sept",
     138: "Cent trente-huit",
     139: "Cent trente-neuf",
+    140: "Cent quarante",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1178,9 +1180,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Calculez au centime la TVA récupérable sur une facture B2B impayée (biens, services sur encaissements ou débits, liquidation, redressement, accord amiable) et la TVA due sur un acompte et le solde, avec mention de duplicata. Outil d'aide, pas un avis fiscal.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_FACULTE_REMPLACEMENT,
+    title: "Vérificateur de faculté de remplacement (article 1222 du code civil)",
+    text: "Vérifiez les conditions de la faculté de remplacement (mise en demeure, délai et coût raisonnables, destruction sur autorisation du juge) et calculez au centime le surcoût : sommes engagées moins prix restant dû. Distingue l'absence totale d'exécution et l'exécution partielle.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "faculte-remplacement-article-1222-execution-frais-debiteur-devis-b2b",
+    path: "/blog/faculte-remplacement-article-1222-execution-frais-debiteur-devis-b2b",
+    title: "Faculté de remplacement (article 1222) : quand le client fait faire par un autre à vos frais, et quoi écrire dans le devis B2B",
+    description: "Faculté de remplacement : après mise en demeure, le client peut faire exécuter lui-même l'obligation, dans un délai et à un coût raisonnables, et vous demander le remboursement (article 1222 du code civil). Conditions, calcul du surcoût, deux exemples chiffrés, clauses et vérificateur gratuit.",
+    publishedAt: "2026-12-28",
+    readingMinutes: 23,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "tva-facture-impayee-creance-irrecouvrable-recuperation-devis-b2b",
     path: "/blog/tva-facture-impayee-creance-irrecouvrable-recuperation-devis-b2b",

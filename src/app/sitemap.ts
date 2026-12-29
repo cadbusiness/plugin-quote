@@ -208,6 +208,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/tva-facture-impayee-creance-irrecouvrable-recuperation-devis-b2b": "2026-12-28",
   "/blog/tva-acompte-exigibilite-livraison-biens-prestation-services-devis-b2b": "2026-12-28",
   "/outils/calculateur-tva-recuperable-facture-impayee": "2026-12-28",
+  "/blog/faculte-remplacement-article-1222-execution-frais-debiteur-devis-b2b": "2026-12-28",
+  "/outils/verificateur-faculte-remplacement-article-1222": "2026-12-28",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

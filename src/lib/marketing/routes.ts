@@ -1931,6 +1931,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-28",
   },
+  {
+    path: "/blog/faculte-remplacement-article-1222-execution-frais-debiteur-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-28",
+  },
+  {
+    path: "/outils/verificateur-faculte-remplacement-article-1222",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-28",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];
