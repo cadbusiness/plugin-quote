@@ -50,14 +50,14 @@ const DAY_PATHS = [BLOG_IMPAYE_PATH, BLOG_ACOMPTE_PATH, TOOL_PATH];
 const TOOL_TITLE = "Calculateur de TVA récupérable sur facture impayée et de TVA sur acompte";
 const TOOL_TEXT =
   "Calculez au centime la TVA récupérable sur une facture B2B impayée (biens, services sur encaissements ou débits, liquidation, redressement, accord amiable) et la TVA due sur un acompte et le solde, avec mention de duplicata. Outil d'aide, pas un avis fiscal.";
-const HUB_139 = "Cent trente-neuf outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_139 = "Cent quarante outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_138 = "Cent trente-huit outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 assert.equal(SLUG, "calculateur-tva-recuperable-facture-impayee");
 assert.equal(BLOG_TOOL_TVA_IMPAYEE, TOOL_PATH);
 assert.equal(BLOG_TOOL_FORMATION_OPCO, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[0]?.slug, BLOG_IMPAYE);
-assert.equal(BLOG_POSTS[1]?.slug, BLOG_ACOMPTE);
+assert.equal(BLOG_POSTS[1]?.slug, BLOG_IMPAYE);
+assert.equal(BLOG_POSTS[2]?.slug, BLOG_ACOMPTE);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_IMPAYE)?.tags, ["catalogue", "funnel"]);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_ACOMPTE)?.tags, ["catalogue", "funnel"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_IMPAYE)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
@@ -82,7 +82,7 @@ assert.deepEqual(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.tags, ["cat
 assert.equal(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.text, TOOL_TEXT);
 assert.ok(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.tags.every((tag) => BLOG_TAG_DEFS.some((def) => def.slug === tag)));
 assert.ok(BLOG_TOOLS.findIndex((item) => item.href === TOOL_PATH) > BLOG_TOOLS.findIndex((item) => item.href === PRIOR_TOOL));
-assert.equal(BLOG_TOOLS.at(-1)?.href, TOOL_PATH);
+assert.equal(BLOG_TOOLS.at(-2)?.href, TOOL_PATH);
 
 const paths = MARKETING_ROUTES.map((route) => route.path);
 for (const path of DAY_PATHS) assert.ok(paths.includes(path), path);
@@ -128,10 +128,10 @@ assert.ok(outilsHub.includes("calculateur de TVA récupérable sur facture impay
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 139);
-assert.equal(BLOG_POSTS.length, 163);
+assert.equal(BLOG_TOOLS.length, 140);
+assert.equal(BLOG_POSTS.length, 164);
 assert.equal(outilsHubIntro(), HUB_139);
-assert.equal(outilsHubIntro(139), outilsHubIntro());
+assert.equal(outilsHubIntro(140), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(138), HUB_138);
 
