@@ -369,12 +369,7 @@ export function buildView(input: ToolInput): ToolOk | CalcError {
       }
     }
   } else if (conditions.niveau === "warn" && cost.surcout > 0) {
-    costVerdict =
-      "Écart calculé de " +
-      formatEuro(cost.surcout) +
-      " HT, à discuter : " +
-      conditions.verdict.charAt(0).toLowerCase() +
-      conditions.verdict.slice(1);
+    costVerdict = "Écart calculé de " + formatEuro(cost.surcout) + " HT. " + conditions.verdict;
     if (cost.coutNiveau === "warn") {
       costVerdict += " Le tiers coûte plus de deux fois le prix de la partie remplacée : le coût raisonnable peut être discuté.";
     }
