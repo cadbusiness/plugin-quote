@@ -1943,6 +1943,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-28",
   },
+  {
+    path: "/blog/seuil-travaux-marche-public-2027-140000-euros-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-29",
+  },
+  {
+    path: "/blog/valeur-estimee-operation-travaux-marche-public-options-petits-lots-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-29",
+  },
+  {
+    path: "/outils/calculateur-seuils-travaux-publics-2027",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-29",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

@@ -45,14 +45,14 @@ const DAY_PATHS = [BLOG_FUEL_PATH, BLOG_RETENTION_PATH, TOOL_PATH];
 const TOOL_TITLE = "Calculateur d'indexation carburant et pied de facture B2B";
 const TOOL_TEXT =
   "Calculez au centime le pied de facture carburant d'une course ponctuelle ou d'un contrat annuel selon la formule CNR (Code des transports, articles L. 3222-1, L. 3222-2 et L. 1432-11), à la hausse comme à la baisse, avec TVA et 3 clauses prêtes à copier sur vos devis.";
-const HUB_137 = "Cent quarante outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_137 = "Cent quarante et un outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_136 = "Cent trente-six outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 assert.equal(SLUG, "calculateur-indexation-carburant-pied-facture-devis");
 assert.equal(BLOG_TOOL_INDEXATION_CARBURANT, TOOL_PATH);
 assert.equal(BLOG_TOOL_PRO_FORMA, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[4]?.slug, BLOG_FUEL);
-assert.equal(BLOG_POSTS[5]?.slug, BLOG_RETENTION);
+assert.equal(BLOG_POSTS[6]?.slug, BLOG_FUEL);
+assert.equal(BLOG_POSTS[7]?.slug, BLOG_RETENTION);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_FUEL)?.tags, ["catalogue", "funnel"]);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_RETENTION)?.tags, ["catalogue", "funnel"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_FUEL)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
@@ -77,7 +77,7 @@ assert.deepEqual(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.tags, ["cat
 assert.equal(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.text, TOOL_TEXT);
 assert.ok(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.tags.every((tag) => BLOG_TAG_DEFS.some((def) => def.slug === tag)));
 assert.ok(BLOG_TOOLS.findIndex((item) => item.href === TOOL_PATH) > BLOG_TOOLS.findIndex((item) => item.href === PRIOR_TOOL));
-assert.equal(BLOG_TOOLS.at(-4)?.href, TOOL_PATH);
+assert.equal(BLOG_TOOLS.at(-5)?.href, TOOL_PATH);
 
 const paths = MARKETING_ROUTES.map((route) => route.path);
 for (const path of DAY_PATHS) assert.ok(paths.includes(path), path);
@@ -123,10 +123,10 @@ assert.ok(outilsHub.includes("calculateur d'indexation carburant et pied de fact
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 140);
-assert.equal(BLOG_POSTS.length, 164);
+assert.equal(BLOG_TOOLS.length, 141);
+assert.equal(BLOG_POSTS.length, 166);
 assert.equal(outilsHubIntro(), HUB_137);
-assert.equal(outilsHubIntro(140), outilsHubIntro());
+assert.equal(outilsHubIntro(141), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(136), HUB_136);
 

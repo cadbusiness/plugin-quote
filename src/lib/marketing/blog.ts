@@ -215,6 +215,7 @@ export const BLOG_TOOL_INDEXATION_CARBURANT = "/outils/calculateur-indexation-ca
 export const BLOG_TOOL_FORMATION_OPCO = "/outils/verificateur-devis-formation-opco-tva";
 export const BLOG_TOOL_TVA_IMPAYEE = "/outils/calculateur-tva-recuperable-facture-impayee";
 export const BLOG_TOOL_FACULTE_REMPLACEMENT = "/outils/verificateur-faculte-remplacement-article-1222";
+export const BLOG_TOOL_SEUILS_TRAVAUX_2027 = "/outils/calculateur-seuils-travaux-publics-2027";
 
 export type BlogTool = {
   href: string;
@@ -340,6 +341,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     138: "Cent trente-huit",
     139: "Cent trente-neuf",
     140: "Cent quarante",
+    141: "Cent quarante et un",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1186,9 +1188,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Vérifiez les conditions de la faculté de remplacement (mise en demeure, délai et coût raisonnables, destruction sur autorisation du juge) et calculez au centime le surcoût : sommes engagées moins prix restant dû. Distingue l'absence totale d'exécution et l'exécution partielle.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_SEUILS_TRAVAUX_2027,
+    title: "Calculateur des seuils de travaux publics 2026 et 2027",
+    text: "Calculez la valeur estimée d'une opération de travaux publics et comparez-la au seuil de dispense : 100 000 € HT en 2026, 140 000 € HT à partir du 1er janvier 2027. Vérifie aussi les petits lots et le plafond de 20 %.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "seuil-travaux-marche-public-2027-140000-euros-devis-b2b",
+    path: "/blog/seuil-travaux-marche-public-2027-140000-euros-devis-b2b",
+    title: "Seuil des travaux publics au 1er janvier 2027 : ce qui change à 140 000 € HT pour vos devis",
+    description: "Pour les consultations engagées à partir du 1er janvier 2027, un acheteur public peut passer un marché de travaux sans publicité ni mise en concurrence si le besoin est inférieur à 140 000 € HT. Texte de la loi, transition, exemples chiffrés et préparation du devis.",
+    publishedAt: "2026-12-29",
+    readingMinutes: 19,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "valeur-estimee-operation-travaux-marche-public-options-petits-lots-devis-b2b",
+    path: "/blog/valeur-estimee-operation-travaux-marche-public-options-petits-lots-devis-b2b",
+    title: "Travaux publics : calculer la valeur estimée d'une opération, avec options, fournitures de l'acheteur et petits lots",
+    description: "Pour savoir si un marché public de travaux peut être passé sans publicité, l'acheteur additionne tous les travaux d'une même opération, les options et les fournitures qu'il met à disposition. Méthode de calcul, interdiction du saucissonnage, règle des petits lots et exemples chiffrés.",
+    publishedAt: "2026-12-29",
+    readingMinutes: 17,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "faculte-remplacement-article-1222-execution-frais-debiteur-devis-b2b",
     path: "/blog/faculte-remplacement-article-1222-execution-frais-debiteur-devis-b2b",
