@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "seuil-travaux-marche-public-2027-140000-euros-devis-b2b": [
+  {
+    q: "1. Quel est le seuil des marchés publics de travaux sans publicité au 1er janvier 2027 ?",
+    a: "Un acheteur peut conclure un marché de travaux sans publicité ni mise en concurrence préalables si la valeur estimée du besoin est inférieure à 140 000 € HT. Ce montant correspond au seuil européen des fournitures et services des autorités publiques centrales, auquel renvoie l'article 13 de la loi n° 2026-403.",
+  },
+  {
+    q: "2. Le nouveau seuil s'applique-t-il à un devis envoyé en décembre 2026 et signé en janvier 2027 ?",
+    a: "Pas si la consultation a été engagée en décembre 2026. Le II de l'article 13 retient la date à laquelle une consultation est engagée ou un avis d'appel à la concurrence est envoyé à la publication. La date de signature ne change pas la règle applicable.",
+  },
+  {
+    q: "3. Un marché de travaux de 140 000 € HT exactement peut-il être passé sans publicité ?",
+    a: "Pas au titre de cette dispense générale. Le texte vise une valeur estimée inférieure au seuil. À 140 000,00 € HT, il faut une autre base de dispense ou une procédure avec publicité et mise en concurrence.",
+  },
+  {
+    q: "4. Le seuil des fournitures et services passe-t-il aussi à 140 000 € HT ?",
+    a: "Non. L'article 13 ne concerne que les travaux. Pour les fournitures et services, l'article R2122-8 maintient la dispense générale en dessous de 60 000 € HT.",
+  },
+  {
+    q: "5. Le seuil se calcule-t-il en HT ou en TTC ?",
+    a: "En hors taxes. L'article R2121-1 du code de la commande publique prévoit que l'acheteur calcule la valeur estimée du besoin sur la base du montant total hors taxes du ou des marchés envisagés.",
+  },
+  {
+    q: "6. Une mairie est-elle obligée de commander directement sous 140 000 € HT ?",
+    a: "Non. C'est une possibilité. La mairie peut demander plusieurs devis ou publier une consultation, et elle doit choisir une offre pertinente et bien utiliser les deniers publics.",
+  },
+  {
+    q: "7. Le montant de 140 000 € HT s'applique-t-il aux collectivités territoriales ?",
+    a: "Oui. L'article 13 vise les acheteurs, sans réserver cette dispense à l'État. Il reprend seulement le montant du seuil européen applicable aux fournitures et services des autorités publiques centrales pour fixer la limite.",
+  },
+  {
+    q: "8. Une fourniture avec installation est-elle un marché de travaux ?",
+    a: "Cela dépend de l'objet principal du marché. Un marché de fournitures peut comprendre des travaux de pose et d'installation accessoires. Un marché qui mélange travaux et fournitures est un marché de travaux si son objet principal est de réaliser des travaux (article L1111-5).",
+  },
+  {
+    q: "9. Faut-il encore un contrat écrit si l'acheteur ne publie pas d'avis ?",
+    a: "Oui, à partir de 25 000 € HT. La dispense de publicité ne dispense pas de conclure le marché par écrit, conformément aux articles L2112-1 et R2112-1 du code de la commande publique.",
+  },
+  {
+    q: "10. Ce changement concerne-t-il les devis envoyés à des clients privés ?",
+    a: "Non, en principe. Il concerne les acheteurs soumis au code de la commande publique. Pour un client privé ordinaire, les conditions de votre devis restent celles que vous négociez avec lui, sous réserve des autres règles applicables.",
+  },
+  ],
+  "valeur-estimee-operation-travaux-marche-public-options-petits-lots-devis-b2b": [
+  {
+    q: "1. Qui doit calculer la valeur estimée d'un marché public de travaux ?",
+    a: "C'est l'acheteur public. L'article R2121-1 lui impose de calculer cette valeur sur la base du montant total hors taxes du ou des marchés envisagés. Les devis des entreprises l'aident à établir ou à vérifier cette estimation.",
+  },
+  {
+    q: "2. Faut-il additionner les travaux confiés à plusieurs entreprises ?",
+    a: "Oui, s'ils se rapportent à une même opération de travaux. L'article R2121-5 retient la valeur totale des travaux de l'opération, quels que soient le nombre d'entreprises et le nombre de marchés.",
+  },
+  {
+    q: "3. Comment savoir si plusieurs travaux forment une seule opération ?",
+    a: "Il y a opération de travaux lorsque l'acheteur décide de mettre en œuvre, dans une période et un périmètre limités, un ensemble de travaux ayant une unité fonctionnelle, technique ou économique. L'acheteur apprécie ces éléments selon le projet.",
+  },
+  {
+    q: "4. Les options entrent-elles dans la valeur estimée ?",
+    a: "Oui. L'article R2121-1 demande de tenir compte des options, des reconductions, de l'ensemble des lots et, le cas échéant, des primes prévues pour les candidats ou soumissionnaires.",
+  },
+  {
+    q: "5. Les fournitures achetées par la collectivité elle-même sont-elles comptées ?",
+    a: "Oui, pour les marchés de travaux, lorsque l'acheteur les met à la disposition du titulaire et qu'elles sont nécessaires à l'exécution des travaux. Il en va de même pour les services mis à disposition dans ces conditions.",
+  },
+  {
+    q: "6. Une collectivité peut-elle demander deux devis séparés pour rester sous le seuil ?",
+    a: "Non, si les deux devis correspondent en réalité à un même besoin et que le découpage sert à échapper aux règles. L'article R2121-4 interdit à l'acheteur de se soustraire à ces règles en scindant ses achats.",
+  },
+  {
+    q: "7. Allotir un marché revient-il à le saucissonner ?",
+    a: "Non. L'allotissement est le principe posé par l'article L2113-10. L'acheteur additionne toujours la valeur de tous les lots pour estimer son besoin, puis attribue les lots séparément.",
+  },
+  {
+    q: "8. Quelles sont les conditions pour passer un petit lot de travaux sans publicité en 2027 ?",
+    a: "Pour une consultation engagée à partir du 1er janvier 2027, le lot doit être inférieur à 140 000 € HT. Le cumul des lots passés selon cette règle ne doit pas dépasser 20 % de la valeur totale estimée de tous les lots.",
+  },
+  {
+    q: "9. Que se passe-t-il si le cumul des petits lots est égal à 20 % exactement ?",
+    a: "La condition de cumul est remplie, car le texte interdit seulement d'excéder 20 %. Pour une opération de 850 000,00 € HT, un cumul de 170 000,00 € HT reste donc possible si chaque lot concerné est inférieur au seuil.",
+  },
+  {
+    q: "10. Comment estimer un accord-cadre de travaux ?",
+    a: "L'acheteur retient la valeur maximale estimée de l'ensemble des marchés à passer ou des bons de commande à émettre pendant toute la durée de l'accord-cadre, selon l'article R2121-8 du code de la commande publique.",
+  },
+  ],
   "faculte-remplacement-article-1222-execution-frais-debiteur-devis-b2b": [
   {
     q: "1. Qu'est-ce que la faculté de remplacement ?",

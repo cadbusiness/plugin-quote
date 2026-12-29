@@ -403,6 +403,9 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Calculateur de TVA récupérable sur facture impayée et de TVA sur acompte : https://www.quotebuilder.co/outils/calculateur-tva-recuperable-facture-impayee
 - Faculté de remplacement (article 1222) : quand le client fait faire par un autre à vos frais, et quoi écrire dans le devis B2B : https://www.quotebuilder.co/blog/faculte-remplacement-article-1222-execution-frais-debiteur-devis-b2b
 - Vérificateur de faculté de remplacement (article 1222 du code civil) : https://www.quotebuilder.co/outils/verificateur-faculte-remplacement-article-1222
+- Seuil des travaux publics au 1er janvier 2027 : ce qui change à 140 000 € HT pour vos devis : https://www.quotebuilder.co/blog/seuil-travaux-marche-public-2027-140000-euros-devis-b2b
+- Travaux publics : calculer la valeur estimée d'une opération, avec options, fournitures de l'acheteur et petits lots : https://www.quotebuilder.co/blog/valeur-estimee-operation-travaux-marche-public-options-petits-lots-devis-b2b
+- Calculateur des seuils de travaux publics 2026 et 2027 : https://www.quotebuilder.co/outils/calculateur-seuils-travaux-publics-2027
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 
