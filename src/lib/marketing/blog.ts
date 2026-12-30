@@ -217,6 +217,7 @@ export const BLOG_TOOL_TVA_IMPAYEE = "/outils/calculateur-tva-recuperable-factur
 export const BLOG_TOOL_FACULTE_REMPLACEMENT = "/outils/verificateur-faculte-remplacement-article-1222";
 export const BLOG_TOOL_SEUILS_TRAVAUX_2027 = "/outils/calculateur-seuils-travaux-publics-2027";
 export const BLOG_TOOL_CONSERVATION_DEVIS_2027 = "/outils/calculateur-duree-conservation-devis-b2b-2027";
+export const BLOG_TOOL_CLOTURE_NATURELS_2027 = "/outils/calculateur-cloture-espaces-naturels-2027";
 
 export type BlogTool = {
   href: string;
@@ -344,6 +345,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     140: "Cent quarante",
     141: "Cent quarante et un",
     142: "Cent quarante-deux",
+    143: "Cent quarante-trois",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1202,9 +1204,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Calculez jusqu'à quand conserver un devis B2B : délai fiscal de 6 ou 10 ans, délai comptable à partir de la clôture et données des prospects non clients.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_CLOTURE_NATURELS_2027,
+    title: "Calculateur de clôture en espace naturel 2027",
+    text: "Analysez jusqu'à trois tronçons d'une clôture en espace naturel selon l'article L. 372-1 et comparez deux chiffrages HT et TTC.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "devis-cloture-espaces-naturels-2027-zone-n-b2b",
+    path: "/blog/devis-cloture-espaces-naturels-2027-zone-n-b2b",
+    title: "Devis de clôture en espace naturel : les règles à appliquer en 2027 et les exceptions",
+    description: "Zone naturelle ou forestière d'un PLU, hauteur de 1,20 mètre, passage de 30 centimètres, exceptions et déclaration : les questions à poser avant de chiffrer une clôture pour une entreprise, une association ou une commune.",
+    publishedAt: "2026-12-30",
+    readingMinutes: 21,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "mise-en-conformite-clotures-existantes-2027-devis-b2b",
+    path: "/blog/mise-en-conformite-clotures-existantes-2027-devis-b2b",
+    title: "Clôtures existantes à mettre en conformité avant 2027 : préparer le devis de travaux",
+    description: "Les clôtures concernées des espaces naturels sont soumises à une mise en conformité avant le 1er janvier 2027. Comment dater une clôture, vérifier les preuves, comparer adaptation, remplacement et dépose, et rédiger le devis.",
+    publishedAt: "2026-12-30",
+    readingMinutes: 20,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "conservation-devis-b2b-archives-fiscales-dix-ans-2027",
     path: "/blog/conservation-devis-b2b-archives-fiscales-dix-ans-2027",

@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "devis-cloture-espaces-naturels-2027-zone-n-b2b": [
+  {
+    q: "1. Quelles sont les dimensions d'une clôture en zone naturelle en 2027 ?",
+    a: "Pour les clôtures soumises à l'article L. 372-1 du code de l'environnement, la clôture est posée à 30 centimètres au-dessus de la surface du sol et sa hauteur est limitée à 1,20 mètre. Elle doit laisser passer les animaux sauvages en tout temps, sans les blesser ni les piéger.",
+  },
+  {
+    q: "2. Les règles sur les clôtures en espace naturel commencent-elles seulement le 1er janvier 2027 ?",
+    a: "Non. Elles viennent de la loi du 2 février 2023 et s'appliquent déjà aux nouvelles clôtures. Le 1er janvier 2027 est l'échéance fixée pour la mise en conformité des clôtures existantes concernées.",
+  },
+  {
+    q: "3. Un grillage métallique est-il permis dans une zone N ?",
+    a: "Cela dépend du cas. Les clôtures soumises à la règle générale doivent être en matériaux naturels ou traditionnels définis par le document régional applicable. Vérifiez ce document, ou déterminez si le tronçon relève d'une exception ou des abords d'une habitation.",
+  },
+  {
+    q: "4. Peut-on poser une clôture étanche autour d'un entrepôt en zone naturelle ?",
+    a: "Pas automatiquement. L'article L. 372-1 permet une clôture étanche à moins de 150 mètres des limites d'une habitation ou d'un siège d'exploitation agricole ou forestier. Pour un autre bâtiment, demandez à la mairie et vérifiez si une autre exception s'applique.",
+  },
+  {
+    q: "5. Une clôture agricole doit-elle respecter la hauteur de 1,20 mètre ?",
+    a: "Le premier alinéa de l'article L. 372-1 ne s'applique pas aux clôtures posées autour des parcelles sur lesquelles est exercée une activité agricole. Demandez au client de confirmer cette activité, et vérifiez quand même les règles locales d'urbanisme et la question de la déclaration.",
+  },
+  {
+    q: "6. Faut-il déclarer une nouvelle clôture en zone naturelle ?",
+    a: "Oui, en principe. L'article L. 372-1 soumet à déclaration l'implantation de clôtures dans les espaces naturels et dans les zones naturelles ou forestières d'un plan local d'urbanisme. Indiquez dans le devis qui s'occupe de cette démarche.",
+  },
+  {
+    q: "7. Que faire si la commune n'a pas de plan local d'urbanisme ?",
+    a: "En l'absence de règlement de plan local d'urbanisme, l'article L. 372-1 vise directement les espaces naturels. Si le client ou vous avez un doute sur la nature du terrain, demandez une confirmation à la mairie avant de fixer le modèle.",
+  },
+  {
+    q: "8. Le droit de se clore permet-il au propriétaire de choisir librement sa clôture ?",
+    a: "Non. L'article 647 du code civil reconnaît au propriétaire le droit de clore son terrain, mais la clôture doit respecter les autres règles applicables, dont l'article L. 372-1 du code de l'environnement et les règles d'urbanisme.",
+  },
+  {
+    q: "9. Que proposer à un client qui demande un modèle non conforme ?",
+    a: "Signalez-lui le problème par écrit et proposez une version qui respecte les caractéristiques prévues. Si le client pense bénéficier d'une exception, demandez-lui de préciser laquelle et de la confirmer avant d'établir une nouvelle version du devis.",
+  },
+  {
+    q: "10. QuoteBuilder vérifie-t-il le zonage d'une parcelle ?",
+    a: "Non. QuoteBuilder peut recueillir la commune, les références et les informations données par le prospect, mais la vérification du zonage, des distances et du modèle reste à faire par votre équipe.",
+  },
+  ],
+  "mise-en-conformite-clotures-existantes-2027-devis-b2b": [
+  {
+    q: "1. Quelle est la date limite pour mettre en conformité une clôture existante en espace naturel ?",
+    a: "L'article L. 372-1 du code de l'environnement prévoit que les clôtures existantes sont mises en conformité avant le 1er janvier 2027. Cette obligation concerne les clôtures situées dans son champ d'application, sous réserve des exceptions et de la dispense liée à l'ancienneté.",
+  },
+  {
+    q: "2. Une clôture installée avant le 3 février 1993 doit-elle être modifiée ?",
+    a: "Pas seulement en raison de l'échéance de 2027, si elle a été réalisée plus de trente ans avant la publication de la loi de 2023, soit avant le 3 février 1993, et que le propriétaire le prouve. En revanche, toute réfection ou rénovation de cette clôture doit respecter les critères actuels.",
+  },
+  {
+    q: "3. Qui doit prouver la date de construction de la clôture ?",
+    a: "Le propriétaire. Il peut apporter cette preuve par tous moyens, y compris par une attestation administrative. L'entreprise qui fait le devis peut lister les documents présentés, sans certifier elle-même l'âge de la clôture.",
+  },
+  {
+    q: "4. Faut-il obligatoirement supprimer les anciennes clôtures ?",
+    a: "Non. Selon leur état et leur matériau, elles peuvent être modifiées pour respecter les dimensions et les autres caractéristiques requises. La suppression et le remplacement par une haie sont d'autres possibilités.",
+  },
+  {
+    q: "5. Un devis signé en décembre 2026 prolonge-t-il le délai ?",
+    a: "Non. L'article L. 372-1 ne prévoit pas de prolongation liée à la date du devis ou de la commande. Indiquez au client une date de travaux réaliste, sans présenter la commande comme une mise en conformité.",
+  },
+  {
+    q: "6. Quelle sanction risque-t-on pour une clôture non conforme ?",
+    a: "L'article L. 415-3 du code de l'environnement prévoit jusqu'à trois ans d'emprisonnement et 150 000 € d'amende pour le fait d'implanter ou de ne pas mettre en conformité des clôtures en violation de l'article L. 372-1. Une suspension du permis de chasser est également possible dans les conditions de l'article L. 428-15.",
+  },
+  {
+    q: "7. Qui est responsable si la demande vient d'un locataire ou d'une association de chasse ?",
+    a: "Le code de l'environnement charge le propriétaire de procéder à la mise en conformité de ses clôtures. Si un autre interlocuteur vous consulte, vérifiez qui commandera les travaux et demandez-lui de confirmer l'accord du propriétaire avant de commencer.",
+  },
+  {
+    q: "8. Les clôtures agricoles existantes sont-elles concernées par l'échéance ?",
+    a: "Le premier alinéa de l'article L. 372-1, qui contient aussi l'échéance, ne s'applique pas aux clôtures posées autour des parcelles sur lesquelles est exercée une activité agricole. Vérifiez que cette activité est bien exercée sur la parcelle concernée.",
+  },
+  {
+    q: "9. Faut-il prévenir l'administration avant d'ouvrir un enclos ?",
+    a: "Cela dépend notamment de la présence d'animaux. Le CNPF indique qu'une déclaration à la préfecture est nécessaire lorsque l'ouverture présente un risque d'atteinte à l'environnement et qu'elle doit être adressée au plus tard huit mois avant le début des travaux. La préfecture du Cher demande une déclaration auprès de sa direction départementale des territoires. Le propriétaire doit vérifier la démarche applicable dans son département.",
+  },
+  {
+    q: "10. Qui doit évacuer l'ancien grillage ?",
+    a: "Le devis doit le préciser. L'article L. 541-2 du code de l'environnement rend tout producteur ou détenteur de déchets responsable de leur gestion jusqu'à leur élimination ou valorisation finale. Indiquez donc si l'évacuation est comprise dans votre prix ou laissée au client.",
+  },
+  ],
   "conservation-devis-b2b-archives-fiscales-dix-ans-2027": [
   {
     q: "1. Combien de temps faut-il conserver un devis B2B accepté ?",
