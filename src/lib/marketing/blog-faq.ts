@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "conservation-devis-b2b-archives-fiscales-dix-ans-2027": [
+  {
+    q: "1. Combien de temps faut-il conserver un devis B2B accepté ?",
+    a: "Si le devis accepté justifie une vente, conservez-le avec les pièces de cette vente. Le délai fiscal est de dix ans à compter de son établissement lorsque l'ancien délai de six ans expire après le 1er janvier 2027. S'il s'agit aussi d'une pièce justificative comptable, Service-public indique dix ans à partir de la clôture de l'exercice.",
+  },
+  {
+    q: "2. Quelle loi a changé la durée de conservation des documents fiscaux ?",
+    a: "C'est l'article 36 de la loi n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales. Il modifie l'article L102 B du livre des procédures fiscales et fait passer le délai de six à dix ans.",
+  },
+  {
+    q: "3. Peut-on détruire en 2027 un devis de 2021 ?",
+    a: "Pas au seul motif que six ans sont passés, si ce devis est un justificatif fiscal. Pour un document établi à partir du 2 janvier 2021, l'ancien délai expirait après le 1er janvier 2027, donc la durée fiscale passe à dix ans.",
+  },
+  {
+    q: "4. Les dix ans commencent-ils le 1er janvier 2027 ?",
+    a: "Non. Pour une pièce isolée, le délai fiscal part de la date à laquelle le document a été établi. Un devis justificatif du 12 janvier 2021 se conserve jusqu'au 12 janvier 2031 au titre de l'article L102 B.",
+  },
+  {
+    q: "5. Que devient un devis établi en 2020 ?",
+    a: "Sur le plan fiscal, son ancien délai de six ans s'est terminé en 2026. L'allongement ne s'applique donc pas. Il peut toutefois rester à conserver comme pièce comptable, ou parce qu'il explique une commande passée plus tard.",
+  },
+  {
+    q: "6. Faut-il garder dix ans un devis refusé ?",
+    a: "Pas systématiquement. Si le devis n'a donné lieu à aucune opération et ne justifie rien, la durée fiscale de dix ans n'a pas de raison de s'appliquer à lui. Pour utiliser les données d'un prospect en prospection commerciale, la CNIL retient trois ans à compter de la collecte ou du dernier contact venant du prospect.",
+  },
+  {
+    q: "7. Peut-on imprimer un devis PDF et supprimer le fichier ?",
+    a: "Non, pas si le document doit être conservé au titre de l'article L102 B. Les documents établis ou reçus sur support informatique doivent être conservés sous cette forme pendant toute la durée prévue.",
+  },
+  {
+    q: "8. Pourquoi le délai fiscal et le délai comptable ne se terminent-ils pas à la même date ?",
+    a: "Parce qu'ils ne partent pas du même jour. Le délai fiscal part de l'établissement du document. Pour les pièces justificatives comptables, Service-public compte dix ans à partir de la clôture de l'exercice. Conservez le document jusqu'à la date la plus tardive.",
+  },
+  {
+    q: "9. La durée de validité d'un devis change-t-elle sa durée de conservation ?",
+    a: "Non. La validité concerne la période pendant laquelle le client peut accepter votre offre. Un devis expiré qui n'a jamais été accepté se traite en principe comme une demande sans suite, alors qu'un devis accepté reste lié à la commande.",
+  },
+  {
+    q: "10. QuoteBuilder archive-t-il les devis pendant dix ans ?",
+    a: "QuoteBuilder conserve les dossiers tant que vous ne faites rien, sans suppression automatique. Ce n'est pas pour autant un service d'archivage légal : gardez les devis acceptés et les factures dans un espace d'archivage que vous contrôlez.",
+  },
+  ],
   "seuil-travaux-marche-public-2027-140000-euros-devis-b2b": [
   {
     q: "1. Quel est le seuil des marchés publics de travaux sans publicité au 1er janvier 2027 ?",

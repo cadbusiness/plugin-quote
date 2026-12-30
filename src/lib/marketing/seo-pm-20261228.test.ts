@@ -57,13 +57,13 @@ const DAY_PATHS = [BLOG_PATH, TOOL_PATH];
 const TOOL_TITLE = "Vérificateur de faculté de remplacement (article 1222 du code civil)";
 const TOOL_TEXT =
   "Vérifiez les conditions de la faculté de remplacement (mise en demeure, délai et coût raisonnables, destruction sur autorisation du juge) et calculez au centime le surcoût : sommes engagées moins prix restant dû. Distingue l'absence totale d'exécution et l'exécution partielle.";
-const HUB_140 = "Cent quarante et un outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_140 = "Cent quarante-deux outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_139 = "Cent trente-neuf outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 assert.equal(SLUG, "verificateur-faculte-remplacement-article-1222");
 assert.equal(BLOG_TOOL_FACULTE_REMPLACEMENT, TOOL_PATH);
 assert.equal(BLOG_TOOL_TVA_IMPAYEE, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[2]?.slug, BLOG_SLUG);
+assert.equal(BLOG_POSTS[3]?.slug, BLOG_SLUG);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.tags, ["catalogue", "funnel"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.cover, BLOG_DEMO_SHOTS.devisDetail);
@@ -79,7 +79,7 @@ assert.deepEqual(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.tags, ["cat
 assert.equal(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.text, TOOL_TEXT);
 assert.ok(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.tags.every((tag) => BLOG_TAG_DEFS.some((def) => def.slug === tag)));
 assert.ok(BLOG_TOOLS.findIndex((item) => item.href === TOOL_PATH) > BLOG_TOOLS.findIndex((item) => item.href === PRIOR_TOOL));
-assert.equal(BLOG_TOOLS.at(-2)?.href, TOOL_PATH);
+assert.equal(BLOG_TOOLS.at(-3)?.href, TOOL_PATH);
 
 const paths = MARKETING_ROUTES.map((route) => route.path);
 for (const path of DAY_PATHS) assert.ok(paths.includes(path), path);
@@ -120,10 +120,10 @@ assert.ok(outilsHub.includes("vérificateur de faculté de remplacement (article
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 141);
-assert.equal(BLOG_POSTS.length, 166);
+assert.equal(BLOG_TOOLS.length, 142);
+assert.equal(BLOG_POSTS.length, 167);
 assert.equal(outilsHubIntro(), HUB_140);
-assert.equal(outilsHubIntro(141), outilsHubIntro());
+assert.equal(outilsHubIntro(142), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(139), HUB_139);
 

@@ -213,6 +213,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/seuil-travaux-marche-public-2027-140000-euros-devis-b2b": "2026-12-29",
   "/blog/valeur-estimee-operation-travaux-marche-public-options-petits-lots-devis-b2b": "2026-12-29",
   "/outils/calculateur-seuils-travaux-publics-2027": "2026-12-29",
+  "/blog/conservation-devis-b2b-archives-fiscales-dix-ans-2027": "2026-12-29",
+  "/outils/calculateur-duree-conservation-devis-b2b-2027": "2026-12-29",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",
