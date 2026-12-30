@@ -59,6 +59,8 @@ Sur QuoteBuilder : [funnel](https://www.quotebuilder.co/fonctionnalites/funnel),
 
 Deux clôtures de 20 m n’ont pas le même coût selon hauteur, occultation, soubassement, terrain en pente, accès engins. Annoncer un prix au mètre sans brief crée une ancre fausse. Le prospect compare ensuite votre devis détaillé à cette ancre.
 
+Si le terrain est en zone naturelle ou forestière, le brief doit aussi noter le zonage et, pour une clôture déjà en place, l'année de pose. Voir le [devis d'une clôture en espace naturel](https://www.quotebuilder.co/blog/devis-cloture-espaces-naturels-2027-zone-n-b2b) et le [calculateur de clôture en espace naturel](https://www.quotebuilder.co/outils/calculateur-cloture-espaces-naturels-2027).
+
 Le funnel demande d’abord typologie + contraintes terrain, puis affine.
 
 ### 2. Cotes et photos qui arrivent après le chiffrage
@@ -127,7 +129,7 @@ Urgence, zone et délai de réponse se trient dans l'équipe. Ce n'est pas un SL
 
 Règles d'équipe, hors produit :
 
-- Dossier que l'équipe juge prioritaire : owner nommé < 1 h ouvrée, premier contact < 2–4 h.
+- Dossier que l'équipe juge prioritaire : owner nommé < 1 h ouvrée, premier contact < 2-4 h.
 - Dossier moins pressé : owner < 4 h, contact < 24 h.
 - Brief incomplet : ne partez pas en chiffrage atelier complet. Demandez le manquant d’abord.
 

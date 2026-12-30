@@ -1973,6 +1973,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-29",
   },
+  {
+    path: "/blog/devis-cloture-espaces-naturels-2027-zone-n-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-30",
+  },
+  {
+    path: "/blog/mise-en-conformite-clotures-existantes-2027-devis-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-30",
+  },
+  {
+    path: "/outils/calculateur-cloture-espaces-naturels-2027",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-30",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];
