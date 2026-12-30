@@ -36,7 +36,7 @@ Le début de la nouvelle rédaction de l'article L102 B du livre des procédures
 
 Le texte ne donne pas de liste fermée. Il vise tout ce que l'administration peut consulter ou contrôler. La CCI Paris Ile-de-France cite par exemple les livres comptables, les factures, les bons de commande, de livraison et de réception, les justificatifs de TVA et les données informatiques utilisées pour la comptabilité.
 
-Jusqu'au 31 décembre 2026, le I bis de l'article L102 B visait aussi les documents de la piste d'audit fiable. Au 1er janvier 2027, ce I bis est abrogé. Le devis reste utile parce que l'administration peut le demander parmi les pièces qui justifient une opération, au titre du I.
+Le I bis de l'article L102 B vise toujours les documents de la piste d'audit fiable. Une nouvelle rédaction de ce I bis s'applique au 1er janvier 2027, et leur durée de conservation passe elle aussi de six à dix ans. Le devis reste utile parce que l'administration peut le demander parmi les pièces qui justifient une opération, au titre du I.
 
 ### Pourquoi un devis entre dans les archives fiscales
 

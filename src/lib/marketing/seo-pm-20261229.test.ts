@@ -173,7 +173,7 @@ const title = blogRaw.match(/^title: "([\s\S]*?)"$/m)?.[1];
 const description = blogRaw.match(/^description: "([\s\S]*?)"$/m)?.[1];
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.title, title);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_SLUG)?.description, description);
-assert.equal(blogBody.split(/\s+/).filter(Boolean).length, 4411);
+assert.equal(blogBody.split(/\s+/).filter(Boolean).length, 4423);
 assert.equal(faqQuestionCount(blogBody), 10);
 assert.deepEqual(faqFromMarkdown(blogBody), BLOG_FAQ[BLOG_SLUG]);
 assertNoDashes(blogRaw, `${BLOG_SLUG} md`);
@@ -194,12 +194,16 @@ const needles = [
   "/c/demo/rayonnage",
   "Plan (PDF ou image)",
   "Ce document récapitule votre demande. Il n'est pas contractuel.",
-  "I bis est abrogé",
+  "Le I bis de l'article L102 B vise toujours les documents de la piste d'audit fiable",
+  "Une nouvelle rédaction de ce I bis s'applique au 1er janvier 2027",
+  "leur durée de conservation passe elle aussi de six à dix ans",
 ];
 const norm = blogBody.replace(/[\u00a0\u202f]/g, " ");
 for (const needle of needles) {
   assert.ok(norm.includes(needle), `${BLOG_SLUG} missing ${needle}`);
 }
+assert.doesNotMatch(blogBody, /I bis[\s\S]{0,160}abrog/i);
+assert.doesNotMatch(blogBody, /abrog[\s\S]{0,160}I bis/i);
 assert.doesNotMatch(blogBody, /Qualifié/);
 assert.doesNotMatch(blogBody, /anonymis/i);
 assert.doesNotMatch(blogBody, /Document indicatif, non contractuel/);
