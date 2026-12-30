@@ -406,6 +406,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Seuil des travaux publics au 1er janvier 2027 : ce qui change à 140 000 € HT pour vos devis : https://www.quotebuilder.co/blog/seuil-travaux-marche-public-2027-140000-euros-devis-b2b
 - Travaux publics : calculer la valeur estimée d'une opération, avec options, fournitures de l'acheteur et petits lots : https://www.quotebuilder.co/blog/valeur-estimee-operation-travaux-marche-public-options-petits-lots-devis-b2b
 - Calculateur des seuils de travaux publics 2026 et 2027 : https://www.quotebuilder.co/outils/calculateur-seuils-travaux-publics-2027
+- Combien de temps conserver un devis B2B : ce qui change en 2027 avec les 10 ans d'archives fiscales : https://www.quotebuilder.co/blog/conservation-devis-b2b-archives-fiscales-dix-ans-2027
+- Calculateur de durée de conservation d'un devis B2B en 2027 : https://www.quotebuilder.co/outils/calculateur-duree-conservation-devis-b2b-2027
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 

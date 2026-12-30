@@ -216,6 +216,7 @@ export const BLOG_TOOL_FORMATION_OPCO = "/outils/verificateur-devis-formation-op
 export const BLOG_TOOL_TVA_IMPAYEE = "/outils/calculateur-tva-recuperable-facture-impayee";
 export const BLOG_TOOL_FACULTE_REMPLACEMENT = "/outils/verificateur-faculte-remplacement-article-1222";
 export const BLOG_TOOL_SEUILS_TRAVAUX_2027 = "/outils/calculateur-seuils-travaux-publics-2027";
+export const BLOG_TOOL_CONSERVATION_DEVIS_2027 = "/outils/calculateur-duree-conservation-devis-b2b-2027";
 
 export type BlogTool = {
   href: string;
@@ -342,6 +343,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     139: "Cent trente-neuf",
     140: "Cent quarante",
     141: "Cent quarante et un",
+    142: "Cent quarante-deux",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1194,9 +1196,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Calculez la valeur estimée d'une opération de travaux publics et comparez-la au seuil de dispense : 100 000 € HT en 2026, 140 000 € HT à partir du 1er janvier 2027. Vérifie aussi les petits lots et le plafond de 20 %.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_CONSERVATION_DEVIS_2027,
+    title: "Calculateur de durée de conservation d'un devis B2B en 2027",
+    text: "Calculez jusqu'à quand conserver un devis B2B : délai fiscal de 6 ou 10 ans, délai comptable à partir de la clôture et données des prospects non clients.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "conservation-devis-b2b-archives-fiscales-dix-ans-2027",
+    path: "/blog/conservation-devis-b2b-archives-fiscales-dix-ans-2027",
+    title: "Combien de temps conserver un devis B2B : ce qui change en 2027 avec les 10 ans d'archives fiscales",
+    description: "La conservation des documents fiscaux passe de 6 à 10 ans. Quels devis B2B garder, à partir de quelle date, comment les trier et que faire des devis refusés.",
+    publishedAt: "2026-12-29",
+    readingMinutes: 22,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "seuil-travaux-marche-public-2027-140000-euros-devis-b2b",
     path: "/blog/seuil-travaux-marche-public-2027-140000-euros-devis-b2b",

@@ -858,6 +858,12 @@ const TOOLS = [
     title: "Calculateur des seuils de travaux publics 2026 et 2027",
     text: "Calculez la valeur estimée d'une opération de travaux publics et comparez-la au seuil de dispense : 100 000 € HT en 2026, 140 000 € HT à partir du 1er janvier 2027. Vérifie aussi les petits lots et le plafond de 20 %.",
   },
+  {
+    href: "/outils/calculateur-duree-conservation-devis-b2b-2027",
+    eyebrow: "Pilotage",
+    title: "Calculateur de durée de conservation d'un devis B2B en 2027",
+    text: "Calculez jusqu'à quand conserver un devis B2B : délai fiscal de 6 ou 10 ans, délai comptable à partir de la clôture et données des prospects non clients.",
+  },
 ] as const;
 
 export default function OutilsIndexPage() {

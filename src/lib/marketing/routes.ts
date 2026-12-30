@@ -1961,6 +1961,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-29",
   },
+  {
+    path: "/blog/conservation-devis-b2b-archives-fiscales-dix-ans-2027",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-29",
+  },
+  {
+    path: "/outils/calculateur-duree-conservation-devis-b2b-2027",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-29",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];
