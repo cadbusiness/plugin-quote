@@ -1,4 +1,4 @@
-import { prospectSender } from "@/lib/org/public-identity";
+import { isMutedEmail, prospectSender } from "@/lib/org/public-identity";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Database, Json } from "@/lib/db/database.types";
 import { fillProspectTemplate } from "@/lib/email/greeting";
@@ -26,6 +26,8 @@ export async function executeSendEmail(
 ): Promise<{ to: string; templateKind: string }> {
   const kind = node.data.templateKind;
   if (!kind) throw new Error("Template email manquant");
+  // Vaut aussi pour les parcours déjà en attente : le réglage est lu au moment d'envoyer.
+  if (isMutedEmail(ctx.organizationId, kind)) return { to: "", templateKind: kind };
   if (!ctx.contactEmail && node.data.recipient === "prospect") {
     throw new Error("Pas d’email prospect");
   }
