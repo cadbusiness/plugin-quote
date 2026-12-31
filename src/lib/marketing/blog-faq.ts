@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "devis-rdue-deforestation-produits-bois-b2b-2027": [
+  {
+    q: "1. Le RDUE concerne-t-il le bois produit en France ?",
+    a: "Oui. Le règlement s'applique aux produits de son annexe I quelle que soit leur origine, y compris lorsqu'ils sont produits dans l'Union européenne. Un exploitant qui vend pour la première fois son bois français est en principe un opérateur.",
+  },
+  {
+    q: "2. Faut-il déposer une déclaration avant d'envoyer un devis ?",
+    a: "La déclaration doit être présentée avant la mise sur le marché ou l'exportation du produit. Au moment du devis, vous pouvez annoncer les informations que vous transmettrez, puis faire ou récupérer la déclaration avant la vente effective.",
+  },
+  {
+    q: "3. Une petite menuiserie peut-elle attendre le 30 juin 2027 ?",
+    a: "Pas pour la plupart des produits en bois courants. Le délai du 30 juin 2027 exclut les produits déjà visés par le règlement (UE) n° 995/2010, comme le bois scié, de nombreux panneaux et plusieurs catégories de meubles en bois. Il faut vérifier le code du produit concerné.",
+  },
+  {
+    q: "4. Un revendeur doit-il refaire une déclaration dans TRACES ?",
+    a: "Non, s'il revend un produit qui a déjà fait l'objet d'une déclaration lors de sa première mise sur le marché de l'Union. Il conserve les informations prévues par l'article 5. S'il n'est pas une PME, il doit aussi s'enregistrer dans le système d'information.",
+  },
+  {
+    q: "5. Un certificat FSC ou PEFC suffit-il pour le RDUE ?",
+    a: "Non. Les informations de certification peuvent être utilisées pour évaluer le risque, mais elles ne remplacent ni les informations exigées par le règlement ni la déclaration de l'opérateur.",
+  },
+  {
+    q: "6. Les palettes qui accompagnent une livraison sont-elles soumises au RDUE ?",
+    a: "Les palettes utilisées exclusivement comme emballage pour soutenir, protéger ou porter un autre produit, et présentées avec lui, sont exclues de la position 4415 dans les conditions précisées par le règlement délégué (UE) 2026/2102. Les palettes neuves vendues elles-mêmes comme marchandises restent en principe concernées.",
+  },
+  {
+    q: "7. Que faire d'un devis signé avant le 30 décembre 2026 ?",
+    a: "Si le produit est mis sur le marché ou livré après la date d'application, prévoyez les obligations du RDUE pour cette vente. Relisez le devis signé et convenez avec le client, si nécessaire, des informations à transmettre et du délai.",
+  },
+  {
+    q: "8. Combien de temps conserver les informations du RDUE ?",
+    a: "L'opérateur conserve le registre de ses déclarations pendant cinq ans à compter de leur présentation. Les opérateurs en aval et les commerçants conservent leurs informations au moins cinq ans à compter de la mise sur le marché, de la mise à disposition ou de l'exportation.",
+  },
+  {
+    q: "9. Peut-on confier la déclaration à un prestataire ?",
+    a: "Oui, un opérateur peut désigner un mandataire pour présenter la déclaration. Il reste responsable de la conformité du produit.",
+  },
+  {
+    q: "10. QuoteBuilder vérifie-t-il la conformité d'un produit au RDUE ?",
+    a: "Non. QuoteBuilder recueille les demandes de devis et aide à suivre les dossiers. Le classement des produits, la vérification de leur origine et les déclarations dans TRACES restent à faire par votre entreprise ou par les prestataires que vous choisissez.",
+  },
+  ],
   "devis-cloture-espaces-naturels-2027-zone-n-b2b": [
   {
     q: "1. Quelles sont les dimensions d'une clôture en zone naturelle en 2027 ?",

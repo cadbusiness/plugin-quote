@@ -1991,6 +1991,18 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-30",
   },
+  {
+    path: "/blog/devis-rdue-deforestation-produits-bois-b2b-2027",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-30",
+  },
+  {
+    path: "/outils/verificateur-rdue-devis-produits-bois-2027",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-30",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

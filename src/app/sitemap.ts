@@ -218,6 +218,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/devis-cloture-espaces-naturels-2027-zone-n-b2b": "2026-12-30",
   "/blog/mise-en-conformite-clotures-existantes-2027-devis-b2b": "2026-12-30",
   "/outils/calculateur-cloture-espaces-naturels-2027": "2026-12-30",
+  "/blog/devis-rdue-deforestation-produits-bois-b2b-2027": "2026-12-30",
+  "/outils/verificateur-rdue-devis-produits-bois-2027": "2026-12-30",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

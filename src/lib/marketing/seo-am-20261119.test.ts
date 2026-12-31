@@ -68,10 +68,10 @@ const secteursHub = readFileSync(join(process.cwd(), "src/app/(marketing)/secteu
 assert.ok(secteursHub.includes("/secteurs/funnel-devis-palettes-caisses-bois-export"));
 assert.ok(secteursHub.includes("Palettes et caisses bois"));
 
-assert.equal(BLOG_TOOLS.length, 143);
-assert.equal(BLOG_POSTS.length, 169);
-assert.equal(outilsHubIntro(), "Cent quarante-trois outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
-assert.equal(outilsHubIntro(143), outilsHubIntro());
+assert.equal(BLOG_TOOLS.length, 144);
+assert.equal(BLOG_POSTS.length, 170);
+assert.equal(outilsHubIntro(), "Cent quarante-quatre outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
+assert.equal(outilsHubIntro(144), outilsHubIntro());
 assert.equal(outilsHubIntro(71), "Soixante-et-onze outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
 assert.equal(outilsHubIntro(80), "Quatre-vingts outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
 assert.equal(outilsHubIntro(61), "Soixante-et-un outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.");
@@ -150,7 +150,7 @@ function assertNoDashes(text: string, label: string) {
     assert.ok(sectorPage.includes(JSON.stringify(item.q)), item.q);
     assert.ok(sectorPage.includes(JSON.stringify(item.a)), item.a.slice(0, 80));
   }
-  assert.equal(sectorBody.split(/\s+/).filter(Boolean).length, 5251);
+  assert.equal(sectorBody.split(/\s+/).filter(Boolean).length, 5261);
   assertNoDashes(sectorRaw, "sector md");
   assertInternalLinks(sectorBody, "sector");
   assert.ok(sectorPage.includes("Palettes et caisses bois"));
