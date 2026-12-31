@@ -2003,6 +2003,24 @@ export const MARKETING_ROUTES: MarketingRoute[] = [
     priority: 0.7,
     lastModified: "2026-12-30",
   },
+  {
+    path: "/blog/devis-enseigne-taxe-publicite-exterieure-2027-b2b",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-31",
+  },
+  {
+    path: "/blog/devis-expert-comptable-fin-regime-simplifie-tva-2027",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    lastModified: "2026-12-31",
+  },
+  {
+    path: "/outils/calculateur-taxe-publicite-exterieure-2027",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    lastModified: "2026-12-31",
+  },
   { path: "/legal/cgu", changeFrequency: "yearly", priority: 0.3 },
   { path: "/legal/confidentialite", changeFrequency: "yearly", priority: 0.3 },
 ];

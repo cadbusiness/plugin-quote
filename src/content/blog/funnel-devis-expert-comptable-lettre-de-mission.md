@@ -34,7 +34,7 @@ Avant de proposer une mission, un cabinet a besoin de dix informations. Aucune n
 2. **La forme juridique** : entreprise individuelle ou micro-entreprise, EURL ou SARL, SASU ou SAS, SCI, association.
 3. **L'activité** en une phrase, avec le code APE si le dirigeant le connaît.
 4. **Le régime d'imposition** : micro, réel simplifié, réel normal ; impôt sur le revenu ou impôt sur les sociétés.
-5. **Le régime de TVA** : franchise en base, réel simplifié, réel normal.
+5. **Le régime de TVA** : franchise en base, réel simplifié, réel normal. Au 1er janvier 2027, le régime simplifié de TVA disparaît hors agriculture : voir le [devis d'expert-comptable pour la fin du régime simplifié de TVA](https://www.quotebuilder.co/blog/devis-expert-comptable-fin-regime-simplifie-tva-2027).
 6. **Le volume** : nombre de factures de vente et d'achat par mois, nombre de comptes bancaires. C'est la donnée qui fait le plus varier le prix.
 7. **Les salariés** : nombre de bulletins de paie par mois, ou aucun.
 8. **La date de clôture** de l'exercice, et l'état de la comptabilité de l'exercice en cours.

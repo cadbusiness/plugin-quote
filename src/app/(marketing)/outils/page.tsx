@@ -876,6 +876,12 @@ const TOOLS = [
     title: "Vérificateur RDUE pour un devis de produits en bois en 2027",
     text: "Vérifiez ligne par ligne si un devis est concerné par le règlement européen contre la déforestation, et chiffrez le temps consacré à la traçabilité.",
   },
+  {
+    href: "/outils/calculateur-taxe-publicite-exterieure-2027",
+    eyebrow: "Pilotage",
+    title: "Calculateur de taxe sur la publicité extérieure 2027",
+    text: "Estimez la taxe sur la publicité extérieure de 2027 pour des enseignes, des préenseignes et des publicités, avec les tarifs normaux ou majorés.",
+  },
 ] as const;
 
 export default function OutilsIndexPage() {

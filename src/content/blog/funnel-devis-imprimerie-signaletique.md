@@ -220,7 +220,7 @@ Le score lit des questions que le template ne contient pas, et ignore le champ C
 
 ### Faut-il une autorisation pour poser une enseigne ?
 
-Dans certains cas, oui, avec le formulaire cerfa n°16308. Vérifiez auprès de la mairie, et demandez la commune dans votre funnel.
+Dans certains cas, oui, avec le formulaire cerfa n°16308. Vérifiez auprès de la mairie, et demandez la commune dans votre funnel. Pour estimer la taxe locale due par le client en 2027, voir le [devis d'enseigne et la taxe sur la publicité extérieure](https://www.quotebuilder.co/blog/devis-enseigne-taxe-publicite-exterieure-2027-b2b).
 
 **Recevez des demandes d'impression complètes :** [créer un compte Free](https://www.quotebuilder.co/signup?plan=free) · [voir la démo](https://www.quotebuilder.co/c/demo/rayonnage) · [estimer les fuites de votre entonnoir](https://www.quotebuilder.co/outils/estimateur-fuites-entonnoir-funnel-devis).
 

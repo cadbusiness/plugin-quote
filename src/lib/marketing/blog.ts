@@ -219,6 +219,7 @@ export const BLOG_TOOL_SEUILS_TRAVAUX_2027 = "/outils/calculateur-seuils-travaux
 export const BLOG_TOOL_CONSERVATION_DEVIS_2027 = "/outils/calculateur-duree-conservation-devis-b2b-2027";
 export const BLOG_TOOL_CLOTURE_NATURELS_2027 = "/outils/calculateur-cloture-espaces-naturels-2027";
 export const BLOG_TOOL_RDUE_BOIS_2027 = "/outils/verificateur-rdue-devis-produits-bois-2027";
+export const BLOG_TOOL_TAXE_PUBLICITE_2027 = "/outils/calculateur-taxe-publicite-exterieure-2027";
 
 export type BlogTool = {
   href: string;
@@ -348,6 +349,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     142: "Cent quarante-deux",
     143: "Cent quarante-trois",
     144: "Cent quarante-quatre",
+    145: "Cent quarante-cinq",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1218,9 +1220,39 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Vérifiez ligne par ligne si un devis est concerné par le règlement européen contre la déforestation, et chiffrez le temps consacré à la traçabilité.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_TAXE_PUBLICITE_2027,
+    title: "Calculateur de taxe sur la publicité extérieure 2027",
+    text: "Estimez la taxe sur la publicité extérieure de 2027 pour des enseignes, des préenseignes et des publicités, avec les tarifs normaux ou majorés.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "devis-enseigne-taxe-publicite-exterieure-2027-b2b",
+    path: "/blog/devis-enseigne-taxe-publicite-exterieure-2027-b2b",
+    title: "Devis d'enseigne en 2027 : intégrer la taxe sur la publicité extérieure et ses nouveaux tarifs",
+    description: "Les tarifs de la taxe sur la publicité extérieure changent au 1er janvier 2027. Comment compter les faces, estimer la taxe de votre client et séparer cette estimation du prix de votre devis d'enseigne.",
+    publishedAt: "2026-12-31",
+    readingMinutes: 21,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
+  {
+    slug: "devis-expert-comptable-fin-regime-simplifie-tva-2027",
+    path: "/blog/devis-expert-comptable-fin-regime-simplifie-tva-2027",
+    title: "Fin du régime simplifié de TVA en 2027 : le devis de l'expert-comptable pour accompagner ses clients",
+    description: "Au 1er janvier 2027, les entreprises au régime simplifié de TVA passent au réel normal. Comment un cabinet comptable chiffre les déclarations supplémentaires et prépare ses devis ou avenants.",
+    publishedAt: "2026-12-31",
+    readingMinutes: 20,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "devis-rdue-deforestation-produits-bois-b2b-2027",
     path: "/blog/devis-rdue-deforestation-produits-bois-b2b-2027",
