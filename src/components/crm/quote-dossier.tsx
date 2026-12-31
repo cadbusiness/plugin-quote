@@ -1,6 +1,7 @@
 "use client";
 
 import { AutoSubmitSelect } from "@/components/crm/quote-controls";
+import { QuoteTransferSection } from "@/components/crm/quote-transfer";
 import { QuoteValidationSection } from "@/components/crm/quote-validation";
 import { Chip, scoreTone } from "@/components/ui/chip";
 import {
@@ -207,6 +208,8 @@ export function DossierTab({
             })}
           </div>
         </section>
+
+        <QuoteTransferSection key={quote.id} quoteId={quote.id} />
 
         <QuoteValidationSection
           quoteId={quote.id}

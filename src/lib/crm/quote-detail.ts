@@ -105,6 +105,14 @@ function optionMeta(row: Tables<"wizard_questions">) {
   };
 }
 
+/** Envoi à un partenaire : enregistré comme e-mail, affiché avec son destinataire. */
+function transferActivity(payload: Json) {
+  if (!payload || typeof payload !== "object" || Array.isArray(payload) || payload.kind !== "transfer") return null;
+  const to = typeof payload.to === "string" ? payload.to : "";
+  const name = typeof payload.name === "string" ? payload.name : "";
+  return { label: "Transmise à un partenaire", detail: name ? `${name} · ${to}` : to };
+}
+
 export function activityLabel(type: string) {
   switch (type) {
     case "submitted":
@@ -330,8 +338,10 @@ export async function loadQuoteDetail(
     messages: (messages ?? []).map((message) => ({ ...message, when: formatRelative(message.sent_at) })),
     activities: (activities ?? []).map((act) => ({
       ...act,
-      label: activityLabel(act.type),
-      detail: activityDetail(act.type, act.payload, memberLabel),
+      ...transferActivity(act.payload) ?? {
+        label: activityLabel(act.type),
+        detail: activityDetail(act.type, act.payload, memberLabel),
+      },
       when: formatRelative(act.created_at),
     })),
     received: { relative: formatRelative(quote.created_at), exact: formatDate(quote.created_at) },

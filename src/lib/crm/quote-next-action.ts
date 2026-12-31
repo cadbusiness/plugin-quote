@@ -258,6 +258,7 @@ function journalTitle(act: QuoteActivityView) {
 
 function journalMeta(act: QuoteActivityView) {
   if (act.type === "submitted") return act.detail ? `${act.when}` : act.when;
+  if (act.type === "email_sent" && act.label === "Transmise à un partenaire") return `${act.when} · ${act.detail}`;
   if (act.type === "email_sent" && !act.actor_id) return `${act.when} · automatique`;
   if (act.type === "email_sent") return `${act.when} · automatique`;
   if (act.type === "status_changed") return `${act.when} · Commercial`;

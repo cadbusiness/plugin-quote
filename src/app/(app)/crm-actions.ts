@@ -10,6 +10,8 @@ import { logActivity, notifyUser } from "@/lib/crm/activity";
 import { sendTemplateEmail } from "@/lib/email/send";
 import { loadSalesIdentity } from "@/lib/org/sales-identity";
 import { getAppUrl } from "@/lib/supabase/env";
+import { ensureTransferStatus, sendQuoteTransfer } from "@/lib/crm/transfer";
+import { isEmail } from "@/lib/crm/transfer-email";
 import { exitActiveQuoteRuns, startWorkflows } from "@/lib/workflows/engine";
 import { mergeOrgGtm, normalizeGaId, normalizeGtmId } from "@/lib/funnels/tracking";
 
@@ -389,4 +391,52 @@ export async function eraseContactData(formData: FormData) {
     console.error("eraseContactData", error);
     redirect("/parametres?privacy=error");
   }
+}
+
+export type TransferState = { error?: string; sentTo?: string } | null;
+
+export async function transferQuote(quoteId: string, _prev: TransferState, formData: FormData): Promise<TransferState> {
+  const ctx = await getOrgContext();
+  if (!ctx) redirect("/onboarding");
+  const to = String(formData.get("email") ?? "").trim().toLowerCase();
+  const partnerName = String(formData.get("name") ?? "").trim().slice(0, 80);
+  const message = String(formData.get("message") ?? "").trim().slice(0, 2000);
+  if (!isEmail(to)) return { error: "Adresse e-mail invalide." };
+  if (!process.env.RESEND_API_KEY?.trim()) return { error: "L’envoi d’e-mails n’est pas configuré." };
+
+  const supabase = await createClient();
+  const sales = await loadSalesIdentity(supabase, ctx.organization.id);
+  try {
+    await sendQuoteTransfer(supabase, {
+      organizationId: ctx.organization.id,
+      quoteId,
+      to,
+      partnerName,
+      message,
+      replyTo: ctx.email ?? sales.email ?? null,
+    });
+  } catch (error) {
+    console.error("Quote transfer failed", error);
+    return { error: "L’e-mail n’est pas parti. Réessayez." };
+  }
+
+  await logActivity(supabase, {
+    organizationId: ctx.organization.id,
+    quoteId,
+    actorId: ctx.userId,
+    type: "email_sent",
+    payload: { kind: "transfer", to, name: partnerName },
+  });
+  try {
+    // La création du statut demande les droits de service : un commercial peut transmettre.
+    const statusId = await ensureTransferStatus(createServiceClient(), ctx.organization.id);
+    if (statusId) await changeQuoteStatus(quoteId, statusId);
+    // Le partenaire reprend la demande : les relances automatiques s'arrêtent.
+    await exitActiveQuoteRuns(ctx.organization.id, quoteId);
+  } catch (error) {
+    console.error("Quote transfer status failed", error);
+  }
+  revalidatePath("/devis");
+  revalidatePath(`/devis/${quoteId}`);
+  return { sentTo: to };
 }
