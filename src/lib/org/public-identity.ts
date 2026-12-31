@@ -28,8 +28,3 @@ export function publicBaseUrl(organizationId: string) {
 export function prospectSender(organizationId: string) {
   return PUBLIC_IDENTITIES[organizationId]?.from;
 }
-
-/** E-mail automatique que la boutique a coupé. */
-export function isMutedEmail(organizationId: string, templateKind: string) {
-  return PUBLIC_IDENTITIES[organizationId]?.mutedEmails?.includes(templateKind) ?? false;
-}

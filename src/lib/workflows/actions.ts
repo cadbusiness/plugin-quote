@@ -1,4 +1,4 @@
-import { isMutedEmail, prospectSender } from "@/lib/org/public-identity";
+import { prospectSender } from "@/lib/org/public-identity";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Database, Json } from "@/lib/db/database.types";
 import { fillProspectTemplate } from "@/lib/email/greeting";
@@ -6,6 +6,7 @@ import { sendTemplateEmail } from "@/lib/email/send";
 import { outboundReplyTo } from "@/lib/org/sales-identity";
 import { logActivity, notifyUser } from "@/lib/crm/activity";
 import { renderQuotePdf } from "@/lib/pdf/render";
+import { mutedEmails } from "@/lib/org/email-switches";
 import { formatPrice } from "@/lib/format";
 import { loadConfiguratorQuestionMeta } from "@/lib/quotes/question-meta";
 import type { SubjectContext, WorkflowNode } from "@/lib/workflows/types";
@@ -27,7 +28,10 @@ export async function executeSendEmail(
   const kind = node.data.templateKind;
   if (!kind) throw new Error("Template email manquant");
   // Vaut aussi pour les parcours déjà en attente : le réglage est lu au moment d'envoyer.
-  if (isMutedEmail(ctx.organizationId, kind)) return { to: "", templateKind: kind };
+  if (kind.startsWith("prospect_")) {
+    const { data: org } = await supabase.from("organizations").select("branding").eq("id", ctx.organizationId).maybeSingle();
+    if (mutedEmails(ctx.organizationId, org?.branding).includes(kind)) return { to: "", templateKind: kind };
+  }
   if (!ctx.contactEmail && node.data.recipient === "prospect") {
     throw new Error("Pas d’email prospect");
   }

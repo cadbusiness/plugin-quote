@@ -1,3 +1,4 @@
+import { mutedEmails } from "@/lib/org/email-switches";
 import { prospectSender } from "@/lib/org/public-identity";
 import { Resend } from "resend";
 import { createServiceClient } from "@/lib/supabase/service";
@@ -60,7 +61,9 @@ export async function sendQuoteEmails(input: {
 
   const resend = new Resend(apiKey);
   const from = senderAddress();
-  const includeProspect = input.includeProspect !== false;
+  const includeProspect =
+    input.includeProspect !== false &&
+    !mutedEmails(input.organization.id, input.organization.branding).includes("prospect_confirm");
   const prospect = includeProspect ? templates?.find((t) => t.kind === "prospect_confirm") : undefined;
   const salesTemplate = templates?.find((t) => t.kind === "sales_brief");
   const attachments = input.pdf
