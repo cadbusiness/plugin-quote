@@ -1,6 +1,90 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "devis-enseigne-taxe-publicite-exterieure-2027-b2b": [
+  {
+    q: "1. Qui paie la taxe sur la publicité extérieure pour une enseigne ?",
+    a: "La taxe est due par l'exploitant du support, c'est-à-dire le commerçant ou l'entreprise pour ses enseignes et ses préenseignes. Pour un panneau publicitaire, c'est en principe l'afficheur. En cas de défaillance, le propriétaire du support peut devenir redevable.",
+  },
+  {
+    q: "2. Toutes les communes appliquent-elles cette taxe en 2027 ?",
+    a: "Non. C'est une taxe facultative, que la commune, l'intercommunalité compétente ou la métropole de Lyon peut instaurer par délibération. Il faut vérifier auprès de la collectivité du lieu d'installation.",
+  },
+  {
+    q: "3. Quel est le tarif 2027 pour une petite enseigne ?",
+    a: "Le tarif normal 2027 d'un ensemble d'enseignes de 12 m² au plus est de 19,10 €, 25,00 € ou 38,00 € par mètre carré et par an, selon la population. Jusqu'à 7 m², le code prévoit un tarif nul sauf délibération contraire. La collectivité peut aussi prévoir d'autres réductions ou des majorations.",
+  },
+  {
+    q: "4. Une enseigne double face compte-t-elle deux fois ?",
+    a: "Pour une enseigne en drapeau dont les deux faces sont visibles, les deux faces s'ajoutent à l'ensemble des enseignes de la même activité sur le même immeuble. Pour une publicité ou une préenseigne, chaque face est considérée comme un support distinct.",
+  },
+  {
+    q: "5. Faut-il ajouter la taxe au montant du devis d'enseigne ?",
+    a: "Si le client paie lui-même la taxe à la collectivité, indiquez une estimation séparée, hors du total de vos prestations. Un afficheur qui exploite lui-même ses panneaux peut intégrer cette charge dans son prix, en expliquant comment elle évolue.",
+  },
+  {
+    q: "6. À partir de quand la taxe est-elle due pour une enseigne posée en cours d'année ?",
+    a: "Elle est due à compter du premier jour du mois qui suit la création du support. Une enseigne posée le 10 février 2027 est taxée pour dix mois en 2027, de mars à décembre.",
+  },
+  {
+    q: "7. Une enseigne exonérée doit-elle être déclarée ?",
+    a: "La déclaration doit mentionner les superficies et les dates de création de tous les supports exploités, y compris ceux qui bénéficient d'une exonération totale ou partielle, selon economie.gouv.fr.",
+  },
+  {
+    q: "8. Dans quel délai déclarer une nouvelle enseigne ?",
+    a: "La déclaration se fait dans les deux mois à compter de la création ou de la suppression du support, avec le formulaire cerfa n° 15702. Cette démarche est distincte de l'autorisation éventuellement nécessaire avant l'installation.",
+  },
+  {
+    q: "9. Un chevalet posé devant le magasin est-il taxable ?",
+    a: "Non, s'il peut être déplacé facilement. Service Public Entreprendre cite les chevalets et les drapeaux mobiles parmi les supports qui ne répondent pas au critère de fixité.",
+  },
+  {
+    q: "10. Le fournisseur peut-il encore utiliser les tarifs 2026 pour un devis de 2027 ?",
+    a: "Non pour estimer la taxe de 2027. Les tarifs 2027 s'appliquent à partir du 1er janvier 2027. Pour un devis écrit en décembre 2026 sur une pose prévue en 2027, utilisez les tarifs 2027 ou indiquez clairement l'année retenue.",
+  },
+  ],
+  "devis-expert-comptable-fin-regime-simplifie-tva-2027": [
+  {
+    q: "1. Quand le régime simplifié de TVA est-il supprimé ?",
+    a: "Il est supprimé à compter du 1er janvier 2027 par l'article 38 de la loi de finances pour 2025. Pour une entreprise en exercice décalé, la première CA3 porte sur le premier mois ou le premier trimestre suivant la clôture de l'exercice 2026/2027.",
+  },
+  {
+    q: "2. Quelles entreprises gardent le régime simplifié de TVA ?",
+    a: "Les exploitants agricoles ne sont pas concernés par la réforme et conservent leurs obligations déclaratives. Les autres entreprises au régime simplifié de TVA passent au régime réel normal.",
+  },
+  {
+    q: "3. Une entreprise doit-elle demander son passage au réel normal ?",
+    a: "Non. La DGFiP effectue le changement automatiquement. L'entreprise doit en revanche informer sa plateforme de dématérialisation de son nouveau régime de TVA.",
+  },
+  {
+    q: "4. La franchise en base de TVA disparaît-elle aussi en 2027 ?",
+    a: "Non. La franchise en base reste applicable aux entreprises qui en remplissent les conditions. La suppression concerne le régime simplifié d'imposition à la TVA.",
+  },
+  {
+    q: "5. Les nouveaux redevables au réel normal déclarent-ils chaque mois ou chaque trimestre ?",
+    a: "Selon Service Public Entreprendre au 3 décembre 2026, la déclaration est trimestrielle si le chiffre d'affaires majoré des acquisitions taxables est inférieur à 1 million d'euros l'année précédente et à 1,1 million d'euros l'année en cours, et mensuelle au-delà. D'autres pages officielles mentionnent encore le seuil de 4 000 € de TVA annuelle. Vérifiez la périodicité attribuée à l'entreprise.",
+  },
+  {
+    q: "6. Un expert-comptable peut-il facturer un supplément pour les déclarations CA3 ?",
+    a: "Cela dépend de ce que prévoit la lettre de mission en cours. Si elle comprenait seulement la déclaration annuelle, le cabinet peut proposer un avenant précisant les nouvelles déclarations et leur prix, avant de commencer ce travail.",
+  },
+  {
+    q: "7. Faut-il modifier les prix des devis commerciaux envoyés avant 2027 ?",
+    a: "Pas uniquement à cause de cette réforme, qui porte sur les déclarations et le paiement de la TVA à l'administration. Vérifiez toutefois les dates d'acompte et de livraison pour rattacher la TVA à la bonne période déclarative.",
+  },
+  {
+    q: "8. Reste-t-il des acomptes de TVA à payer en 2027 au titre de l'ancien régime ?",
+    a: "En juillet 2027, seules les entreprises qui clôturent leur exercice entre juillet et novembre 2027 peuvent devoir un acompte, si leur TVA exigible de l'exercice précédent dépasse 1 000 €. Aucun acompte de ce type n'est dû en décembre 2027.",
+  },
+  {
+    q: "9. Que se passe-t-il si aucune donnée déclarative n'est disponible ?",
+    a: "Service Public Entreprendre indique que le régime trimestriel sera appliqué par défaut en l'absence de données déclaratives disponibles.",
+  },
+  {
+    q: "10. QuoteBuilder remplit-il les déclarations CA3 ?",
+    a: "Non. QuoteBuilder sert à recevoir et à suivre les demandes de devis. Les déclarations de TVA restent à préparer et à déposer par l'entreprise ou par son cabinet comptable.",
+  },
+  ],
   "devis-rdue-deforestation-produits-bois-b2b-2027": [
   {
     q: "1. Le RDUE concerne-t-il le bois produit en France ?",

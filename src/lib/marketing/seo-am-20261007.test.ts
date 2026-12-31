@@ -41,7 +41,7 @@ for (const item of BLOG_FAQ[BLOG_SLUG] ?? []) {
   assert.doesNotMatch(item.a, EN_DASH);
 }
 
-assert.equal(BLOG_TOOLS.length, 144);
+assert.equal(BLOG_TOOLS.length, 145);
 assert.ok(BLOG_TOOLS.some((tool) => tool.href === TOOL_PATH));
 assert.deepEqual(
   BLOG_TOOLS.find((tool) => tool.href === TOOL_PATH)?.tags,
@@ -49,9 +49,9 @@ assert.deepEqual(
 );
 assert.equal(
   outilsHubIntro(),
-  "Cent quarante-quatre outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.",
+  "Cent quarante-cinq outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.",
 );
-assert.equal(outilsHubIntro(144), outilsHubIntro());
+assert.equal(outilsHubIntro(145), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 
 const paths = MARKETING_ROUTES.map((route) => route.path);
@@ -149,7 +149,7 @@ function assertNoDashes(text: string, label: string) {
   assert.match(sectorBody, /cerfa n°16308/);
   assertNoDashes(sectorRaw, "secteur md");
   assertNoDashes(sectorBody, "secteur body");
-  assert.equal(sectorBody.split(/\s+/).filter(Boolean).length, 3303);
+  assert.equal(sectorBody.split(/\s+/).filter(Boolean).length, 3325);
   assert.equal(faqQuestionCount(sectorBody), 10);
   assertInternalLinks(sectorBody, "secteur");
 }
