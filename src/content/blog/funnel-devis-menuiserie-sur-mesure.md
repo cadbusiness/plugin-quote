@@ -149,7 +149,7 @@ Marie veut remplacer 4 fenêtres. Elle passe le funnel :
 - rénovation, 3e étage sans monte-charge ;
 - PVC, blanc, double vitrage phonique sur rue ;
 - cotes approximatives + 8 photos ;
-- budget 4–6 k€ pose comprise ;
+- budget 4-6 k€ pose comprise ;
 - emménagement dans 9 semaines.
 
 Score : Warm haut / Hot bas selon votre calibrage. Action : confirmation auto + proposition de créneau prise de cote sous 48 h. Après visite, devis propre. Relances J+2 et J+7 si silence.
@@ -210,4 +210,4 @@ La menuiserie sur mesure vit de la précision. Un mail « devis fenêtres » est
 
 Un funnel de devis ne vend pas à votre place. Il impose un brief digne de l’atelier, priorise les bons dossiers, et empêche les devis de mourir faute de suivi.
 
-Pour voir le produit : [QuoteBuilder](/), [fonctionnalités](/fonctionnalites), [secteurs](/secteurs). Pour juger un brief avant de chiffrer : [score brief devis](/outils/score-brief-devis).
+Pour voir le produit : [QuoteBuilder](/), [fonctionnalités](/fonctionnalites), [secteurs](/secteurs). Pour juger un brief avant de chiffrer : [score brief devis](/outils/score-brief-devis). Pour un devis de meubles ou d'ouvrages en bois destinés à une entreprise, voir aussi le [RDUE et la traçabilité des produits en bois](/blog/devis-rdue-deforestation-produits-bois-b2b-2027).

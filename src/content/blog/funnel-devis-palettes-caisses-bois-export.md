@@ -399,3 +399,4 @@ Aucune statistique de la filière n'est citée. Aucun prix de palette ou de bois
 - [Règles de suggestion produits](https://www.quotebuilder.co/blog/regles-suggestion-produits-funnel-devis-b2b)
 - [Score d'une demande de devis](https://www.quotebuilder.co/blog/score-demande-devis-b2b)
 - [Prêt de main-d'œuvre illicite et marchandage](https://www.quotebuilder.co/blog/pret-main-oeuvre-illicite-marchandage-devis-regie-b2b)
+- [Devis de produits en bois et RDUE en 2027](https://www.quotebuilder.co/blog/devis-rdue-deforestation-produits-bois-b2b-2027)

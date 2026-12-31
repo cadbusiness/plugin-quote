@@ -218,6 +218,7 @@ export const BLOG_TOOL_FACULTE_REMPLACEMENT = "/outils/verificateur-faculte-remp
 export const BLOG_TOOL_SEUILS_TRAVAUX_2027 = "/outils/calculateur-seuils-travaux-publics-2027";
 export const BLOG_TOOL_CONSERVATION_DEVIS_2027 = "/outils/calculateur-duree-conservation-devis-b2b-2027";
 export const BLOG_TOOL_CLOTURE_NATURELS_2027 = "/outils/calculateur-cloture-espaces-naturels-2027";
+export const BLOG_TOOL_RDUE_BOIS_2027 = "/outils/verificateur-rdue-devis-produits-bois-2027";
 
 export type BlogTool = {
   href: string;
@@ -346,6 +347,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     141: "Cent quarante et un",
     142: "Cent quarante-deux",
     143: "Cent quarante-trois",
+    144: "Cent quarante-quatre",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1210,9 +1212,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Analysez jusqu'à trois tronçons d'une clôture en espace naturel selon l'article L. 372-1 et comparez deux chiffrages HT et TTC.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_RDUE_BOIS_2027,
+    title: "Vérificateur RDUE pour un devis de produits en bois en 2027",
+    text: "Vérifiez ligne par ligne si un devis est concerné par le règlement européen contre la déforestation, et chiffrez le temps consacré à la traçabilité.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "devis-rdue-deforestation-produits-bois-b2b-2027",
+    path: "/blog/devis-rdue-deforestation-produits-bois-b2b-2027",
+    title: "Devis de meubles et produits en bois en 2027 : appliquer le RDUE et préparer la traçabilité",
+    description: "Le règlement européen contre la déforestation s'applique depuis le 30 décembre 2026. Comment vérifier vos produits en bois, répartir les démarches et chiffrer la traçabilité dans un devis B2B.",
+    publishedAt: "2026-12-30",
+    readingMinutes: 26,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "devis-cloture-espaces-naturels-2027-zone-n-b2b",
     path: "/blog/devis-cloture-espaces-naturels-2027-zone-n-b2b",
