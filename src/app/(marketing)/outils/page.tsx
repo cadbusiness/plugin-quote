@@ -882,6 +882,12 @@ const TOOLS = [
     title: "Calculateur de taxe sur la publicité extérieure 2027",
     text: "Estimez la taxe sur la publicité extérieure de 2027 pour des enseignes, des préenseignes et des publicités, avec les tarifs normaux ou majorés.",
   },
+  {
+    href: "/outils/verificateur-frais-changement-fournisseur-cloud-2027",
+    eyebrow: "Pilotage",
+    title: "Vérificateur des frais de changement de fournisseur cloud 2027",
+    text: "Classez les lignes d'un devis de sortie ou de migration cloud et SaaS selon le règlement sur les données, et calculez le préavis, la période transitoire et la récupération des données.",
+  },
 ] as const;
 
 export default function OutilsIndexPage() {

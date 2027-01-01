@@ -56,7 +56,7 @@ Une préenseigne indique la proximité du lieu où s'exerce l'activité. Le pann
 
 Le classement ne dépend pas uniquement de l'objet fabriqué. Un même caisson peut être une enseigne s'il porte le nom du garage sur la façade du garage, ou une publicité si un afficheur loue sa surface à une autre marque. Notez l'emplacement et le contenu prévu pour chaque support.
 
-Pour les lettres fixées directement sur un mur, la surface taxée est celle sur laquelle sont portées les inscriptions, formes et images. Faites figurer dans le devis les dimensions retenues pour le calcul et la façon dont vous les avez mesurées. Si le bat montre une différence avec le premier relevé, corrigez l'estimation avant la fabrication.
+Pour les lettres fixées directement sur un mur, la surface taxée est celle sur laquelle sont portées les inscriptions, formes et images. Faites figurer dans le devis les dimensions retenues pour le calcul et la façon dont vous les avez mesurées. Si le BAT montre une différence avec le premier relevé, corrigez l'estimation avant la fabrication.
 
 ### Compter les faces
 

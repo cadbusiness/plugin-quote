@@ -1,6 +1,48 @@
 import type { FaqItem } from "@/components/marketing/marketing-faq";
 
 export const BLOG_FAQ: Record<string, FaqItem[]> = {
+  "devis-cloud-saas-frais-changement-fournisseur-data-act-2027": [
+  {
+    q: "1. À partir de quand les frais de changement de fournisseur cloud sont-ils interdits ?",
+    a: "À partir du 12 janvier 2027. L'article 29 du règlement (UE) 2023/2854 prévoit qu'à compter de cette date les fournisseurs de services de traitement de données ne peuvent imposer aucun frais de changement de fournisseur au client pour le processus de changement de fournisseur. Entre le 11 janvier 2024 et le 12 janvier 2027, des frais réduits étaient possibles, dans la limite des coûts directement liés au changement.",
+  },
+  {
+    q: "2. Les logiciels en SaaS sont-ils concernés ?",
+    a: "En principe oui. L'Arcep indique que la notion de services de traitement de données vise l'ensemble des services cloud, IaaS, PaaS et SaaS. Il faut quand même regarder chaque service, car un service conçu sur mesure pour un seul client et absent du catalogue du fournisseur relève d'un régime particulier.",
+  },
+  {
+    q: "3. Le fournisseur peut-il encore facturer l'abonnement pendant le préavis ?",
+    a: "Oui. La définition des frais de changement de fournisseur exclut les frais de service standard. L'abonnement continue d'être dû pendant le préavis et la période transitoire, puisque le service reste fourni. Le devis ou le contrat doit le dire clairement.",
+  },
+  {
+    q: "4. Une pénalité de résiliation anticipée reste-t-elle possible ?",
+    a: "Le règlement la distingue des frais de changement de fournisseur, qui ne la comprennent pas. Elle doit avoir été annoncée clairement avant la conclusion du contrat. Elle reste soumise aux autres règles du droit des contrats, et son montant doit pouvoir se justifier.",
+  },
+  {
+    q: "5. Quel préavis un contrat cloud peut-il imposer pour changer de fournisseur ?",
+    a: "Deux mois au maximum pour lancer le processus de changement. Après ce préavis vient une période transitoire de trente jours calendaires au plus, sauf impossibilité technique justifiée, puis une période d'au moins trente jours pour récupérer les données.",
+  },
+  {
+    q: "6. Les frais d'export des données sont-ils aussi supprimés ?",
+    a: "Quand ils sont facturés pour un changement de fournisseur, oui à partir du 12 janvier 2027 : la définition des frais de changement inclut les frais de transfert des données. En France, cet export est déjà plafonné à zéro euro depuis le 1er décembre 2025, jusqu'au 12 janvier 2027. Si le client utilise en même temps deux services sans quitter le premier, le fournisseur peut facturer le transfert, mais seulement au coût de sortie réel.",
+  },
+  {
+    q: "7. Le nouveau prestataire peut-il facturer la migration ?",
+    a: "Le prestataire qui accueille le client peut facturer son propre travail : analyse de l'export, reprise des données, paramétrage, tests, formation. Ce travail fait l'objet d'un devis normal. Ce qui est visé par l'article 29, ce sont les frais imposés pour les actions que le règlement exige pour changer de fournisseur.",
+  },
+  {
+    q: "8. Un hébergement sur mesure pour un seul client est-il concerné ?",
+    a: "Pas par l'interdiction des frais de changement, si la majorité des caractéristiques principales du service a été conçue pour ce client et si le service n'est pas proposé à grande échelle dans le catalogue du fournisseur. Les clauses de changement de fournisseur de l'article 25 restent applicables, et le client doit être informé avant le contrat des obligations qui ne s'appliquent pas.",
+  },
+  {
+    q: "9. Les contrats signés avant 2027 sont-ils concernés ?",
+    a: "Le règlement est applicable depuis le 12 septembre 2025 et ne prévoit pas de régime transitoire particulier pour les règles de changement de fournisseur, à la différence du chapitre sur les clauses abusives. Une clause ancienne prévoyant un forfait de réversibilité doit donc être relue avant le 12 janvier 2027. Le texte ne dit pas comment traiter un changement demandé avant cette date et encore en cours après. En cas de doute sur un contrat précis, demandez l'avis d'un juriste.",
+  },
+  {
+    q: "10. QuoteBuilder calcule-t-il les frais de sortie d'un contrat cloud ?",
+    a: "Non. QuoteBuilder sert à recevoir et organiser les demandes de devis : parcours de questions, catalogue de prestations, suivi des demandes et transmission du PDF d'une demande à un partenaire. Il ne fait ni facturation, ni encaissement, ni suivi des impayés, ni signature en ligne. Le vérificateur gratuit publié avec cet article aide à classer les lignes d'un devis de sortie.",
+  },
+  ],
   "devis-enseigne-taxe-publicite-exterieure-2027-b2b": [
   {
     q: "1. Qui paie la taxe sur la publicité extérieure pour une enseigne ?",
@@ -1852,7 +1894,7 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
   "repondre-marche-public-procedure-adaptee-criteres-notation-prix-memoire-technique-b2b": [
   {
     q: "Qu'est-ce qu'un MAPA ?",
-    a: "Un marché à procédure adaptée. C'est une procédure dont l'acheteur fixe librement les modalités, dans le respect des principes de la commande publique, quand la valeur estimée du besoin est inférieure aux seuils européens (article L2123-1 du code de la commande publique). Fin 2026, ces seuils sont de 216 000 € HT pour les fournitures et services d'une collectivité et de 5 404 000 € HT pour les travaux. En dessous de 60 000 € HT (fournitures et services) ou 100 000 € HT (travaux), l'acheteur peut même se passer de publicité et de mise en concurrence.",
+    a: "Un marché à procédure adaptée. C'est une procédure dont l'acheteur fixe librement les modalités, dans le respect des principes de la commande publique, quand la valeur estimée du besoin est inférieure aux seuils européens (article L2123-1 du code de la commande publique). Ces seuils sont de 216 000 € HT pour les fournitures et services d'une collectivité et de 5 404 000 € HT pour les travaux. Pour une consultation engagée à partir du 1er janvier 2027, en dessous de 60 000 € HT (fournitures et services) ou 140 000 € HT (travaux), l'acheteur peut même se passer de publicité et de mise en concurrence. Pour une consultation engagée en 2026, le seuil des travaux était de 100 000 € HT.",
   },
   {
     q: "Les critères de notation doivent-ils être pondérés en procédure adaptée ?",
@@ -3070,7 +3112,7 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
   "devis-acheteur-public-marche-sans-publicite-b2b": [
     {
       q: "Une mairie peut-elle me commander des travaux sur simple devis ?",
-      a: "Oui, quand la valeur estimée de son besoin est inférieure à 100 000 € HT pour des travaux, ou à 60 000 € HT pour des fournitures ou des services (article R2122-8 du code de la commande publique, version en vigueur depuis le 1er avril 2026). Elle doit tout de même choisir une offre pertinente, bien utiliser l'argent public et ne pas toujours retenir la même entreprise. C'est pourquoi elle demande souvent plusieurs devis.",
+      a: "Oui, quand la valeur estimée de son besoin est inférieure à 60 000 € HT pour des fournitures ou des services (article R2122-8 du code de la commande publique). Pour des travaux, le seuil est de 140 000 € HT lorsque la consultation est engagée ou l'avis envoyé à publication à compter du 1er janvier 2027 (article 13 de la loi n° 2026-403). Pour une consultation engagée en 2026, le seuil des travaux était de 100 000 € HT. Elle doit tout de même choisir une offre pertinente, bien utiliser l'argent public et ne pas toujours retenir la même entreprise. C'est pourquoi elle demande souvent plusieurs devis.",
     },
     {
       q: "Mon devis accepté par une collectivité est-il un marché public ?",

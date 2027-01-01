@@ -60,7 +60,7 @@ export function CalculateurTaxePubliciteExterieure2027() {
           <SelectField label="La collectivité a-t-elle instauré la taxe ?" value={form.taxed} options={TAXED_OPTS} onChange={(value) => setField("taxed", value)} />
           <NumberField
             label="Population de la collectivité compétente"
-            hint="Population au 1er janvier 2026 de la commune, de l'intercommunalité ou de la métropole de Lyon qui a instauré la taxe."
+            hint="Population au 1er janvier 2026 de la collectivité qui a instauré la taxe. Les tarifs normaux suivent cette population. Les tarifs majorés ne concernent qu'une commune, selon la taille de cette commune, pas celle de l'intercommunalité."
             value={form.population}
             onChange={(value) => setField("population", value)}
           />
@@ -93,7 +93,7 @@ export function CalculateurTaxePubliciteExterieure2027() {
       <section className="rounded-2xl bg-white p-5 ring-1 ring-mk-border sm:p-6" aria-live="polite">
         <h2 className="text-base font-semibold">2. Estimation pour 2027</h2>
         {!isProjectOk(result) ? (
-          <p className="mt-4 rounded-xl bg-[#fff7f0] px-4 py-3 text-sm leading-6 text-mk-ink" role="alert">
+          <p className="mt-4 rounded-xl bg-rose-50 px-4 py-3 text-sm text-rose-800" role="alert">
             {result.error}
           </p>
         ) : (

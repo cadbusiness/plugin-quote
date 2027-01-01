@@ -416,6 +416,8 @@ QuoteBuilder est le vertical « commerce agent » B2B sur devis : Claude sert de
 - Devis d'enseigne en 2027 : intégrer la taxe sur la publicité extérieure et ses nouveaux tarifs : https://www.quotebuilder.co/blog/devis-enseigne-taxe-publicite-exterieure-2027-b2b
 - Fin du régime simplifié de TVA en 2027 : le devis de l'expert-comptable pour accompagner ses clients : https://www.quotebuilder.co/blog/devis-expert-comptable-fin-regime-simplifie-tva-2027
 - Calculateur de taxe sur la publicité extérieure 2027 : https://www.quotebuilder.co/outils/calculateur-taxe-publicite-exterieure-2027
+- Frais de changement de fournisseur cloud supprimés le 12 janvier 2027 : ce qui change dans vos devis SaaS et d'hébergement : https://www.quotebuilder.co/blog/devis-cloud-saas-frais-changement-fournisseur-data-act-2027
+- Vérificateur des frais de changement de fournisseur cloud 2027 : https://www.quotebuilder.co/outils/verificateur-frais-changement-fournisseur-cloud-2027
 - Conditions d’utilisation : https://www.quotebuilder.co/legal/cgu
 - Politique de confidentialité : https://www.quotebuilder.co/legal/confidentialite
 

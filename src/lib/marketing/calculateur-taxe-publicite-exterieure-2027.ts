@@ -271,6 +271,7 @@ export const PRESET_NUMERIQUE: ProjectInput = {
 export const PRESET_DEROULANT: ProjectInput = {
   ...emptyProject(),
   population: "250000",
+  price: "",
   groups: [makeGroup({ type: "ad", area: "6", posters: "3" }), makeGroup(), makeGroup()],
 };
 

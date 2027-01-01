@@ -82,7 +82,7 @@ C'est le point le plus souvent oublié. Le RGPD ne fixe pas de durée : il deman
 
 - **Un prospect qui n'est pas devenu client.** Le repère habituel de la CNIL est de trois ans à compter de la collecte ou du dernier contact venant du prospect, par exemple une réponse à un email ou une nouvelle demande. Au bout de ce délai sans nouvelle, soit vous lui demandez s'il souhaite rester en contact, soit vous supprimez ou anonymisez ses données.
 - **Un prospect devenu client.** Ses données suivent la relation commerciale, puis les obligations légales qui s'y rattachent.
-- **Le devis signé et les factures.** Ils deviennent des documents de gestion. Le Code de commerce impose de conserver les documents comptables et les pièces justificatives dix ans (article L123-22). Ce délai s'applique à ces pièces, pas à tout le dossier de prospection qui les a précédées.
+- **Le devis signé et les factures.** Ils deviennent des documents de gestion. Le Code de commerce impose de conserver les documents comptables et les pièces justificatives dix ans (article L123-22). Ce délai s'applique à ces pièces, pas à tout le dossier de prospection qui les a précédées. Le détail des durées fiscales et comptables est repris dans l'article sur la [conservation des devis B2B](https://www.quotebuilder.co/blog/conservation-devis-b2b-archives-fiscales-dix-ans-2027).
 
 Une fois la durée passée, les données peuvent aussi être conservées en archivage intermédiaire, à accès restreint, si une obligation légale ou un besoin de preuve le justifie. Ce n'est pas un prétexte pour tout garder.
 
