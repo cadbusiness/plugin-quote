@@ -23,6 +23,7 @@ export const SERVICE_OPTS = {
 export const STATUS_LABEL = {
   interdit: "Ne peut plus être imposé",
   plafonne: "Possible, limité aux coûts",
+  zerofr: "Plafonné à zéro euro en France",
   possible: "Facturable",
   autre: "Prestation du nouveau prestataire",
   averifier: "À vérifier",
@@ -336,9 +337,9 @@ export function classify(line: LineInput, ctx: Pick<ToolInput, "requestDate" | "
   }
   if (k === "export" && date >= ARRETE_FR) {
     return {
-      status: "plafonne",
+      status: "zerofr",
       reason:
-        "Avant le 12 janvier 2027, des frais réduits restent possibles dans la limite des coûts directs. En France, le plafond des frais de transfert de données lors d'un changement de fournisseur est de zéro euro depuis le 1er décembre 2025, lendemain de la publication de l'arrêté du 17 novembre 2025, jusqu'au 12 janvier 2027.",
+        "En France, le plafond des frais de transfert de données lors d'un changement de fournisseur est de zéro euro depuis le 1er décembre 2025, lendemain de la publication de l'arrêté du 17 novembre 2025, jusqu'au 12 janvier 2027. Ce montant n'est pas facturable.",
     };
   }
   return {
@@ -349,7 +350,7 @@ export function classify(line: LineInput, ctx: Pick<ToolInput, "requestDate" | "
 }
 
 function emptyTotals(): Record<StatusId, number> {
-  return { interdit: 0, plafonne: 0, possible: 0, autre: 0, averifier: 0, horschamp: 0, hors29: 0 };
+  return { interdit: 0, plafonne: 0, zerofr: 0, possible: 0, autre: 0, averifier: 0, horschamp: 0, hors29: 0 };
 }
 
 export function makeTexts(input: ToolInput, result: ToolOk | ToolError): [string, string, string] {
@@ -378,9 +379,17 @@ export function makeTexts(input: ToolInput, result: ToolOk | ToolError): [string
   }
   if (result.totals.plafonne > 0) {
     feeBit +=
-      " Certaines lignes restent possibles dans la limite des coûts, pour " +
-      formatCents(result.totals.plafonne) +
-      " HT, notamment un transfert en utilisation simultanée de deux services.";
+      " Certaines lignes restent possibles dans la limite des coûts, pour " + formatCents(result.totals.plafonne) + " HT";
+    if (result.rows.some((row) => row.kind === "multicloud")) {
+      feeBit += ", notamment un transfert en utilisation simultanée de deux services";
+    }
+    feeBit += ".";
+  }
+  if (result.totals.zerofr > 0) {
+    feeBit +=
+      " L'export ou le transfert des données vers le nouveau fournisseur est plafonné à zéro euro en France, pour " +
+      formatCents(result.totals.zerofr) +
+      " HT : ce montant n'est pas facturable.";
   }
   if (result.totals.averifier > 0) {
     feeBit += " Des lignes restent à vérifier, pour " + formatCents(result.totals.averifier) + " HT, avant d'être reprises dans le devis.";

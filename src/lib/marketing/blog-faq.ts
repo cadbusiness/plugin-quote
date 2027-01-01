@@ -24,7 +24,7 @@ export const BLOG_FAQ: Record<string, FaqItem[]> = {
   },
   {
     q: "6. Les frais d'export des données sont-ils aussi supprimés ?",
-    a: "Quand ils sont facturés pour un changement de fournisseur, oui : la définition des frais de changement inclut les frais de transfert des données. Si le client utilise en même temps deux services sans quitter le premier, le fournisseur peut facturer le transfert, mais seulement au coût de sortie réel.",
+    a: "Quand ils sont facturés pour un changement de fournisseur, oui à partir du 12 janvier 2027 : la définition des frais de changement inclut les frais de transfert des données. En France, cet export est déjà plafonné à zéro euro depuis le 1er décembre 2025, jusqu'au 12 janvier 2027. Si le client utilise en même temps deux services sans quitter le premier, le fournisseur peut facturer le transfert, mais seulement au coût de sortie réel.",
   },
   {
     q: "7. Le nouveau prestataire peut-il facturer la migration ?",

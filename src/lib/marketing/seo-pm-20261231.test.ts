@@ -201,7 +201,7 @@ function loadArticle(slug: string) {
 }
 
 const article = loadArticle(BLOG_SLUG);
-assert.equal(article.body.split(/\s+/).filter(Boolean).length, 5031);
+assert.equal(article.body.split(/\s+/).filter(Boolean).length, 5072);
 const blogFiles = readdirSync(blogDir).filter((name) => name.endsWith(".md"));
 assert.equal(blogFiles.filter((name) => name.includes("devis-cloud-saas-frais-changement-fournisseur-data-act-2027")).length, 1);
 
@@ -272,6 +272,13 @@ function assertCoherent(input: ToolInput, label: string) {
   if (result.totals.interdit > 0) {
     assert.ok(result.texts[0].includes(formatCents(result.totals.interdit)), label + " interdit");
   }
+  if (result.totals.zerofr > 0) {
+    assert.ok(result.texts[0].includes("zéro euro en France"), label + " zerofr");
+    assert.equal(result.keep >= result.totals.zerofr && result.totals.plafonne === 0 && result.totals.possible === 0, false, label);
+  }
+  if (result.totals.plafonne > 0 && !result.rows.some((row) => row.kind === "multicloud")) {
+    assert.equal(result.texts[0].includes("notamment un transfert en utilisation simultanée"), false, label);
+  }
   if (input.service === "standard" && input.requestDate < CUTOFF) {
     assert.equal(result.texts[0].includes("Aucun frais de changement de fournisseur n'est facturé"), false, label);
   }
@@ -319,7 +326,52 @@ for (const date of ["2027-01-11", "2027-01-12", "2027-01-13"]) {
   const status = classify({ kind: "reversibilite", amount: "1500", announced: false }, { requestDate: date, service: "standard" }).status;
   assert.equal(status, date === "2027-01-11" ? "plafonne" : "interdit", date);
 }
+assert.equal(classify({ kind: "export", amount: "350", announced: false }, { requestDate: "2025-11-30", service: "standard" }).status, "plafonne");
+assert.equal(classify({ kind: "export", amount: "350", announced: false }, { requestDate: "2025-12-01", service: "standard" }).status, "zerofr");
+assert.equal(classify({ kind: "export", amount: "350", announced: false }, { requestDate: "2025-12-15", service: "standard" }).status, "zerofr");
+assert.equal(classify({ kind: "export", amount: "350", announced: false }, { requestDate: "2027-01-11", service: "standard" }).status, "zerofr");
+assert.equal(classify({ kind: "export", amount: "350", announced: false }, { requestDate: "2027-01-12", service: "standard" }).status, "interdit");
+assert.equal(classify({ kind: "reversibilite", amount: "1500", announced: false }, { requestDate: "2026-12-15", service: "standard" }).status, "plafonne");
 assert.ok(classify({ kind: "export", amount: "350", announced: false }, { requestDate: "2026-12-15", service: "standard" }).reason.includes("zéro euro"));
+
+const avant = ok(PRESET_AVANT);
+assert.equal(avant.totals.plafonne, 1500);
+assert.equal(avant.keep, 2850);
+assert.equal(avant.texts[0].includes("notamment un transfert en utilisation simultanée"), false);
+assert.ok(avant.texts[0].includes("1 500,00 €"));
+assert.equal(avant.rows[0]?.statusLabel, "Possible, limité aux coûts");
+
+function exportCase(date: string) {
+  return ok({
+    ...PRESET_EXEMPLE1,
+    requestDate: date,
+    lines: [
+      { kind: "export", amount: "350", announced: false },
+      { kind: "", amount: "", announced: false },
+      { kind: "", amount: "", announced: false },
+      { kind: "", amount: "", announced: false },
+      { kind: "", amount: "", announced: false },
+    ],
+  });
+}
+for (const date of ["2025-12-01", "2025-12-15", "2027-01-01", "2027-01-11"]) {
+  const result = exportCase(date);
+  assert.equal(result.rows[0]?.status, "zerofr", date);
+  assert.equal(result.rows[0]?.statusLabel, "Plafonné à zéro euro en France", date);
+  assert.equal(result.keep, 0, date);
+  assert.equal(result.totals.zerofr, 350, date);
+  assert.equal(result.totals.plafonne, 0, date);
+  assert.ok(result.texts[0].includes("plafonné à zéro euro en France"), date);
+  assert.equal(result.summary.includes("Reste facturable ou plafonné : 0,00 €"), true, date);
+}
+assert.equal(exportCase("2025-11-30").rows[0]?.status, "plafonne");
+assert.equal(exportCase("2025-11-30").keep, 350);
+assert.equal(exportCase("2027-01-12").rows[0]?.status, "interdit");
+assert.equal(exportCase("2027-01-12").removed, 350);
+
+const multi = ok(PRESET_MULTICLOUD);
+assert.ok(multi.texts[0].includes("notamment un transfert en utilisation simultanée de deux services"));
+assert.ok(multi.texts[0].includes("180,00 €"));
 assert.equal(classify({ kind: "reversibilite", amount: "1200", announced: false }, { requestDate: "2027-02-01", service: "surmesure" }).status, "hors29");
 assert.equal(classify({ kind: "reversibilite", amount: "1200", announced: false }, { requestDate: "2027-02-01", service: "essai" }).status, "horschamp");
 assert.equal(classify({ kind: "destination", amount: "960", announced: false }, { requestDate: "2027-02-01", service: "essai" }).status, "autre");

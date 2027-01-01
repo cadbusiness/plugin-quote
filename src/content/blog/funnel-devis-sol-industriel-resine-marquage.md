@@ -222,7 +222,7 @@ Pour le choix entre un prix global et un prix au temps passé sur les petites re
 
 ## Le client est une collectivité : centre technique, atelier municipal, parking
 
-Les collectivités commandent régulièrement des sols et des marquages : ateliers des services techniques, garages municipaux, cuisines centrales, parkings de bâtiments publics. Sous 100 000 € HT pour des travaux, elles peuvent commander sans publicité ni mise en concurrence, souvent après avoir comparé quelques devis. Le délai de paiement est de 30 jours pour une commune, la facture se dépose sur Chorus Pro, et un retard ouvre droit à des intérêts moratoires et à une indemnité de 40 €.
+Les collectivités commandent régulièrement des sols et des marquages : ateliers des services techniques, garages municipaux, cuisines centrales, parkings de bâtiments publics. Pour une consultation engagée à partir du 1er janvier 2027, elles peuvent commander des travaux sans publicité ni mise en concurrence lorsque la valeur estimée du besoin est inférieure à 140 000 € HT. Pour une consultation engagée en 2026, le seuil était de 100 000 € HT. Elles demandent souvent plusieurs devis. Le délai de paiement est de 30 jours pour une commune, la facture se dépose sur Chorus Pro, et un retard ouvre droit à des intérêts moratoires et à une indemnité de 40 €.
 
 Ajoutez dans le funnel une question Liste facultative « Vous êtes » (entreprise, collectivité ou établissement public, hôpital, autre) : vous saurez dès la demande qu'il faudra des références de facturation. Le détail, avec un exemple daté de sol d'atelier municipal : [devis pour un acheteur public](https://www.quotebuilder.co/blog/devis-acheteur-public-marche-sans-publicite-b2b), et le [calculateur d'intérêts moratoires](https://www.quotebuilder.co/outils/calculateur-interets-moratoires-marche-public).
 
@@ -362,7 +362,7 @@ L'article R4214-11 prévoit que le marquage au sol des voies de circulation est 
 
 ### Le client est une mairie : qu'est-ce qui change ?
 
-Sous 100 000 € HT de travaux, la mairie peut commander sans publicité ni mise en concurrence, souvent après comparaison de devis. Elle paie sous 30 jours à compter de la réception de la facture sur Chorus Pro, et un retard ouvre droit à des intérêts moratoires et à une indemnité de 40 €. Voir l'article sur les devis pour un acheteur public et le calculateur d'intérêts moratoires.
+Pour une consultation engagée à partir du 1er janvier 2027, la mairie peut commander des travaux sans publicité ni mise en concurrence lorsque la valeur estimée du besoin est inférieure à 140 000 € HT. Pour une consultation engagée en 2026, le seuil était de 100 000 € HT. Elle compare souvent plusieurs devis. Elle paie sous 30 jours à compter de la réception de la facture sur Chorus Pro, et un retard ouvre droit à des intérêts moratoires et à une indemnité de 40 €. Voir l'article sur les devis pour un acheteur public et le calculateur d'intérêts moratoires.
 
 ### Free suffit-il pour tester ?
 

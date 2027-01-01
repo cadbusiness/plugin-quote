@@ -135,7 +135,7 @@ Le négociant notifie sa demande de changement le 18 janvier 2027. Avec un préa
 - l'abonnement pendant le préavis et la période transitoire : 3 × 450 € = 1 350 € HT ;
 - la pénalité de résiliation anticipée, si le contrat prend fin fin avril 2027 : il reste quatre mois, de mai à août, soit 4 × 450 € × 50 % = 900 € HT.
 
-Soit 2 250 € HT au total. Le forfait de réversibilité de 1 500 € HT et l'export à 350 € HT ne peuvent plus être imposés pour ce changement de fournisseur, puisque la demande intervient après le 12 janvier 2027 et que le logiciel est une offre standard. Avant cette date, ces frais n'étaient de toute façon admis que dans la limite des coûts directement liés au changement.
+Soit 2 250 € HT au total. Le forfait de réversibilité de 1 500 € HT et l'export à 350 € HT ne peuvent plus être imposés pour ce changement de fournisseur, puisque la demande intervient après le 12 janvier 2027 et que le logiciel est une offre standard. Avant cette date, le forfait de réversibilité n'était admis que dans la limite des coûts directement liés au changement. En France, l'export facturé pour ce changement est plafonné à zéro euro depuis le 1er décembre 2025.
 
 L'éditeur a intérêt à mettre à jour son modèle de contrat et ses conditions générales pour supprimer ces lignes, plutôt que de les laisser et de ne pas les appliquer. Un client qui lit « forfait de réversibilité » dans un contrat de 2027 va poser des questions, et il aura raison.
 
@@ -257,7 +257,7 @@ Deux mois au maximum pour lancer le processus de changement. Après ce préavis 
 
 ### 6. Les frais d'export des données sont-ils aussi supprimés ?
 
-Quand ils sont facturés pour un changement de fournisseur, oui : la définition des frais de changement inclut les frais de transfert des données. Si le client utilise en même temps deux services sans quitter le premier, le fournisseur peut facturer le transfert, mais seulement au coût de sortie réel.
+Quand ils sont facturés pour un changement de fournisseur, oui à partir du 12 janvier 2027 : la définition des frais de changement inclut les frais de transfert des données. En France, cet export est déjà plafonné à zéro euro depuis le 1er décembre 2025, jusqu'au 12 janvier 2027. Si le client utilise en même temps deux services sans quitter le premier, le fournisseur peut facturer le transfert, mais seulement au coût de sortie réel.
 
 ### 7. Le nouveau prestataire peut-il facturer la migration ?
 
