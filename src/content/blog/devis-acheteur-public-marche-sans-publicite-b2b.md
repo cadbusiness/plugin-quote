@@ -1,7 +1,7 @@
 ---
 title: "Devis pour un acheteur public (mairie, hôpital, établissement public) : seuils, bon de commande, Chorus Pro, délai de paiement et intérêts moratoires"
 slug: devis-acheteur-public-marche-sans-publicite-b2b
-description: "Répondre par un simple devis à une mairie, une communauté de communes, un hôpital ou un établissement public : quand l'acheteur peut commander sans publicité ni mise en concurrence (60 000 € et 100 000 € HT depuis 2026), l'écrit dès 25 000 € HT, le bon de commande et les références Chorus Pro, le délai de paiement de 30, 50 ou 60 jours, l'interruption du délai, les intérêts moratoires et l'indemnité de 40 €, l'avance, ce qu'il faut écrire dans le devis, un exemple daté et chiffré, et un calculateur gratuit."
+description: "Répondre par un simple devis à une mairie, une communauté de communes, un hôpital ou un établissement public : quand l'acheteur peut commander sans publicité ni mise en concurrence (60 000 € HT pour les fournitures et services, 140 000 € HT pour les travaux à partir de 2027), l'écrit dès 25 000 € HT, le bon de commande et les références Chorus Pro, le délai de paiement de 30, 50 ou 60 jours, l'interruption du délai, les intérêts moratoires et l'indemnité de 40 €, l'avance, ce qu'il faut écrire dans le devis, un exemple daté et chiffré, et un calculateur gratuit."
 canonical: /blog/devis-acheteur-public-marche-sans-publicite-b2b
 locale: fr-FR
 word_count_target: 5000
@@ -46,11 +46,11 @@ C'est plutôt une bonne nouvelle pour vous. Entre entreprises privées, le déla
 
 ## Quand l'acheteur peut vous commander sur simple devis
 
-### Les seuils de l'article R2122-8
+### Les seuils de dispense
 
-L'article R2122-8 du code de la commande publique, dans sa version en vigueur depuis le 1er avril 2026, dit ceci : « L'acheteur peut passer un marché sans publicité ni mise en concurrence préalables pour répondre à un besoin dont la valeur estimée est inférieure à 60 000 euros hors taxes pour les marchés de fournitures ou de services ou à 100 000 euros hors taxes pour les marchés de travaux ».
+Pour les fournitures et les services, l'article R2122-8 du code de la commande publique, dans sa version en vigueur depuis le 1er avril 2026, permet encore à l'acheteur de passer un marché sans publicité ni mise en concurrence préalables lorsque la valeur estimée du besoin est inférieure à 60 000 euros hors taxes. Ce seuil vient du décret n° 2025-1386 du 29 décembre 2025.
 
-Ces seuils viennent du décret n° 2025-1386 du 29 décembre 2025, qui les a portés de 40 000 € HT à 60 000 € HT pour les fournitures et les services, et à 100 000 € HT pour les travaux. Pour les fournitures et services, la note de Légifrance précise que la nouvelle rédaction vaut pour les marchés dont la consultation est engagée à partir du 1er avril 2026.
+Pour les travaux, à compter du 1er janvier 2027, l'article 13 de la loi n° 2026-403 du 26 mai 2026 permet de conclure sans publicité ni mise en concurrence un marché dont la valeur estimée est inférieure à 140 000 € HT, pour les consultations engagées ou les avis envoyés à publication à compter de cette date. Jusqu'au 31 décembre 2026, le seuil des travaux était de 100 000 € HT, prévu par l'article R2122-8. Cette indication historique reste utile pour une consultation engagée en 2026. Le passage est détaillé dans l'article sur le [seuil des travaux publics à 140 000 € HT](https://www.quotebuilder.co/blog/seuil-travaux-marche-public-2027-140000-euros-devis-b2b) et dans le [calculateur des seuils de travaux publics 2027](https://www.quotebuilder.co/outils/calculateur-seuils-travaux-publics-2027).
 
 Trois remarques pratiques.
 
@@ -231,7 +231,7 @@ Reprenons l'entreprise de sols industriels. Toutes les données sont des hypoth�
 
 ### La facture de septembre
 
-- Marché : rénovation du sol de l'atelier mécanique municipal, travaux, 18 000 € HT, soit 21 600 € TTC avec une TVA à 20 %. Sous 25 000 € HT, l'écrit n'était pas imposé, mais la commune a envoyé un bon de commande. Sous 100 000 € HT, elle pouvait commander sans publicité ni mise en concurrence ; elle a tout de même demandé deux devis.
+- Marché : rénovation du sol de l'atelier mécanique municipal, travaux, 18 000 € HT, soit 21 600 € TTC avec une TVA à 20 %. Sous 25 000 € HT, l'écrit n'était pas imposé, mais la commune a envoyé un bon de commande. La consultation a été engagée en septembre 2026, donc sous le seuil de 100 000 € HT alors applicable aux travaux : elle pouvait commander sans publicité ni mise en concurrence ; elle a tout de même demandé deux devis.
 - Fin des travaux : vendredi 11 septembre 2026.
 - Facture déposée sur Chorus Pro : lundi 14 septembre 2026.
 - Délai : 30 jours (commune). Dernier jour : mercredi 14 octobre 2026.
@@ -362,7 +362,7 @@ Adressez ce message au service qui a passé la commande, avec copie au service f
 
 | Question | Réponse courte | Texte |
 |---|---|---|
-| Une mairie peut-elle commander sur simple devis ? | Oui, sous 60 000 € HT (fournitures, services) ou 100 000 € HT (travaux), en valeur estimée du besoin | R2122-8 |
+| Une mairie peut-elle commander sur simple devis ? | Oui, sous 60 000 € HT (fournitures, services) ou, pour une consultation engagée à partir du 1er janvier 2027, sous 140 000 € HT (travaux). En 2026, le seuil des travaux était de 100 000 € HT | R2122-8 et loi n° 2026-403 |
 | Faut-il un écrit ? | Imposé à partir de 25 000 € HT, forme libre | R2112-1 |
 | Comment envoyer la facture ? | Sous forme électronique, en pratique sur Chorus Pro (toujours pour les travaux) | L2192-1 |
 | Quel délai de paiement ? | 30 jours, 50 pour un hôpital public, 60 pour une entreprise publique | R2192-10, R2192-11 |
@@ -383,7 +383,7 @@ Gardez dans le dossier du client : le devis tel qu'il a été accepté, le bon d
 
 ### Une mairie peut-elle me commander des travaux sur simple devis ?
 
-Oui, quand la valeur estimée de son besoin est inférieure à 100 000 € HT pour des travaux, ou à 60 000 € HT pour des fournitures ou des services (article R2122-8 du code de la commande publique, version en vigueur depuis le 1er avril 2026). Elle doit tout de même choisir une offre pertinente, bien utiliser l'argent public et ne pas toujours retenir la même entreprise. C'est pourquoi elle demande souvent plusieurs devis.
+Oui, quand la valeur estimée de son besoin est inférieure à 60 000 € HT pour des fournitures ou des services (article R2122-8 du code de la commande publique). Pour des travaux, le seuil est de 140 000 € HT lorsque la consultation est engagée ou l'avis envoyé à publication à compter du 1er janvier 2027 (article 13 de la loi n° 2026-403). Pour une consultation engagée en 2026, le seuil des travaux était de 100 000 € HT. Elle doit tout de même choisir une offre pertinente, bien utiliser l'argent public et ne pas toujours retenir la même entreprise. C'est pourquoi elle demande souvent plusieurs devis.
 
 ### Mon devis accepté par une collectivité est-il un marché public ?
 

@@ -69,11 +69,11 @@ On laisse de côté :
 
 **Variante.** Une autre solution que celle décrite dans le cahier des charges, proposée en plus ou à la place de l'offre de base, quand le RC le permet.
 
-## Où se situe votre consultation : les seuils en vigueur fin 2026
+## Où se situe votre consultation : les seuils en vigueur en 2027
 
-Le montant que l'acheteur estime pour son besoin, sur toute la durée du marché, décide de la procédure. Voici les seuils que nous avons relus le 9 décembre 2026.
+Le montant que l'acheteur estime pour son besoin, sur toute la durée du marché, décide de la procédure. Voici les seuils applicables aux consultations engagées à partir du 1er janvier 2027.
 
-**En dessous de 60 000 € HT pour des fournitures ou des services, et de 100 000 € HT pour des travaux,** l'acheteur peut passer un marché sans publicité ni mise en concurrence préalables (article R2122-8, dans sa version issue du décret du 29 décembre 2025 ; le seuil de 60 000 € s'applique depuis le 1er avril 2026 selon Service Public Entreprendre). Il doit tout de même choisir une offre pertinente, bien utiliser l'argent public et ne pas contracter systématiquement avec la même entreprise. C'est souvent là que se situent les simples devis.
+**En dessous de 60 000 € HT pour des fournitures ou des services, et de 140 000 € HT pour des travaux,** l'acheteur peut passer un marché sans publicité ni mise en concurrence préalables. Le seuil des fournitures et services reste celui de l'article R2122-8, dans sa version issue du décret du 29 décembre 2025. Pour les travaux, le seuil de 140 000 € HT vient de l'article 13 de la loi n° 2026-403 du 26 mai 2026, pour les consultations engagées ou les avis envoyés à publication à compter du 1er janvier 2027. Jusqu'au 31 décembre 2026, le seuil des travaux sans publicité ni mise en concurrence était de 100 000 € HT : cette indication reste utile pour une consultation engagée en 2026. Le détail du passage est dans l'article sur le [seuil des travaux publics à 140 000 € HT](/blog/seuil-travaux-marche-public-2027-140000-euros-devis-b2b) et dans le [calculateur des seuils de travaux publics 2027](/outils/calculateur-seuils-travaux-publics-2027). L'acheteur doit tout de même choisir une offre pertinente, bien utiliser l'argent public et ne pas contracter systématiquement avec la même entreprise. C'est souvent là que se situent les simples devis.
 
 **Au-dessus, et jusqu'aux seuils européens,** l'acheteur passe en procédure adaptée. Pour l'État, ses établissements publics non industriels et commerciaux, les collectivités et leurs établissements, la publicité dépend du montant (article R2131-12) : en dessous de 90 000 € HT, elle est libre et adaptée au marché ; à partir de 90 000 € HT, un avis est publié au Bulletin officiel des annonces des marchés publics (BOAMP) ou dans un journal d'annonces légales.
 
@@ -442,7 +442,7 @@ Avant de répondre à une consultation en procédure adaptée :
 
 ### Qu'est-ce qu'un MAPA ?
 
-Un marché à procédure adaptée. C'est une procédure dont l'acheteur fixe librement les modalités, dans le respect des principes de la commande publique, quand la valeur estimée du besoin est inférieure aux seuils européens (article L2123-1 du code de la commande publique). Fin 2026, ces seuils sont de 216 000 € HT pour les fournitures et services d'une collectivité et de 5 404 000 € HT pour les travaux. En dessous de 60 000 € HT (fournitures et services) ou 100 000 € HT (travaux), l'acheteur peut même se passer de publicité et de mise en concurrence.
+Un marché à procédure adaptée. C'est une procédure dont l'acheteur fixe librement les modalités, dans le respect des principes de la commande publique, quand la valeur estimée du besoin est inférieure aux seuils européens (article L2123-1 du code de la commande publique). Ces seuils sont de 216 000 € HT pour les fournitures et services d'une collectivité et de 5 404 000 € HT pour les travaux. Pour une consultation engagée à partir du 1er janvier 2027, en dessous de 60 000 € HT (fournitures et services) ou 140 000 € HT (travaux), l'acheteur peut même se passer de publicité et de mise en concurrence. Pour une consultation engagée en 2026, le seuil des travaux était de 100 000 € HT.
 
 ### Les critères de notation doivent-ils être pondérés en procédure adaptée ?
 

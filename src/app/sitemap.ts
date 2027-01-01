@@ -223,6 +223,8 @@ const CONTENT_LASTMOD: Record<string, string> = {
   "/blog/devis-enseigne-taxe-publicite-exterieure-2027-b2b": "2026-12-31",
   "/blog/devis-expert-comptable-fin-regime-simplifie-tva-2027": "2026-12-31",
   "/outils/calculateur-taxe-publicite-exterieure-2027": "2026-12-31",
+  "/blog/devis-cloud-saas-frais-changement-fournisseur-data-act-2027": "2026-12-31",
+  "/outils/verificateur-frais-changement-fournisseur-cloud-2027": "2026-12-31",
   "/blog/prix-vente-coefficient-debourse-sec-devis-b2b": "2026-10-26",
   "/outils/calculateur-coefficient-vente-devis": "2026-10-26",
   "/blog/reconduction-tacite-preavis-resiliation-devis-b2b": "2026-10-26",

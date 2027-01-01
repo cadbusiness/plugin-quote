@@ -92,7 +92,7 @@ Si le logiciel traite des données personnelles pour le compte du client, et que
 
 ### L'hébergement et la réversibilité
 
-Qui héberge, qui paie l'hébergement, qui a les accès administrateur, que se passe-t-il si le client change de prestataire. La réversibilité (remise du code, des données, de la documentation) se prévoit dans le contrat, avec son prix si elle demande du travail. Un client attentif posera la question. Un devis qui y répond déjà rassure.
+Qui héberge, qui paie l'hébergement, qui a les accès administrateur, que se passe-t-il si le client change de prestataire. La réversibilité (remise du code, des données, de la documentation) se prévoit dans le contrat, avec son prix si elle demande du travail. Un client attentif posera la question. Un devis qui y répond déjà rassure. Pour un service cloud ou SaaS standard, les frais de changement de fournisseur ne peuvent plus être imposés à compter du 12 janvier 2027 : voir [les devis SaaS et d'hébergement face au Data Act](https://www.quotebuilder.co/blog/devis-cloud-saas-frais-changement-fournisseur-data-act-2027).
 
 ## Le template « Logiciel sur mesure » dans QuoteBuilder
 

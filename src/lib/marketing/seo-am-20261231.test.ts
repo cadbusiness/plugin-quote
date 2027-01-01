@@ -53,14 +53,14 @@ const DAY_PATHS = [BLOG_A1_PATH, BLOG_A2_PATH, TOOL_PATH];
 const TOOL_TITLE = "Calculateur de taxe sur la publicité extérieure 2027";
 const TOOL_TEXT =
   "Estimez la taxe sur la publicité extérieure de 2027 pour des enseignes, des préenseignes et des publicités, avec les tarifs normaux ou majorés.";
-const HUB_145 = "Cent quarante-cinq outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_145 = "Cent quarante-six outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_144 = "Cent quarante-quatre outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 assert.equal(SLUG, "calculateur-taxe-publicite-exterieure-2027");
 assert.equal(BLOG_TOOL_TAXE_PUBLICITE_2027, TOOL_PATH);
 assert.equal(BLOG_TOOL_RDUE_BOIS_2027, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[0]?.slug, BLOG_A1);
-assert.equal(BLOG_POSTS[1]?.slug, BLOG_A2);
+assert.equal(BLOG_POSTS[1]?.slug, BLOG_A1);
+assert.equal(BLOG_POSTS[2]?.slug, BLOG_A2);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_A1)?.tags, ["catalogue", "funnel"]);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_A2)?.tags, ["catalogue", "funnel"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_A1)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
@@ -85,7 +85,8 @@ assert.deepEqual(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.tags, ["cat
 assert.equal(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.text, TOOL_TEXT);
 assert.ok(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.tags.every((tag) => BLOG_TAG_DEFS.some((def) => def.slug === tag)));
 assert.ok(BLOG_TOOLS.findIndex((item) => item.href === TOOL_PATH) > BLOG_TOOLS.findIndex((item) => item.href === PRIOR_TOOL));
-assert.equal(BLOG_TOOLS.at(-1)?.href, TOOL_PATH);
+assert.equal(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.href, TOOL_PATH);
+assert.ok(BLOG_TOOLS.findIndex((item) => item.href === TOOL_PATH) < BLOG_TOOLS.length - 1);
 
 const paths = MARKETING_ROUTES.map((route) => route.path);
 for (const path of DAY_PATHS) assert.ok(paths.includes(path), path);
@@ -130,10 +131,10 @@ assert.ok(outilsHub.includes(TOOL_TEXT));
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 145);
-assert.equal(BLOG_POSTS.length, 172);
+assert.equal(BLOG_TOOLS.length, 146);
+assert.equal(BLOG_POSTS.length, 173);
 assert.equal(outilsHubIntro(), HUB_145);
-assert.equal(outilsHubIntro(145), outilsHubIntro());
+assert.equal(outilsHubIntro(146), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(144), HUB_144);
 

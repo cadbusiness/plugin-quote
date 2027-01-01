@@ -52,14 +52,14 @@ const DAY_PATHS = [BLOG_A1_PATH, BLOG_A2_PATH, TOOL_PATH];
 const TOOL_TITLE = "Calculateur de clôture en espace naturel 2027";
 const TOOL_TEXT =
   "Analysez jusqu'à trois tronçons d'une clôture en espace naturel selon l'article L. 372-1 et comparez deux chiffrages HT et TTC.";
-const HUB_143 = "Cent quarante-cinq outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
+const HUB_143 = "Cent quarante-six outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 const HUB_142 = "Cent quarante-deux outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.";
 
 assert.equal(SLUG, "calculateur-cloture-espaces-naturels-2027");
 assert.equal(BLOG_TOOL_CLOTURE_NATURELS_2027, TOOL_PATH);
 assert.equal(BLOG_TOOL_CONSERVATION_DEVIS_2027, PRIOR_TOOL);
-assert.equal(BLOG_POSTS[3]?.slug, BLOG_A1);
-assert.equal(BLOG_POSTS[4]?.slug, BLOG_A2);
+assert.equal(BLOG_POSTS[4]?.slug, BLOG_A1);
+assert.equal(BLOG_POSTS[5]?.slug, BLOG_A2);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_A1)?.tags, ["catalogue", "funnel"]);
 assert.deepEqual(BLOG_POSTS.find((post) => post.slug === BLOG_A2)?.tags, ["catalogue", "funnel"]);
 assert.equal(BLOG_POSTS.find((post) => post.slug === BLOG_A1)?.ctaHref, "https://www.quotebuilder.co/signup?plan=free");
@@ -84,7 +84,7 @@ assert.deepEqual(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.tags, ["cat
 assert.equal(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.text, TOOL_TEXT);
 assert.ok(BLOG_TOOLS.find((item) => item.href === TOOL_PATH)?.tags.every((tag) => BLOG_TAG_DEFS.some((def) => def.slug === tag)));
 assert.ok(BLOG_TOOLS.findIndex((item) => item.href === TOOL_PATH) > BLOG_TOOLS.findIndex((item) => item.href === PRIOR_TOOL));
-assert.equal(BLOG_TOOLS.at(-3)?.href, TOOL_PATH);
+assert.equal(BLOG_TOOLS.at(-4)?.href, TOOL_PATH);
 
 const paths = MARKETING_ROUTES.map((route) => route.path);
 for (const path of DAY_PATHS) assert.ok(paths.includes(path), path);
@@ -129,10 +129,10 @@ assert.ok(outilsHub.includes(TOOL_TEXT));
 }
 assert.ok(outilsHub.includes("outilsHubIntro()"));
 
-assert.equal(BLOG_TOOLS.length, 145);
-assert.equal(BLOG_POSTS.length, 172);
+assert.equal(BLOG_TOOLS.length, 146);
+assert.equal(BLOG_POSTS.length, 173);
 assert.equal(outilsHubIntro(), HUB_143);
-assert.equal(outilsHubIntro(145), outilsHubIntro());
+assert.equal(outilsHubIntro(146), outilsHubIntro());
 assert.equal(outilsHubIntro(BLOG_TOOLS.length), outilsHubIntro());
 assert.equal(outilsHubIntro(142), HUB_142);
 

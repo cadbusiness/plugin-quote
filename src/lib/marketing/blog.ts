@@ -220,6 +220,7 @@ export const BLOG_TOOL_CONSERVATION_DEVIS_2027 = "/outils/calculateur-duree-cons
 export const BLOG_TOOL_CLOTURE_NATURELS_2027 = "/outils/calculateur-cloture-espaces-naturels-2027";
 export const BLOG_TOOL_RDUE_BOIS_2027 = "/outils/verificateur-rdue-devis-produits-bois-2027";
 export const BLOG_TOOL_TAXE_PUBLICITE_2027 = "/outils/calculateur-taxe-publicite-exterieure-2027";
+export const BLOG_TOOL_FRAIS_CLOUD_2027 = "/outils/verificateur-frais-changement-fournisseur-cloud-2027";
 
 export type BlogTool = {
   href: string;
@@ -350,6 +351,7 @@ export function outilsHubIntro(count = BLOG_TOOLS.length): string {
     143: "Cent quarante-trois",
     144: "Cent quarante-quatre",
     145: "Cent quarante-cinq",
+    146: "Cent quarante-six",
   };
   const label = words[count] ?? String(count);
   return `${label} outils publics. Le logiciel, ensuite, envoie vraiment les e-mails.`;
@@ -1226,9 +1228,27 @@ export const BLOG_TOOLS: readonly BlogTool[] = [
     text: "Estimez la taxe sur la publicité extérieure de 2027 pour des enseignes, des préenseignes et des publicités, avec les tarifs normaux ou majorés.",
     tags: ["catalogue","funnel"],
   },
+  {
+    href: BLOG_TOOL_FRAIS_CLOUD_2027,
+    title: "Vérificateur des frais de changement de fournisseur cloud 2027",
+    text: "Classez les lignes d'un devis de sortie ou de migration cloud et SaaS selon le règlement sur les données, et calculez le préavis, la période transitoire et la récupération des données.",
+    tags: ["catalogue","funnel"],
+  },
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "devis-cloud-saas-frais-changement-fournisseur-data-act-2027",
+    path: "/blog/devis-cloud-saas-frais-changement-fournisseur-data-act-2027",
+    title: "Frais de changement de fournisseur cloud supprimés le 12 janvier 2027 : ce qui change dans vos devis SaaS et d'hébergement",
+    description: "À partir du 12 janvier 2027, un fournisseur cloud ou SaaS ne peut plus facturer de frais de changement de fournisseur. Comment rédiger le devis de sortie, de migration ou d'hébergement, avec deux exemples chiffrés.",
+    publishedAt: "2026-12-31",
+    readingMinutes: 24,
+    tags: ["catalogue","funnel"],
+    ctaHref: "https://www.quotebuilder.co/signup?plan=free",
+    cover: BLOG_DEMO_SHOTS.devisDetail,
+    pinned: false,
+  },
   {
     slug: "devis-enseigne-taxe-publicite-exterieure-2027-b2b",
     path: "/blog/devis-enseigne-taxe-publicite-exterieure-2027-b2b",
@@ -2109,7 +2129,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "devis-acheteur-public-marche-sans-publicite-b2b",
     path: "/blog/devis-acheteur-public-marche-sans-publicite-b2b",
     title: "Devis pour un acheteur public (mairie, hôpital, établissement public) : seuils, bon de commande, Chorus Pro, délai de paiement et intérêts moratoires",
-    description: "Répondre par un simple devis à une mairie, une communauté de communes, un hôpital ou un établissement public : quand l'acheteur peut commander sans publicité ni mise en concurrence (60 000 € et 100 000 € HT depuis 2026), l'écrit dès 25 000 € HT, le bon de commande et les références Chorus Pro, le délai de paiement de 30, 50 ou 60 jours, l'interruption du délai, les intérêts moratoires et l'indemnité de 40 €, l'avance, ce qu'il faut écrire dans le devis, un exemple daté et chiffré, et un calculateur gratuit.",
+    description: "Répondre par un simple devis à une mairie, une communauté de communes, un hôpital ou un établissement public : quand l'acheteur peut commander sans publicité ni mise en concurrence (60 000 € HT pour les fournitures et services, 140 000 € HT pour les travaux à partir de 2027), l'écrit dès 25 000 € HT, le bon de commande et les références Chorus Pro, le délai de paiement de 30, 50 ou 60 jours, l'interruption du délai, les intérêts moratoires et l'indemnité de 40 €, l'avance, ce qu'il faut écrire dans le devis, un exemple daté et chiffré, et un calculateur gratuit.",
     publishedAt: "2026-11-17",
     readingMinutes: 39,
     tags: ["catalogue","relances"],
